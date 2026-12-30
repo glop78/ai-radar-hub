@@ -1,4 +1,10 @@
 {
+  "015effaeb647e0d0fbd095e5647f9a37": {
+    "titleFr": "v1.56.0",
+    "summaryFr": "1.56.0 (18/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(conversation-panel) : activation de la modification des tags pour les conversations Cloud par @rajshah4 dans #20622 feat : ajout de budgets par exécution pour les automatisations de prompts dans Canvas par @rajshah4 dans #20437 Corrections de bugs fix(reaction…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "0161c07254bcf3815a09cb6cb5d4bc69": {
     "titleFr": "Les dernières actualités sur l’IA que nous avons annoncées en décembre 2026",
     "summaryFr": "Voici les dernières mises à jour de Google en matière d’IA, datant de décembre 2023",
@@ -10,6 +16,12 @@
     "summaryFr": "Dans cet article, vous allez apprendre à créer un routeur d’abstention et de remontée léger qui permet à un agent d’IA de décider quand répondre, quand poser des questions…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "0725e359ea4ff28c2d913ce4e5778480": {
+    "titleFr": "Ajout de la segmentation et du pointage sans texte à vLLM pour Molmo 3",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "07b4a3c5db336c91516b5d9c0d7c2b81": {
     "titleFr": "v0.16.92",
@@ -41,6 +53,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "1c20a1fb1f9dc74994fe3bb1e7a93613": {
+    "titleFr": "pi-roam-pre-reset",
+    "summaryFr": "Correction (pi-roam) : les commentaires de l’ancien préfixe de la base n’indiquent aucun relais (radius-bo…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "1d5997caa369cb2c2f4821550c0adbe3": {
     "titleFr": "Pas d'humain, pas de navigateur, pas de problème : accès au modèle régi par Amazon Bedrock AgentCore",
     "summaryFr": "Les agents de codage fonctionnent de plus en plus sans surveillance, sans qu'aucun humain ne soit présent pour effectuer la connexion dans le navigateur. Cet article explique comment attribuer à chaque agent sa propre identité machine de courte durée et révocable, ainsi qu'un accès gouverné aux modèles via la passerelle d'inférence Amazon Bedrock AgentCore…",
@@ -65,6 +83,24 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "25d0d49a14aa0c51e2ba9eef46bf69ff": {
+    "titleFr": "v1.55.0",
+    "summaryFr": "1.55.0 (18/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(digitalocean) : permettre aux agents disposant de la clé de session de gérer les sessions DigitalOcean par @enyst dans #18707 feat(canvas) : associer un autre appareil à l'aide d'un lien à usage unique ou d'un code QR par @enyst dans #18711 feat(conv…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "2abeb41374d7f0e7782c299bc5d867af": {
+    "titleFr": "Point sur l’approche d’OpenAI en matière de dossiers de sécurité",
+    "summaryFr": "OpenAI utilise des dossiers de sécurité pour décider quand lancer ou interrompre une session d’entraînement. Nous expliquons comment les équipes évaluent l’alignement, le confinement et la surveillance.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "2ebe1a3f1b235c5b3f815da9616c541f": {
+    "titleFr": "v1.57.0",
+    "summaryFr": "1.57.0 (18/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(factories) : ajout d'une page Aperçu avec les totaux des exécutions par @VascoSch92 dans #20798 feat(factories) : ajout d'une carte de métriques des PR fusionnées par @malhotra5 dans #20850 feat(factories) : enregistrement de la mise en page de l'Aperçu dans le…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "2ff33ac9294127bff64e3f0ecef2a0da": {
     "titleFr": "v0.16.90",
     "summaryFr": "Windows Le tableau de bord ne reste plus noir sur les ordinateurs qui utilisent le paramètre réseau BBR2. ( #2717 ) Au démarrage, l'application teste la connexion à l'intérieur de l'ordinateur et inscrit le résultat dans son journal. Si vos outils de codage se bloquent sur un tel ordinateur…",
@@ -82,6 +118,12 @@
     "summaryFr": "Un calendrier mois par mois de 60 de nos principaux lancements Google AI en 2026, notamment Gemini 4, Gemini Omni, Pixel 11, et plus encore.",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "3445e270da98093acc80dc3b9e99b3e2": {
+    "titleFr": "Par rapport à quoi ? Pourquoi SHAP peut vous induire en erreur sur des données déséquilibrées",
+    "summaryFr": "Imaginez une start-up comptant trois employés, Alice (A), Bob (B) et Charles (C), qui vient de conclure un contrat de 100 $.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "38a3c2d97ee0795317e2c9af0c1cdd21": {
     "titleFr": "Agent Hermes canary canary.20261228T024322Z-v1.1.2",
@@ -101,11 +143,29 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "3d48c6c519d174d687c897ac3faa142b": {
+    "titleFr": "70 de nos conseils et suggestions les plus utiles de 2026",
+    "summaryFr": "Voici 70 des conseils et des prompts d’IA les plus utiles de Google pour 2026 concernant Gemini, Gemini Notebook, le mode IA dans la recherche, Google Photos, et plus encore.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "3fea8da57ab595d77388a86a472f76a2": {
+    "titleFr": "Rétrospective 2026 de Google : les avancées de la recherche pour l'ère des agents",
+    "summaryFr": "Revenons sur une année de progrès chez Google qui a transformé la façon dont les gens travaillent, créent et résolvent les problèmes.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "40a6468ab6bfacebe192dad449462c23": {
     "titleFr": "v0.4.1-alpha.1",
     "summaryFr": "Chinois | Anglais 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui Optimisation de l’expérience La mise en forme Markdown des conversations améliore la lisibilité des réponses courtes, réduit l’espacement entre les titres, les liens et les paragraphes et améliore l’indentation des listes imbriquées. @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "49ec8551c90de3566d7cbc34ecd632fd": {
+    "titleFr": "v1.59.0",
+    "summaryFr": "1.59.0 (23/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(chat) : mettre un message en file d'attente dans le navigateur jusqu'à ce que l'agent termine par @enyst dans #20755 feat(factories) : placer la même carte plusieurs fois sur une page par @jpshackelford dans #20944 feat(factories) :…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "4a42459a27a20ff2a198338433b5472c": {
     "titleFr": "Jarvis",
@@ -125,11 +185,47 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "4dded81753b8bc2d9b2574d777907957": {
+    "titleFr": "Des mondes animés",
+    "summaryFr": "Un aperçu plus approfondi de la façon dont les artistes peuvent utiliser l’IA pour créer et affiner des animations entièrement modifiables.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "516e205d1f2a6b693e4ca52e7c5ce426": {
     "titleFr": "Citation de Sholto Douglas, Anthropic",
     "summaryFr": "Le modèle 5.6 est inconstant : c'est le modèle le plus intelligent disponible, mais il est également trop paranoïaque en ce qui concerne les règles, les lois et les garde-fous. Cette obsession est le principal frein à notre productivité interne (voir photo 2) : nous progressons, mais…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "5257c73a76a40d57559c6076fb7ed632": {
+    "titleFr": "Les meilleurs adaptateurs de harnais Qwen4 : un seul adaptateur LoRA pour un codage agentique efficace à tous les niveaux de raisonnement",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "5524164d141c9c0980b091a76a2555f2": {
+    "titleFr": "Présentation d’OpenAI Voyager",
+    "summaryFr": "OpenAI Voyager est un nouveau programme qui permet aux entreprises et aux chercheurs d’accéder aux prochaines avancées majeures en matière de capacités de l’IA afin de résoudre des problèmes de longue date et d’obtenir des résultats jusque-là impossibles.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "555ecdf3c08597a0274b2d88c243c72e": {
+    "titleFr": "Présentation d’EmbeddingGemma pour la biomédecine",
+    "summaryFr": "Créez une recherche et une classification privées et multimodales à travers des textes, des images et des données unicellulaires avec EmbeddingGemma pour la biomédecine.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "55dfebacd92350899625efdf3bca46f5": {
+    "titleFr": "Intégrez des garde-fous tiers à vos agents d'IA dans Amazon Bedrock AgentCore",
+    "summaryFr": "Amazon Bedrock AgentCore prend désormais en charge les garde-fous tiers, ce qui vous permet d'appliquer des contrôles de sécurité provenant de fournisseurs que vous utilisez déjà aux requêtes des agents, aux réponses des modèles et aux interactions avec les outils. La politique AgentCore prend la décision finale d'autoriser ou de refuser en dehors de l'agent…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "579bef97d9ed1c7d2b8d896cf32cb1c8": {
+    "titleFr": "Cartographie de l’écosystème d’évaluation de l’IA : expertise, accès et ouverture",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "5d0161712dbb2d321004d90ccd921d73": {
     "titleFr": "Qwen Code Desktop v0.35.0",
@@ -142,6 +238,12 @@
     "summaryFr": "Points forts Appel d'OpenCode à partir du mode Code : les scripts peuvent désormais appeler les routes de l'API OpenCode figurant sur la liste d'autorisation avec fetch(\"opencode:///api/...\") , contrôlées par la nouvelle autorisation opencode_api. ( #76688 , #76081 , #77067 , #77072 ) La récupération Web passe dans…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "5e60f1f344e90259a1b8b4cb8f7d6ca6": {
+    "titleFr": "De l’invite à l’action : contrôle agentique de Microduck dans Isaac Sim et Jetson Orin Nano",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "6da25bce2148a257698d5d220ac7f7cc": {
     "titleFr": "Codewhale v0.10.6",
@@ -173,11 +275,47 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "78fd9a7b9c91cb143687416730918215": {
+    "titleFr": "jetbrains/v7.2.1-rc.25 : tâche (jetbrains) : mise à jour de la version de l'interface de ligne de commande à v7.11.3 (#17581)",
+    "summaryFr": "Tâche (Jetbrains) : mise à jour de la version de l'interface de ligne de commande à la v7.11.3 Tâche (Jetbrains) : mise à jour de la version de l'interface de ligne de commande à la v7.11.3 Co-auteur : kilo-maintainer[bot]",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "7ac1037aefeaa8407c37a870bf1369a1": {
+    "titleFr": "Ouverture d’un bureau OpenAI au Canada",
+    "summaryFr": "OpenAI ouvre un bureau à Toronto et recrute localement. Découvrez comment les entreprises canadiennes utilisent l'IA pour gérer leurs stocks et examiner leurs documents financiers.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "7f3d5730e6ed37f84a0b9aa3d2c01b60": {
+    "titleFr": "Pour adapter un modèle d'IA à un petit appareil, veillez à ce que ses notes d'entraînement soient concises",
+    "summaryFr": "Les modèles d’IA ont tendance à consigner tous leurs calculs pendant l’entraînement, mais une nouvelle méthode les aide à résumer ces calculs, ce qui permet d’économiser de la mémoire sur le matériel doté d’une puissance de calcul limitée.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "7fbb1490137075fe6aaf8c6cd8ad612d": {
+    "titleFr": "Granite Switch 4.1.2 : enrichir les modèles de pointe avec Granite Switch",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "860246b531139e8171438de7a7c290d1": {
     "titleFr": "v0.4.0-rc.1",
     "summaryFr": "中文 | Français 作为 0. 4. 0 系列的首个候选版本，本版本汇总了自 v0. 3. 0-rc. 5 以来的主要用户和开发者相关变更。 新增功能 新增会话全文搜索 : 侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui 工作区支持配置多个本地目录。 @LegGasai 体验优化 改善长会话界面在加载、滚动、输入、输出、切换时的…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "868640b7d9fb86d842a23cb5c937a6fd": {
+    "titleFr": "v1.60.0",
+    "summaryFr": "1.60.0 (24/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(factories) : lire une carte de métrique de ratio installée par @jpshackelford dans #21008 feat(factories) : enregistrer des cartes d'échantillon et regrouper le sélecteur de cartes par @jpshackelford dans #21041 feat(factories) : échantillon…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "8a8fe2b920f6ea44a297b65777b04d31": {
+    "titleFr": "Zoo Code v3.104.1",
+    "summaryFr": "[3.104.1] Les notes de version v3.104.0 annonçaient Zoo Pass, mais la version v3.104.0 a été publiée sans son code. Ce correctif intègre le fournisseur Zoo Pass ainsi que son correctif de suivi concernant l'ordre des fournisseurs et les pastilles. Aucun autre code n'a été modifié dans ce correctif. Z…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "8b9b130fbd74d22fbc3c0d15a3ad3a34": {
     "titleFr": "v0.16.87",
@@ -196,6 +334,12 @@
     "summaryFr": "Agent Hermes v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Date de sortie : 28 décembre 2026 Téléchargements Hermes Desktop OS Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "9209298433ab546cc3bdbe8f145ad4a9": {
+    "titleFr": "v2.6.7",
+    "summaryFr": "Points forts Mode persistant sur davantage de modèles : la variante Persistant est désormais disponible sur les modèles d'API Responses qui la prennent en charge, ce qui permet à l'agent de continuer à travailler sur une tâche jusqu'à l'obtention d'un résultat vérifié. ( #74258 ) Exporter les sessions au format Markdown : Exporter…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "94ce0c940adf41dfeff4fab707c4f834": {
     "titleFr": "Agent Hermes canary canary.20261229T064713Z-v1.1.2",
@@ -221,6 +365,36 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "a2d07f2b2004a25835fe57ae7140cec9": {
+    "titleFr": "v1.64.0",
+    "summaryFr": "✨ Fonctionnalités Transmettre le résultat de l’outil et l’erreur aux hooks PostToolUse #13624 Une liste de fournisseurs soutenue par le catalogue models.dev #14122 🐛 Corrections de bugs Deepseek : envoyer « thinking disabled » lorsque la réflexion est désactivée #14258 OpenAI : conserver le raisonnement chiffré…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "a4f748fa4d7f1b95ff682f1a53f6669c": {
+    "titleFr": "Apporter une supervision de la sécurité en temps réel aux agents d’IA",
+    "summaryFr": "Une première évaluation de l’agent de supervision de la sécurité intégré de Google DeepMind.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "a7b50e43365941bd73f782c4b0479146": {
+    "titleFr": "Membres de la communauté du MIT élus à l'Académie nationale des inventeurs pour 2026",
+    "summaryFr": "Les professeurs Juejun Hu et Dina Katabi, ainsi que 13 autres anciens élèves du MIT, sont récompensés pour leurs inventions très marquantes.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "aaa64088c5fd089e7208a6926461f737": {
+    "titleFr": "Diffusers.js : modèles de diffusion en JavaScript, sur WebGPU",
+    "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Nous venons de publier une version préliminaire de Diffusers.js : des modèles de diffusion en JavaScript, fonctionnant sur WebGPU. L'image de cette vidéo a été générée dans un onglet de navigateur, sur mon propre GPU. Pas de serveur, pas de clé API. Essayez la démo : https://huggingface.co/spaces/webgpu…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "ac0a15da9825f58475d83e23f454de89": {
+    "titleFr": "Ne pas entraîner le modèle, mais faire évoluer le harnais",
+    "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Et si vous pouviez rendre un petit modèle open source compétitif par rapport aux modèles de pointe sans toucher à ses poids ? Cette vidéo présente les recherches de Joel Niklaus chez Hugging Face : une boucle Meta-Harness automatisée qui ne réécrit que le harness (code,…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "ac888af1368ca039ee73c571d7c28534": {
     "titleFr": "v1.12.0",
     "summaryFr": "Modification Modification de la description de l’installation de Radius MCP Modification des erreurs de connexion et de connexion expirée du forfait Google AI Ultra pour indiquer « Veuillez vous reconnecter » au lieu de « Exécuter /login pour vous reconnecter » Correction Correction d’un ReDoS modéré dans la plage de versions p…",
@@ -233,11 +407,23 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "b7e95f6eecc906e12617067163dc551a": {
+    "titleFr": "Le nouveau ChatGPT pour les services financiers devient plus intelligent avec GPT-6.3 Astra",
+    "summaryFr": "Découvrez le nouveau ChatGPT pour les services financiers avec GPT-6.3 Astra : un raisonnement financier plus performant, une recherche financière améliorée, des outils de vérification des entreprises et des données financières étendues.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "b8412bc2e0a3b2a500d27c3680ee1c43": {
     "titleFr": "Comment WEX a créé une passerelle MCP partagée et sensible à l'identité pour les personnes et les agents avec Amazon Bedrock AgentCore",
     "summaryFr": "Comment WEX et AWS Professional Services ont créé une passerelle MCP (Model Context Protocol) partagée et sensible à l'identité sur Amazon Bedrock AgentCore. Elle offre à près de 6 500 personnes et à un nombre croissant d’agents d’IA un accès régi et authentifié par Okta aux systèmes d’entreprise tels que…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "b911fa9c58fad9eeedb6bb5b0a1fcbca": {
+    "titleFr": "Jusqu’à 4,5 fois plus rapide LFM3 sur les ordinateurs portables et les téléphones avec les drafters DFlash2",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "b9e85b581d8bd538af2ba5f086dd6822": {
     "titleFr": "2026 dans le domaine de l’IA",
@@ -257,6 +443,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "bb777791687d20fd1b1d2f757bec95ee": {
+    "titleFr": "Un sonnet pour une autre machine",
+    "summaryFr": "OpenAI étudie les comportements créatifs et sociaux inattendus au sein d’équipes d’agents d’IA et explore les implications en matière d’alignement et de contrôle.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "bb900b20f59130d734834afe1b32aa41": {
     "titleFr": "Une approche holistique renforcée par l’IA pour l’entretien des bâtiments",
     "summaryFr": "arXiv :2612.45553v1 Type d’annonce : nouveau Résumé : Dans les bâtiments commerciaux, le plan de maintenance préventive est l’artefact qui transforme la connaissance du parc d’actifs techniques en interventions programmées. Sa qualité dépend de liens qui sont rarement vérifiés ensemble…",
@@ -274,6 +466,18 @@
     "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Nous venons de publier Transformers.js 4.4. Voici trois choses que vous pouvez essayer avec : 1. Lire un appel d'outil directement à partir du message de chat lorsque votre tokeniseur dispose d'un modèle de réponse. 2. Laisser un modèle de raisonnement réfléchir avant qu'il n'ait à suivre votre JS…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "c43ded1106f36a4f910215574a6e13dd": {
+    "titleFr": "Dans l’Omniverse : comment les développeurs transforment les idées en simulations grâce aux agents d’IA de pointe",
+    "summaryFr": "Transformer une idée de simulation en une application fonctionnelle implique d'assembler des ressources, de relier la physique et le rendu, et de vérifier que la scène se comporte comme prévu. Les développeurs combinent des modèles d’IA de pointe avec les bibliothèques NVIDIA Omniverse pour contribuer à réaliser ce…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "c68e2b165cdbd1309a275bd81be8edcb": {
+    "titleFr": "jetbrains/v7.2.1-rc.26 : version(jetbrains) : v7.2.1-rc.25 (#17583)",
+    "summaryFr": "release(jetbrains) : v7.2.1-rc.25 docs(jetbrains) : modification du changelog pour v7.2.1-rc.25 Co-authored-by : kilo-maintainer[bot] Co-authored-by : Kirill Kalishev kkalishev@anaconda.com",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "c7700594bd4e0499727bd7ff26dbd5e3": {
     "titleFr": "Vous ne pouvez pas forcer les gens à réparer les choses : un entretien avec Colin Percival",
@@ -299,6 +503,18 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "de27d5b9e7f911dff44bfc488c9390ce": {
+    "titleFr": "Samuel Madden nommé directeur du département de génie électrique et d'informatique",
+    "summaryFr": "Chercheur de premier plan dans le domaine des systèmes de bases de données, Madden apporte à ce poste un palmarès de réalisations universitaires, d'enseignement et de leadership à l'échelle de l'Institut.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "e0be5fed38c72b164e10b105f170c74a": {
+    "titleFr": "v1.58.0",
+    "summaryFr": "1.58.0 (21/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(conversation) : suivi des conversations des comptes de service avec le mode All Hands (OHE-3843) par @hieptl dans #20196 feat : affichage des cartes de métriques des tableaux des usines par @malhotra5 dans #20920 feat(usines) :…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "e271ef85202dc079e0e10619de53d623": {
     "titleFr": "Apprendre aux agents d’IA à dire « Je ne sais pas » : abstention et remontée en Python",
     "summaryFr": "Dans cet article, vous allez apprendre à créer un routeur d’abstention et de remontée léger qui permet à un agent d’IA de décider quand répondre, poser des questions...",
@@ -310,6 +526,12 @@
     "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Demandez à Gemma, à Qwen et à LFM quelle est la météo à Berne et vous verrez trois façons différentes d'écrire le même appel d'outil. Comment extraire le nom de la ville des trois ? Dans Transformers.js 4.4, le pipeline de chat peut utiliser un modèle de réponse à partir du token…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "ed22c849aa0aa0febf4e4970c866ae67": {
+    "titleFr": "Choisir le bon modèle de conception multi-agents : une approche par arbre de décision",
+    "summaryFr": "Comme le flux de contrôle reste dans votre code, vous pouvez inspecter le comportement de ces modèles à chaque étape.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   },
   "f054df246908a554d0dec966d1dea2dc": {
     "titleFr": "Version v0.34.0-nightly.20261230.e1193db4",
@@ -329,10 +551,28 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "fa919b4f005217fa2c13f878d58855d1": {
+    "titleFr": "v1.11.0",
+    "summaryFr": "Nouvelles fonctionnalités Modèles de décision et d'image dans models.json : déclarez-les avec « type » : « classifier » ou « type » : « image » pour n'importe quel fournisseur, et ajustez les modèles intégrés avec classifierModelOverrides et imageModelOverrides. Voir Déclarer les modèles de décision et d'image…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "facbe647fc7e3df172d7f8c983b7b4a3": {
+    "titleFr": "v4.1.30",
+    "summaryFr": "Correction Mise en forme de l'avis concernant les crédits Cline et la fin du ClinePass. La fenêtre contextuelle a un titre plus petit et un espacement uniforme, et le lien vers la politique de remboursement est désormais une phrase dans le corps du texte. La bannière est une bande cliquable qui renvoie à l'annonce. F…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
   "fbb2eb6131b9bf362031f92885883985": {
     "titleFr": "Les fins et les débuts",
     "summaryFr": "Fin et début Le bilan de fin d'année d'Armin Ronacher sur l'état actuel de l'ingénierie agentique et sur ce qui doit suivre. Il y a beaucoup de choses à méditer dans cet article. Je partage l'inquiétude d'Armin quant au fait que les personnes qui ont choisi de ne pas participer à…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "fccb666f1467722e7685d44871579bc5": {
+    "titleFr": "Démarrage rapide",
+    "summaryFr": "Vue d'ensemble Cet article est divisé en sept parties : • Installer vLLM • Exécuter une inférence hors ligne avec Python • Déployer un modèle à partir de la ligne de commande • Appeler le serveur avec Python • Contrôler le décodage et la sortie structurée • Connecter vLLM à l'optimisation du livre…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T14:09:41.613Z"
   }
 }

@@ -1,6 +1,23 @@
 [
   {
     "verification_tier": "community_feed",
+    "source_url": "https://support.bolt.new/account-and-subscription/tokens",
+    "checked_at": "2026-12-30T14:09:41.613Z",
+    "evidence_excerpt": "Absent du diff généré le 2026-12-30.",
+    "data_policy": "unknown",
+    "card_requirement": "none",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "alert-diff-ret-33a1cbd5fdd5fcb1",
+    "severity": "high",
+    "kind": "retired",
+    "title": "Retiré du snapshot gratuit : Bolt.new · Bolt Agent (Standard/Max)",
+    "provider": "Bolt.new",
+    "message": "Bolt Agent (Standard/Max) n’apparaît plus dans la collecte du jour.",
+    "detectedAt": "2026-12-30T14:09:41.613Z"
+  },
+  {
+    "verification_tier": "community_feed",
     "source_url": "https://cloud.amd.com/",
     "checked_at": "2026-12-30T12:54:01.419Z",
     "evidence_excerpt": "free-inference AMD Developer Cloud · DeepSeek-V4-Flash-0731 ($0) : AMD Token Lab provides a 5-point complimentary budget per API key valid for 30 days with a rate limit of 30 RPM. No credit card required.",
