@@ -168,6 +168,14 @@ export function buildCommandEntries(snapshot: RadarSnapshot): CommandEntry[] {
       keywords: 'yaml json litellm omniroute agents export',
     },
     {
+      id: 'nav-astuces',
+      group: 'Navigation',
+      title: 'Astuces & Bonnes pratiques',
+      subtitle: 'Fiches actionnables : quotas, tokens, prompts, harnais, sécurité, local',
+      targetRoute: 'astuces',
+      keywords: 'astuces tips bonnes pratiques quotas tokens prompts harnais securite local mcp skill',
+    },
+    {
       id: 'nav-statut',
       group: 'Navigation',
       title: 'Santé & Conformité',

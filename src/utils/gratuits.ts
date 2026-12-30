@@ -351,3 +351,83 @@ export function buildOfferSnippets(offer: FreeModelOffer): OfferSnippet[] {
     { id: 'litellm', label: 'LiteLLM', code: litellm },
   ];
 }
+
+export type GratuitsBucketId =
+  | 'permanent_no_card'
+  | 'one_time_deposit'
+  | 'promo_trial'
+  | 'retired_402';
+
+export interface OfferBucketSummary {
+  id: GratuitsBucketId;
+  label: string;
+  subtitle: string;
+  count: number;
+  tone: 'accent' | 'cyan' | 'amber' | 'coral';
+}
+
+export function classifyOfferBucket(offer: FreeModelOffer): GratuitsBucketId {
+  const caveatText = `${offer.caveat ?? ''} ${offer.quotaSummary}`.toLowerCase();
+  if (/\b402\b|retir[ée]|coup[ée]|supprim[ée]/i.test(caveatText)) {
+    return 'retired_402';
+  }
+  if (offer.card_requirement === 'none') {
+    if (/promo|limit[ée]e|temporaire|limited time/i.test(caveatText)) {
+      return 'promo_trial';
+    }
+    return 'permanent_no_card';
+  }
+  if (offer.card_requirement === 'one_time_deposit') {
+    return 'one_time_deposit';
+  }
+  return 'promo_trial';
+}
+
+export function summarizeOfferBuckets(
+  offers: FreeModelOffer[],
+  retiredEventsCount = 0,
+): OfferBucketSummary[] {
+  let permanent = 0;
+  let deposit = 0;
+  let promo = 0;
+  let retired = 0;
+
+  for (const offer of offers) {
+    const bucket = classifyOfferBucket(offer);
+    if (bucket === 'permanent_no_card') permanent += 1;
+    else if (bucket === 'one_time_deposit') deposit += 1;
+    else if (bucket === 'promo_trial') promo += 1;
+    else retired += 1;
+  }
+
+  return [
+    {
+      id: 'permanent_no_card',
+      label: 'Permanent sans CB',
+      subtitle: 'Accès $0 sans carte requise',
+      count: permanent,
+      tone: 'accent',
+    },
+    {
+      id: 'one_time_deposit',
+      label: 'Dépôt unique',
+      subtitle: 'Palier débloqué par crédit initial',
+      count: deposit,
+      tone: 'cyan',
+    },
+    {
+      id: 'promo_trial',
+      label: 'Promo / Essai',
+      subtitle: 'Durée limitée, essai CB ou quota à vérifier',
+      count: promo,
+      tone: 'amber',
+    },
+    {
+      id: 'retired_402',
+      label: 'Retiré / 402',
+      subtitle: 'Offres retirées ou coupures récentes',
+      count: Math.max(retired, retiredEventsCount),
+      tone: 'coral',
+    },
+  ];
+}

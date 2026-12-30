@@ -1,0 +1,338 @@
+{
+  "0161c07254bcf3815a09cb6cb5d4bc69": {
+    "titleFr": "Les dernières actualités sur l’IA que nous avons annoncées en décembre 2026",
+    "summaryFr": "Voici les dernières mises à jour de Google en matière d’IA, datant de décembre 2023",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "072442151d6ff2d7fd18ac2c23084c2d": {
+    "titleFr": "Apprendre aux agents d’IA à dire « Je ne sais pas » : abstention et remontée en Python",
+    "summaryFr": "Dans cet article, vous allez apprendre à créer un routeur d’abstention et de remontée léger qui permet à un agent d’IA de décider quand répondre, quand poser des questions…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "07b4a3c5db336c91516b5d9c0d7c2b81": {
+    "titleFr": "v0.16.92",
+    "summaryFr": "Gradium prend désormais en charge la synthèse vocale et la transcription à l'aide de votre propre clé API de formule gratuite. Les deux partagent un même quota mensuel. FreeLLMAPI vérifie le solde avant les requêtes et rejette les transcriptions incomplètes. Les nouveaux itinéraires vocaux sont fournis…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "07e7d6cf14f7c93e58ba7a92fc3b3964": {
+    "titleFr": "v0.16.88",
+    "summaryFr": "Prise en charge des images et de la parole par ElectronHub Ajout de la prise en charge des adaptateurs pour FLUX.2 Klein 9B et FLUX Schnell à l’aide de réponses d’images intégrées validées. Voix par défaut compatibles sélectionnées pour FishAudio Drama 3 et Resemble Pro, Turbo et Urdu. Voix explicites…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "0d2050f7d913947293cb89b9069282cf": {
+    "titleFr": "Conception pour des modèles en évolution rapide : gestion de la fin de vie des modèles de fondation sur Amazon Bedrock",
+    "summaryFr": "Les modèles de fondation sur Amazon Bedrock suivent un cycle de vie publié, composé des étapes Active, Legacy et End-of-Life. Pourtant, de nombreuses équipes les considèrent comme permanents et s’affolent lorsque l’avis Legacy est publié. Cet article explique comment préparer le cycle de vie des modèles dès la phase de conception : un modèle par…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "121088656f68c2f8fc90c61a6f2fe914": {
+    "titleFr": "SDK TypeScript Version v0.1.65",
+    "summaryFr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version de l'interface CLI : 0.35.0 Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version de l'interface CLI : 0.34.0 Source : interface CLI compilée à partir du code source (même branche/référence que le SDK)…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "1aa201d7f325f63cc6d4807958fde13c": {
+    "titleFr": "Version 0.35.0",
+    "summaryFr": "Points forts Ajoute les ressources d'environnement d'exécution à l'état du service local, ce qui permet aux utilisateurs de rechercher, de trier et de libérer les environnements d'exécution inactifs individuellement, par espace de travail ou sur l'ensemble des pages correspondantes. ( #22923 ) Les sessions de l'agent géré proposent désormais les options Envoyer maintenant et Envoyer tout maintenant pour…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "1d5997caa369cb2c2f4821550c0adbe3": {
+    "titleFr": "Pas d'humain, pas de navigateur, pas de problème : accès au modèle régi par Amazon Bedrock AgentCore",
+    "summaryFr": "Les agents de codage fonctionnent de plus en plus sans surveillance, sans qu'aucun humain ne soit présent pour effectuer la connexion dans le navigateur. Cet article explique comment attribuer à chaque agent sa propre identité machine de courte durée et révocable, ainsi qu'un accès gouverné aux modèles via la passerelle d'inférence Amazon Bedrock AgentCore…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "20f9e199bd7af93af43e19d95809f08e": {
+    "titleFr": "Élicitation des préférences sans méthode fixe : inférence d'une méthode multicritères et de ses paramètres à l'aide d'un réseau ajusté aux données préalables",
+    "summaryFr": "arXiv : 2612.45468v1 Type d’annonce : nouveau Résumé : Les procédures d’élicitation dans l’aide à la décision multicritère permettent de déduire les paramètres d’une méthode à partir des réponses d’un décideur à quelques questions. La méthode est généralement définie avant le début de l’élicitation, et…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "23ec8c863392543e8958ea7bb822b868": {
+    "titleFr": "ScattSBDD : Diffusion améliorée par diffusion graphique multi-échelles pour la conception de médicaments basée sur la structure",
+    "summaryFr": "arXiv :2612.45519v1 Type d’annonce : nouveau Résumé : Les modèles de diffusion conditionnés par les poches, tels que DiffSBDD, génèrent des coordonnées atomiques et des types d’atomes avant que les liaisons covalentes ne soient attribuées. Nous présentons ScattSBDD, qui utilise la diffusion géométrique pour superviser la géométrie des ligands…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "24aa5e996666232455fe68e087576982": {
+    "titleFr": "v0.16.89",
+    "summaryFr": "Mises à jour du fournisseur Les images Toshiv Starter sont proposées sur la base de l'adhésion volontaire. Utilisez votre propre clé et sélectionnez explicitement Toshiv sur la connexion du propriétaire local. Aucune solution de secours payante. Kilo Beam Contributor et LFM 3 1.7B nécessitent une sélection explicite de modèles qualifiés par le fournisseur.…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "2ff33ac9294127bff64e3f0ecef2a0da": {
+    "titleFr": "v0.16.90",
+    "summaryFr": "Windows Le tableau de bord ne reste plus noir sur les ordinateurs qui utilisent le paramètre réseau BBR2. ( #2717 ) Au démarrage, l'application teste la connexion à l'intérieur de l'ordinateur et inscrit le résultat dans son journal. Si vos outils de codage se bloquent sur un tel ordinateur…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "30e59d0ae9d38a274c8981c9470b3189": {
+    "titleFr": "Combien d'agents un LLM peut-il acheminer ? Précision, latence et coût dans un système de routage multi-agents en production",
+    "summaryFr": "arXiv :2612.45484v1 Type d’annonce : nouveau Résumé : Avec l’augmentation rapide du nombre de sous-agents (outils ou compétences), le routage à grande échelle devient un goulot d’étranglement critique dans la construction de systèmes multi-agents efficaces. Énumération de tous les sous-agents dans l’interface d’appel de fonction native…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "33559d1bea6d2c74bd691f4efc030faa": {
+    "titleFr": "60 de nos plus grandes annonces en 2026",
+    "summaryFr": "Un calendrier mois par mois de 60 de nos principaux lancements Google AI en 2026, notamment Gemini 4, Gemini Omni, Pixel 11, et plus encore.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "38a3c2d97ee0795317e2c9af0c1cdd21": {
+    "titleFr": "Agent Hermes canary canary.20261228T024322Z-v1.1.2",
+    "summaryFr": "Agent Hermes v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Date de sortie : 28 décembre 2026 Téléchargements Hermes Desktop Architecture du système d’exploitation Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "39d4bb1f22540002f05c6017dcdd9a3f": {
+    "titleFr": "6 façons de tenir vos résolutions 2027 grâce à la recherche",
+    "summaryFr": "Découvrez comment le mode IA, la recherche en direct, l’intelligence personnelle et Google Flights peuvent vous aider à tenir vos résolutions du Nouvel An en 2027.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "3aedb9b92a95154da0598f54a1a45020": {
+    "titleFr": "L'étiquette n'est pas la vérité : repenser la façon dont nous évaluons les juges LLM pour les agents d'entreprise",
+    "summaryFr": "arXiv : 2612.45506v1 Type d’annonce : nouveau Résumé : Les évaluateurs LLM fiables sont des éléments constitutifs potentiels des couches d’audit et de mise à jour/publication des agents d’entreprise en évolution. Nous étudions si ces évaluateurs sont capables de distinguer les résultats concluants de la conformité aux…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "40a6468ab6bfacebe192dad449462c23": {
+    "titleFr": "v0.4.1-alpha.1",
+    "summaryFr": "Chinois | Anglais 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui Optimisation de l’expérience La mise en forme Markdown des conversations améliore la lisibilité des réponses courtes, réduit l’espacement entre les titres, les liens et les paragraphes et améliore l’indentation des listes imbriquées. @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "4a42459a27a20ff2a198338433b5472c": {
+    "titleFr": "Jarvis",
+    "summaryFr": "Utiliser Skydive d’OpenAI pour contrôler vocalement Bambu Studio sur mon Mac, décrire à voix haute un objet 3D simple qu’il modélise ensuite et envoie à l’imprimante, c’est l’expérience la plus proche de Jarvis de Tony Stark que j’aie jamais vécue. Tags : IA générative, OpenAI, 3…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "4b1f306633286a4254f5198c2a2a47b1": {
+    "titleFr": "Couche de réutilisation : quels éléments se combinent lorsque les ingénieurs en IA quittent la pièce",
+    "summaryFr": "Lorsque les ingénieurs en IA déployés sur le terrain partent, les prompts, les pipelines et les évaluations qu'ils ont affinés partent avec eux. Cet article présente l'architecture d'une couche de réutilisation, un catalogue régi qui ingère, enrichit et met en évidence des éléments constitutifs validés par intention, s…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "4c8ed9a46debb6a5bf8be8ceb401ae05": {
+    "titleFr": "v3.8.56",
+    "summaryFr": "OmniRoute v3.8.56 Registre complet des modifications : CHANGELOG.md → [3.8.56] , également joint à cette version sous le nom CHANGELOG-v3.8.56.md . ⚠️ Avant de mettre à niveau les clés API dans des groupes avec des règles de modèle : les règles s'appliquent désormais également aux combos, à la recherche sur le Web ( /v1/sea…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "516e205d1f2a6b693e4ca52e7c5ce426": {
+    "titleFr": "Citation de Sholto Douglas, Anthropic",
+    "summaryFr": "Le modèle 5.6 est inconstant : c'est le modèle le plus intelligent disponible, mais il est également trop paranoïaque en ce qui concerne les règles, les lois et les garde-fous. Cette obsession est le principal frein à notre productivité interne (voir photo 2) : nous progressons, mais…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "5d0161712dbb2d321004d90ccd921d73": {
+    "titleFr": "Qwen Code Desktop v0.35.0",
+    "summaryFr": "Qu’est-ce qui a changé ? test(managed-agent) : gate FG8c held-Runtime backfill across Broker restart par @yiliang114 dans #22801 feat(serve) : let create_sub_session specify reasoning effort par @callmeYe dans #22558 feat(managed) : Cache verified workspace…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "5e59f71fe20fb5c78c8f75a35f4da5bf": {
+    "titleFr": "v2.7.0",
+    "summaryFr": "Points forts Appel d'OpenCode à partir du mode Code : les scripts peuvent désormais appeler les routes de l'API OpenCode figurant sur la liste d'autorisation avec fetch(\"opencode:///api/...\") , contrôlées par la nouvelle autorisation opencode_api. ( #76688 , #76081 , #77067 , #77072 ) La récupération Web passe dans…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "6da25bce2148a257698d5d220ac7f7cc": {
+    "titleFr": "Codewhale v0.10.6",
+    "summaryFr": "Nouveautés de la v0.10.6 Notes de mise à jour Utilisation de l’ordinateur et ChatGPT. Sur macOS et Windows x64, ouvrez /plugin et choisissez Utilisation de l’ordinateur. C'est le point de départ pour les nouveaux utilisateurs. L'activer propose d'installer le plugin vérifié et vous permet de vérifier les autorisations d'accès. Exécutez /co…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "721a0d9abce852180e4ba31fb30d9061": {
+    "titleFr": "v0.16.91",
+    "summaryFr": "Routage des images et des décisions Ajout de Stackbilt img-forge en tant que fournisseur d’images anonyme, sur la base d’une adhésion volontaire. Activez-le individuellement dans Keys et sélectionnez un modèle Stackbilt ; l’acheminement automatique et l’activation groupée permettent de l’ignorer. L’allocation est partagée entre les modèles par…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "7400247f87f07738bcf8da0281168f0d": {
+    "titleFr": "Présentation des agents gérés Amazon Bedrock pour OpenAI (version préliminaire)",
+    "summaryFr": "Amazon Bedrock Managed Agents for OpenAI (BMA) exécute la boucle d'agent Codex d'OpenAI en tant que fonctionnalité gérée sur Amazon Bedrock, ce qui vous permet de créer et d'exécuter des agents à long terme et à état conservé tout en maintenant l'inférence et l'état de la session sur Amazon Bedrock et l'exécution des outils sur…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "7406a58704eb92ad6cddb082849ce917": {
+    "titleFr": "Citation d’Helen Toner",
+    "summaryFr": "Si les poids du modèle de Google n'ont pas été volés, ils devraient le préciser très clairement et immédiatement. L’annonce actuelle donne l’impression que les poids ont peut-être effectivement été dérobés, ce qui constituerait le premier cas connu d’un tel événement concernant un…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "74871455445f8fa4f79bbdd2b0f573ca": {
+    "titleFr": "ORPilot 0.2 : Amélioration de la fiabilité de la modélisation grâce à la validation des solutions et à la génération augmentée par récupération pour la représentation intermédiaire",
+    "summaryFr": "arXiv :2612.45556v1 Type d’annonce : nouveau Résumé : Cet article présente ORPilot 0.2, qui étend ORPilot (un système d’IA agentique open source pour la modélisation de la recherche opérationnelle) avec la validation de solutions exécutables et la génération augmentée par récupération (RAG) pour…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "860246b531139e8171438de7a7c290d1": {
+    "titleFr": "v0.4.0-rc.1",
+    "summaryFr": "中文 | Français 作为 0. 4. 0 系列的首个候选版本，本版本汇总了自 v0. 3. 0-rc. 5 以来的主要用户和开发者相关变更。 新增功能 新增会话全文搜索 : 侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui 工作区支持配置多个本地目录。 @LegGasai 体验优化 改善长会话界面在加载、滚动、输入、输出、切换时的…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "8b9b130fbd74d22fbc3c0d15a3ad3a34": {
+    "titleFr": "v0.16.87",
+    "summaryFr": "Ajoute la prise en charge de HiDream I1 Fast sur ElectronHub. Les demandes de synthèse vocale d'ElectronHub utilisent désormais une voix par défaut compatible pour Gemini 2.5 Flash Lite Preview TTS, Inworld TTS 2, Fish Audio S3 Pro et Soniox TTS RT v2. Une voix explicitement sélectionnée…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "8baab69f5ee62b4b2a94ce920e705080": {
+    "titleFr": "Version v0.34.1-preview.0",
+    "summaryFr": "Test des modifications apportées (serve) : deflake readonly-diagnosis forbidden-tool process timeouts par @qwen-code-dev-bot dans #22981 feat(managed-agent) : intégration de la détection des espaces de travail et des sessions Git autorisés dans main par @wenshao dans #22910 feat(managed) : i…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "8faa8598addf0fe231c68b4d566b2552": {
+    "titleFr": "Agent Hermes canary canary.20261228T065539Z-v1.1.2",
+    "summaryFr": "Agent Hermes v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Date de sortie : 28 décembre 2026 Téléchargements Hermes Desktop OS Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "94ce0c940adf41dfeff4fab707c4f834": {
+    "titleFr": "Agent Hermes canary canary.20261229T064713Z-v1.1.2",
+    "summaryFr": "Agent Hermes v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Date de sortie : 29 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "9df4ca96ac1edad7e8f4483277add024": {
+    "titleFr": "v0.4.0-rc.2",
+    "summaryFr": "中文 | Français 问题修复 write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205 Corrections de bugs Les nouveaux fichiers créés via write, apply_patch et des outils similaires utilisent désormais l’autorisation 0644 au lieu de l’autorisation précédente…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "9fcffe069acf8fb8edd69e39f6a4e7f1": {
+    "titleFr": "Fanfare de Pélican jouant des chants de Noël",
+    "summaryFr": "Pour le jour de Noël, j'ai demandé à Claude (Opus 5.6) de créer cette scène animée représentant un orchestre de cuivres composé de pélicans jouant des chants de Noël classiques devant un public de phoques communs qui se régalent de sucettes. Ne manquez pas la diva pélican cachée dans la boîte cadeau à l'arrière…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "a1cfbeb04a138a71d4578a2fa172401a": {
+    "titleFr": "0.181.0-alpha.34",
+    "summaryFr": "Version 0.181.0-alpha.34",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "ac888af1368ca039ee73c571d7c28534": {
+    "titleFr": "v1.12.0",
+    "summaryFr": "Modification Modification de la description de l’installation de Radius MCP Modification des erreurs de connexion et de connexion expirée du forfait Google AI Ultra pour indiquer « Veuillez vous reconnecter » au lieu de « Exécuter /login pour vous reconnecter » Correction Correction d’un ReDoS modéré dans la plage de versions p…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "b7d75c02f3a6af1f588f6ba1361d25de": {
+    "titleFr": "Hermes Agent v1.1.2",
+    "summaryFr": "Hermes Agent v1.1.2 Date de sortie : 27 décembre 2026 Version correctif. Cette version regroupe les 343 PR fusionnées depuis la v1.1.1 dans une version stable pour chaque canal : les applications de bureau (macOS .dmg/.zip, installateurs Windows, AppImages Linux), le Micr…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "b8412bc2e0a3b2a500d27c3680ee1c43": {
+    "titleFr": "Comment WEX a créé une passerelle MCP partagée et sensible à l'identité pour les personnes et les agents avec Amazon Bedrock AgentCore",
+    "summaryFr": "Comment WEX et AWS Professional Services ont créé une passerelle MCP (Model Context Protocol) partagée et sensible à l'identité sur Amazon Bedrock AgentCore. Elle offre à près de 6 500 personnes et à un nombre croissant d’agents d’IA un accès régi et authentifié par Okta aux systèmes d’entreprise tels que…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "b9e85b581d8bd538af2ba5f086dd6822": {
+    "titleFr": "2026 dans le domaine de l’IA",
+    "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Comment les agents d'IA sont-ils passés du traitement d'une seule note vocale au travail en équipes de cent personnes ? En moins de cinq minutes, nous revenons sur l’année 2026 dans le domaine de l’IA, depuis les débuts viraux d’OpenClaw jusqu’aux modèles de codage à poids ouverts qui fonctionnent hors ligne sur un ordinateur portable. Nous passons également en revue…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "ba80daa478b72837ec71e5a8b88909dc": {
+    "titleFr": "Agent Hermes canary canary.20261230T064714Z-v1.1.2",
+    "summaryFr": "Agent Hermes v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2) Date de sortie : 30 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "bafd8ac9ab33159e960c2c39cdf1c3da": {
+    "titleFr": "JetBrains 7.2.1",
+    "summaryFr": "Ajout des sessions Kilo Cloud hébergées dans Agent Manager, partageant l'interface de l'éditeur de l'arborescence de travail avec les sessions locales, y compris les lignes de session, les groupes de dates, les badges, les indicateurs d'activité et l'actualisation à partir du menu de la ligne. Gestion des espaces de travail dans le cloud : création, changement…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "bb900b20f59130d734834afe1b32aa41": {
+    "titleFr": "Une approche holistique renforcée par l’IA pour l’entretien des bâtiments",
+    "summaryFr": "arXiv :2612.45553v1 Type d’annonce : nouveau Résumé : Dans les bâtiments commerciaux, le plan de maintenance préventive est l’artefact qui transforme la connaissance du parc d’actifs techniques en interventions programmées. Sa qualité dépend de liens qui sont rarement vérifiés ensemble…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "bbdea55fa5f3f5a218aebc9da2bf8843": {
+    "titleFr": "Protections cryptanalytiques dédiées pour Gemini",
+    "summaryFr": "Article issu du blog de Google DeepMind.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "bde8dc18c32ae0e18e7081a07d577814": {
+    "titleFr": "Quoi de neuf dans Transformers.js 4.4 ?",
+    "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Nous venons de publier Transformers.js 4.4. Voici trois choses que vous pouvez essayer avec : 1. Lire un appel d'outil directement à partir du message de chat lorsque votre tokeniseur dispose d'un modèle de réponse. 2. Laisser un modèle de raisonnement réfléchir avant qu'il n'ait à suivre votre JS…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "c7700594bd4e0499727bd7ff26dbd5e3": {
+    "titleFr": "Vous ne pouvez pas forcer les gens à réparer les choses : un entretien avec Colin Percival",
+    "summaryFr": "Mon commentaire sur « You Can't Force People to Fix Things : An Interview with Colin Percival » — Hacker News. Depuis que j'ai commencé à me consacrer sérieusement aux agents de codage, j'ai remarqué que ma tolérance à la dette technique a BEAUCOUP diminué. Auparavant…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "c9569ee6c5c3cd6d6bcd175354658cf9": {
+    "titleFr": "La feuille de route pour maîtriser les agents d’IA : nos 26 articles les plus lus de 2026",
+    "summaryFr": "Dans cet article, vous apprendrez comment passer de votre premier appel d’outil à un agent d’IA sécurisé et prêt pour la production en suivant 26 de nos...",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "ccebd6b6d8e519ee54c5dbf3354936dd": {
+    "titleFr": "Créez un agent d’IA local pendant les vacances : un projet de week-end avec des petits modèles de langage",
+    "summaryFr": "Dans cet article, vous allez apprendre à créer un agent d'IA capable d'appeler des outils et qui fonctionne entièrement sur votre propre ordinateur, à l'aide d'un petit modèle de langage,...",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "dbf04b912261048f98d12c5f4b538eca": {
+    "titleFr": "opencode-native 0.1.0-preview.10",
+    "summaryFr": "opencode-native est un nouveau client de terminal pour OpenCode, écrit en Rust. Il ressemble et fonctionne comme l’interface en mode texte d’OpenCode et utilise le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté le t… complet.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "e271ef85202dc079e0e10619de53d623": {
+    "titleFr": "Apprendre aux agents d’IA à dire « Je ne sais pas » : abstention et remontée en Python",
+    "summaryFr": "Dans cet article, vous allez apprendre à créer un routeur d’abstention et de remontée léger qui permet à un agent d’IA de décider quand répondre, poser des questions...",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "ec598672d7f6d5d75c88ea5b9be4bb82": {
+    "titleFr": "Quelles sont les nouveautés de Transformers.js 4.4 ? Analyse des réponses, sortie structurée et plus encore",
+    "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Demandez à Gemma, à Qwen et à LFM quelle est la météo à Berne et vous verrez trois façons différentes d'écrire le même appel d'outil. Comment extraire le nom de la ville des trois ? Dans Transformers.js 4.4, le pipeline de chat peut utiliser un modèle de réponse à partir du token…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "f054df246908a554d0dec966d1dea2dc": {
+    "titleFr": "Version v0.34.0-nightly.20261230.e1193db4",
+    "summaryFr": "Test des modifications apportées (serve) : deflake readonly-diagnosis forbidden-tool process timeouts par @qwen-code-dev-bot dans #22981 feat(managed-agent) : intégration de la détection autorisée de l'espace de travail et de la session Git dans main par @wenshao dans #22910 feat(managed) : i…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "f8b5f8a45a48c1efda736e34f43077a4": {
+    "titleFr": "rc.1-v1.1.2",
+    "summaryFr": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798421770,\"commit\":\"d8…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "f9dbd93bb38d109d939149571e72ca8b": {
+    "titleFr": "Qwen Code Bun AOT Aperçu bun-aot-preview-v0.35.0",
+    "summaryFr": "Activation des archives d’aperçu Bun AOT pour Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signées et notariées) compilées à partir de 40370ac804f404ee8e6bcc88ba2a418ba39ffc80 (version 0.35.0 de l’interface de ligne de commande). Cette version préliminaire utilise une balise bun-aot-preview-v* isolée…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "fbb2eb6131b9bf362031f92885883985": {
+    "titleFr": "Les fins et les débuts",
+    "summaryFr": "Fin et début Le bilan de fin d'année d'Armin Ronacher sur l'état actuel de l'ingénierie agentique et sur ce qui doit suivre. Il y a beaucoup de choses à méditer dans cet article. Je partage l'inquiétude d'Armin quant au fait que les personnes qui ont choisi de ne pas participer à…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T12:55:45.233Z"
+  }
+}

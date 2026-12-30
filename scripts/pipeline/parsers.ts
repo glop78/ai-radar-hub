@@ -480,6 +480,165 @@ export function parseClawLabsModels(
   return offers;
 }
 
+function parseRateLimitNumber(raw: unknown): number | null {
+  if (typeof raw === 'number' && Number.isFinite(raw)) return raw;
+  const str = asString(raw).toLowerCase();
+  if (!str || str.includes('not published') || str.includes('variable') || str.includes('unknown')) {
+    return null;
+  }
+  const match = str.match(/(\d+(?:[.,]\d+)?)/);
+  if (!match) return null;
+  const value = Number(match[1].replace(',', '.'));
+  return Number.isFinite(value) && value >= 0 ? value : null;
+}
+
+/**
+ * Parses surendranb/free-inference/data/providers.json (verified 2026-12-30 format:
+ * `{ providers: [{ name, url, free_type, notes, verified, models: [{ name, cost, context_tokens, modality, rpm, rpd, tpm }] }] }`).
+ */
+export function parseFreeInferenceProviders(
+  payload: unknown,
+  sourceUrl: string,
+  checkedAt: string,
+): FreeModelOffer[] {
+  const root = asRecord(payload);
+  const providers = asArray(root?.providers ?? (Array.isArray(payload) ? payload : []));
+  const offers: FreeModelOffer[] = [];
+
+  for (const prov of providers) {
+    const pRec = asRecord(prov);
+    if (!pRec) continue;
+    const providerName = asString(pRec.name);
+    if (!providerName) continue;
+
+    const freeType = asString(pRec.free_type).toLowerCase();
+    const notes = asString(pRec.notes);
+    const notesLower = notes.toLowerCase();
+    const verifiedDate = asString(pRec.verified);
+    const itemCheckedAt = toSafeIso(verifiedDate, checkedAt);
+
+    let cardReq: CardRequirement = 'unknown';
+    if (notesLower.includes('no credit card')) {
+      cardReq = 'none';
+    } else if (freeType.includes('trial credits')) {
+      cardReq = 'card_trial';
+    } else if (freeType.includes('promo free')) {
+      cardReq = 'none';
+    } else if (freeType.includes('rate-limited free')) {
+      cardReq = notesLower.includes('credit card required') ? 'card_trial' : 'none';
+    }
+
+    const provUrl = sanitizeLinkUrl(asString(pRec.url) || sourceUrl, sourceUrl);
+    const models = asArray(pRec.models);
+
+    const quotaFallback =
+      stripHtmlToText(
+        `${asString(pRec.free_type) || 'Palier gratuit'} — ${notes || 'free-inference'}`,
+        140,
+      ) || 'Palier gratuit (surendranb/free-inference)';
+
+    if (models.length === 0) {
+      offers.push({
+        id: `fi-${hashString(providerName)}`,
+        provider: providerName.slice(0, 80),
+        modelName: `${providerName} (free tier)`,
+        modelId: providerName.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 140),
+        contextTokens: 0,
+        quotaSummary: quotaFallback,
+        rpm: null,
+        rpd: null,
+        tpm: null,
+        tools: false,
+        vision: false,
+        reasoning: false,
+        openaiCompat: true,
+        useCases: [],
+        verification_tier: 'community_feed',
+        source_url: provUrl,
+        checked_at: itemCheckedAt,
+        evidence_excerpt: stripHtmlToText(`free-inference ${providerName}: ${notes || freeType}`, 380),
+        data_policy: 'unknown',
+        card_requirement: cardReq,
+        eea_status: inferEeaStatus(providerName),
+        expires_at: null,
+      });
+      continue;
+    }
+
+    // Keep up to 3 representative $0 models per provider to avoid flooding the catalog
+    let addedForProvider = 0;
+    for (const m of models) {
+      if (addedForProvider >= 3) break;
+      const mRec = asRecord(m);
+      if (!mRec) continue;
+      const cost = asString(mRec.cost).toLowerCase();
+      if (cost && cost !== '$0' && cost !== '0' && !cost.includes('free')) continue;
+
+      const modelName = asString(mRec.name);
+      if (!modelName) continue;
+      const contextTokens = Math.max(0, Math.round(asNumber(mRec.context_tokens) ?? 0));
+      const modality = asString(mRec.modality).toLowerCase();
+      const vision = modality.includes('vision') || modality.includes('image') || modality.includes('multimodal');
+      const reasoning = /reason|r1|think/i.test(modelName);
+      const tools = modality === 'code' || modality === 'chat';
+      const rpm = parseRateLimitNumber(mRec.rpm);
+      const rpd = parseRateLimitNumber(mRec.rpd);
+      const tpm = parseRateLimitNumber(mRec.tpm);
+      const quotaBits = [
+        asString(pRec.free_type),
+        rpd !== null ? `${rpd} RPD` : '',
+        rpm !== null ? `${rpm} RPM` : '',
+      ].filter(Boolean);
+
+      offers.push({
+        id: `fi-${hashString(providerName + modelName)}`,
+        provider: providerName.slice(0, 80),
+        modelName: modelName.slice(0, 120),
+        modelId: modelName.slice(0, 140),
+        contextTokens,
+        quotaSummary: stripHtmlToText(quotaBits.join(' · ') || quotaFallback, 140),
+        rpm,
+        rpd,
+        tpm,
+        tools,
+        vision,
+        reasoning,
+        openaiCompat: true,
+        useCases: inferUseCases({
+          contextTokens,
+          tools,
+          vision,
+          modelId: modelName,
+          dataPolicy: 'unknown',
+        }),
+        verification_tier: 'community_feed',
+        source_url: provUrl,
+        checked_at: toSafeIso(asString(mRec.verified) || verifiedDate, checkedAt),
+        evidence_excerpt: stripHtmlToText(
+          `free-inference ${providerName} · ${modelName} (${asString(mRec.cost) || '$0'}) : ${notes || asString(pRec.free_type)}`,
+          380,
+        ),
+        data_policy: 'unknown',
+        card_requirement: cardReq,
+        eea_status: inferEeaStatus(providerName),
+        expires_at: null,
+      });
+      addedForProvider += 1;
+    }
+  }
+
+  return offers;
+}
+
+const AI_KEYWORD_FILTER_RE =
+  /(?:^|[\s'’"«»(\[,:;./-])(?:ia|ai|llm|llms|gpt|gpt-\d+|claude|gemini|mistral|deepseek|llama|qwen|openai|anthropic|deepmind|hugging\s?face|open[\s-]?source|gratuit\w*|free\s+(?:tier|api|model|models)|quota\w*|api|rag|mcp|agent\w*|inf[ée]rence|inference|mod[èe]le\w*|model\w*|token\w*|benchmark\w*|copilot|codex|cursor|cline|opencode|ollama|transformer\w*|neural|machine\s+learning|apprentissage\s+automatique|cyberattaque\w*\s+ia|skill\.md)(?:$|[\s'’"«»)\],:;./-])/i;
+
+/** Strict AI/LLM/open-source/gratuit keyword filter for generalist FR/EN feeds. */
+export function matchesAiKeywordFilter(title: string, summary = ''): boolean {
+  const haystack = `${title} ${summary}`;
+  return AI_KEYWORD_FILTER_RE.test(haystack);
+}
+
 export function parseModelsDevApi(
   payload: unknown,
   sourceUrl: string,
@@ -578,10 +737,14 @@ export function parseHnAlgolia(
     const points = asNumber(rec.points) ?? 0;
     const comments = asNumber(rec.num_comments) ?? 0;
 
+    const summaryText = `Signal Hacker News (${points} pts, ${comments} comm.) : consulter la source originale pour vérification.`;
     items.push({
       id: `hn-${hashString(objectId)}`,
       title,
-      summaryFr: `Signal Hacker News (${points} pts, ${comments} comm.) : consulter la source originale pour vérification.`,
+      summaryFr: summaryText,
+      titleOriginal: title,
+      summaryOriginal: summaryText,
+      lang: 'en',
       sourceName: 'Hacker News (Algolia)',
       tags: ['Communauté', 'HN'],
       clusterSize: 1,
@@ -649,8 +812,10 @@ export function parseFeedXml(
   const rdf = asRecord(root['rdf:RDF']);
   const rdfItems = asArray(rdf?.item);
 
+  const lang = source.lang ?? 'en';
   const combinedRss = rssItems.length > 0 ? rssItems : rdfItems;
-  for (const rawItem of combinedRss.slice(0, maxItems)) {
+  for (const rawItem of combinedRss) {
+    if (items.length >= maxItems) break;
     const rec = asRecord(rawItem);
     if (!rec) continue;
     const title = stripHtmlToText(asString(rec.title), 180);
@@ -661,15 +826,23 @@ export function parseFeedXml(
       asString(rec.description || rec['content:encoded'] || rec.summary),
       260,
     );
+    if (source.keywordFilter && !matchesAiKeywordFilter(title, desc)) {
+      continue;
+    }
     const publishedAt = toSafeIso(
       asString(rec.pubDate || rec['dc:date'] || rec.published),
       checkedAt,
     );
+    const summaryText = desc || `Entrée issue de ${source.name}.`;
 
     items.push({
       id: `${source.id}-${hashString(canonicalizeUrl(safeUrl) + title)}`,
       title,
-      summaryFr: desc || `Entrée issue de ${source.name}.`,
+      summaryFr: summaryText,
+      titleOriginal: title,
+      summaryOriginal: summaryText,
+      lang,
+      ...(lang === 'fr' ? { translationStatus: 'native_fr' as const } : {}),
       sourceName: source.name,
       tags: source.tags,
       clusterSize: 1,
@@ -690,10 +863,11 @@ export function parseFeedXml(
     return items;
   }
 
-  // Atom (<feed><entry>...) — GitHub Releases & YouTube RSS (metadata only)
+  // Atom (<feed><entry>...) — GitHub Releases, Simon Willison & YouTube RSS (metadata only)
   const feed = asRecord(root.feed);
   const entries = asArray(feed?.entry);
-  for (const rawEntry of entries.slice(0, maxItems)) {
+  for (const rawEntry of entries) {
+    if (items.length >= maxItems) break;
     const rec = asRecord(rawEntry);
     if (!rec) continue;
     const title = stripHtmlToText(asString(rec.title), 180);
@@ -705,6 +879,9 @@ export function parseFeedXml(
       asString(rec.content) ||
       asString(mediaGroup?.['media:description']);
     const desc = stripHtmlToText(rawSummary, 240);
+    if (source.keywordFilter && !matchesAiKeywordFilter(title, desc)) {
+      continue;
+    }
     const publishedAt = toSafeIso(
       asString(rec.updated || rec.published),
       checkedAt,
@@ -713,11 +890,16 @@ export function parseFeedXml(
       source.kind === 'youtube_rss'
         ? 'Métadonnées vidéo YouTube (sans transcription cloud) : '
         : '';
+    const summaryText = `${summaryPrefix}${desc || `Publication détectée sur ${source.name}.`}`;
 
     items.push({
       id: `${source.id}-${hashString(canonicalizeUrl(safeUrl) + title)}`,
       title,
-      summaryFr: `${summaryPrefix}${desc || `Publication détectée sur ${source.name}.`}`,
+      summaryFr: summaryText,
+      titleOriginal: title,
+      summaryOriginal: summaryText,
+      lang,
+      ...(lang === 'fr' ? { translationStatus: 'native_fr' as const } : {}),
       sourceName: source.name,
       tags: source.tags,
       clusterSize: 1,

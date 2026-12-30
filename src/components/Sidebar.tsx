@@ -5,6 +5,7 @@ import {
   GitCompareArrows,
   LayoutDashboard,
   Layers,
+  Lightbulb,
   Newspaper,
   PanelLeftClose,
   PanelLeftOpen,
@@ -71,6 +72,14 @@ export const NAV_ITEMS: NavItem[] = [
     path: '/generateur',
     phaseNote: 'M6',
     icon: FileCode2,
+  },
+  {
+    id: 'astuces',
+    label: 'Astuces pratiques',
+    shortLabel: 'Astuces',
+    path: '/astuces',
+    phaseNote: 'M8',
+    icon: Lightbulb,
   },
   {
     id: 'statut',

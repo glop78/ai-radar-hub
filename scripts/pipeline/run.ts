@@ -2,8 +2,10 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import type { ChangelogEvent, FreeModelOffer } from '../../src/shared/schemas';
 import { runRadarPipeline } from './orchestrator';
+import { loadTranslationsCache, saveTranslationsCache } from './translate';
 
 const OUT_DIR = path.resolve(process.cwd(), 'public', 'data');
+const TRANSLATIONS_CACHE_PATH = path.join(OUT_DIR, 'translations-cache.json');
 const SOURCES_LOG_PATH = path.resolve(process.cwd(), '.agent', 'SOURCES_VERIFIED.json');
 
 async function readJsonIfExists<T>(filePath: string): Promise<T | undefined> {
@@ -22,11 +24,13 @@ async function main() {
   const previousChangelog = await readJsonIfExists<ChangelogEvent[]>(
     path.join(OUT_DIR, 'changelog.json'),
   );
+  const translationsCache = await loadTranslationsCache(TRANSLATIONS_CACHE_PATH);
 
   const bundle = await runRadarPipeline({
     env: process.env,
     previousModels,
     previousChangelog,
+    translationsCache,
     concurrency: 6,
   });
 
@@ -67,6 +71,7 @@ async function main() {
       `${JSON.stringify(bundle.meta, null, 2)}\n`,
       'utf-8',
     ),
+    saveTranslationsCache(TRANSLATIONS_CACHE_PATH, bundle.translationsCache),
   ]);
 
   const sourcesReport = {
@@ -109,6 +114,7 @@ async function main() {
       news: bundle.meta.newsCount,
       changelog: bundle.meta.changelogCount,
       alerts: bundle.meta.alertsCount,
+      translations: bundle.translationStats,
     }, null, 2),
   );
 }

@@ -7,6 +7,7 @@ export const RouteIdSchema = z.enum([
   'alertes',
   'comparateur',
   'generateur',
+  'astuces',
   'statut',
 ]);
 export type RouteId = z.infer<typeof RouteIdSchema>;
@@ -114,6 +115,16 @@ export const ProviderSummarySchema = ProvenanceSchema.extend({
 }).strict();
 export type ProviderSummary = z.infer<typeof ProviderSummarySchema>;
 
+export const NewsLangSchema = z.enum(['fr', 'en']);
+export type NewsLang = z.infer<typeof NewsLangSchema>;
+
+export const TranslationStatusSchema = z.enum([
+  'native_fr',
+  'auto_fr',
+  'untranslated',
+]);
+export type TranslationStatus = z.infer<typeof TranslationStatusSchema>;
+
 export const NewsItemSchema = ProvenanceSchema.extend({
   id: z.string().min(1),
   title: z.string().min(1),
@@ -123,6 +134,10 @@ export const NewsItemSchema = ProvenanceSchema.extend({
   clusterSize: z.number().int().positive(),
   publishedAt: IsoDateTimeSchema,
   canonicalHash: z.string().min(8).optional(),
+  titleOriginal: z.string().min(1).optional(),
+  summaryOriginal: z.string().min(1).optional(),
+  lang: NewsLangSchema.optional(),
+  translationStatus: TranslationStatusSchema.optional(),
 }).strict();
 export type NewsItem = z.infer<typeof NewsItemSchema>;
 
@@ -238,6 +253,69 @@ export const RadarSnapshotSchema = z
   })
   .strict();
 export type RadarSnapshot = z.infer<typeof RadarSnapshotSchema>;
+
+export const TranslationProviderSchema = z.enum([
+  'openrouter',
+  'cloudflare_ai',
+  'mymemory',
+]);
+export type TranslationProvider = z.infer<typeof TranslationProviderSchema>;
+
+export const TranslationCacheEntrySchema = z
+  .object({
+    titleFr: z.string().min(1),
+    summaryFr: z.string().min(1),
+    provider: TranslationProviderSchema,
+    translatedAt: IsoDateTimeSchema,
+  })
+  .strict();
+export type TranslationCacheEntry = z.infer<typeof TranslationCacheEntrySchema>;
+
+export const TranslationsCacheSchema = z.record(
+  z.string().min(1),
+  TranslationCacheEntrySchema,
+);
+export type TranslationsCache = z.infer<typeof TranslationsCacheSchema>;
+
+export const TipCategorySchema = z.enum([
+  'couts_tokens',
+  'prompt_caching',
+  'memoire_agent',
+  'fiabilite_api',
+  'endpoints_gratuits',
+  'securite',
+  'ecosysteme_agents',
+  'modeles_2026',
+]);
+export type TipCategory = z.infer<typeof TipCategorySchema>;
+
+export const TipCodeSnippetSchema = z
+  .object({
+    label: z.string().min(1),
+    language: z.string().min(1),
+    code: z.string().min(1),
+  })
+  .strict();
+export type TipCodeSnippet = z.infer<typeof TipCodeSnippetSchema>;
+
+export const TipCardSchema = z
+  .object({
+    id: z.string().min(1),
+    title: z.string().min(1),
+    category: TipCategorySchema,
+    summary: z.string().min(1),
+    checklist: z.array(z.string().min(1)).min(2).max(6),
+    codeSnippet: TipCodeSnippetSchema.optional(),
+    caveat: z.string().optional(),
+    tags: z.array(z.string().min(1)).min(1).max(6),
+    updatedAt: z.string().min(1),
+    verification_tier: VerificationTierSchema,
+    source_url: SafeHttpUrlSchema.optional(),
+  })
+  .strict();
+export type TipCard = z.infer<typeof TipCardSchema>;
+
+export const TipsFileSchema = z.array(TipCardSchema);
 
 export const ModelsFileSchema = z.array(FreeModelOfferSchema);
 export const ProvidersFileSchema = z.array(ProviderSummarySchema);

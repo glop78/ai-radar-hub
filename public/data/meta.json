@@ -1,15 +1,15 @@
 {
   "snapshotMode": "live_cache",
-  "generatedAt": "2026-12-30T11:28:05.172Z",
+  "generatedAt": "2026-12-30T12:55:45.233Z",
   "referenceDate": "2026-12-30",
-  "runtimeModeLabel": "Collecte vérifiée (28 sources HTTP 200)",
-  "verifiedSourcesCount": 28,
-  "totalSourcesCount": 33,
+  "runtimeModeLabel": "Collecte vérifiée (38 sources HTTP 200)",
+  "verifiedSourcesCount": 38,
+  "totalSourcesCount": 43,
   "modelsCount": 250,
-  "noCardModelsCount": 35,
-  "providersCount": 72,
+  "noCardModelsCount": 83,
+  "providersCount": 79,
   "newsCount": 120,
-  "changelogCount": 21,
-  "alertsCount": 21,
+  "changelogCount": 36,
+  "alertsCount": 36,
   "pipelineVersion": "2026.12"
 }

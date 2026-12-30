@@ -8,6 +8,8 @@ import {
   NewsFileSchema,
   PipelineMetaSchema,
   ProvidersFileSchema,
+  TipsFileSchema,
+  TranslationsCacheSchema,
 } from '../../src/shared/schemas';
 
 const DATA_DIR = path.resolve(process.cwd(), 'public', 'data');
@@ -20,6 +22,8 @@ const FILE_CHECKS = [
   { name: 'alerts.json', schema: AlertsFileSchema },
   { name: 'health.json', schema: HealthFileSchema },
   { name: 'meta.json', schema: PipelineMetaSchema },
+  { name: 'translations-cache.json', schema: TranslationsCacheSchema },
+  { name: 'tips.json', schema: TipsFileSchema },
 ] as const;
 
 async function main() {
@@ -34,7 +38,11 @@ async function main() {
         ok = false;
         console.error(`FAIL ${check.name}:`, parsed.error.issues.slice(0, 3));
       } else {
-        const count = Array.isArray(parsed.data) ? parsed.data.length : 1;
+        const count = Array.isArray(parsed.data)
+          ? parsed.data.length
+          : typeof parsed.data === 'object' && parsed.data !== null && check.name === 'translations-cache.json'
+            ? Object.keys(parsed.data).length
+            : 1;
         console.log(`OK   ${check.name} (${count})`);
       }
     } catch (error) {

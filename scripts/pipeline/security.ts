@@ -142,7 +142,25 @@ function decodeEntities(value: string): string {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;|&apos;|&#x27;/gi, "'")
-    .replace(/&nbsp;/g, ' ');
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d{2,6});/g, (match, dec) => {
+      const code = Number(dec);
+      if (!Number.isInteger(code) || code < 32 || code > 0x10ffff) return match;
+      try {
+        return String.fromCodePoint(code);
+      } catch {
+        return match;
+      }
+    })
+    .replace(/&#x([0-9a-f]{2,6});/gi, (match, hex) => {
+      const code = Number.parseInt(hex, 16);
+      if (!Number.isInteger(code) || code < 32 || code > 0x10ffff) return match;
+      try {
+        return String.fromCodePoint(code);
+      } catch {
+        return match;
+      }
+    });
 }
 
 export function stripHtmlToText(input: string, maxLen = 320): string {

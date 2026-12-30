@@ -1,6 +1,7 @@
 import type { RadarSnapshot, RouteId } from '../shared/schemas';
 import { ActusView } from './actus/ActusView';
 import { AlertesView } from './alertes/AlertesView';
+import { AstucesView } from './astuces/AstucesView';
 import { ComparateurView } from './comparateur/ComparateurView';
 import { GenerateurView } from './generateur/GenerateurView';
 import { GratuitsView } from './gratuits/GratuitsView';
@@ -27,6 +28,8 @@ export function ModuleView({
     return (
       <GratuitsView
         offers={snapshot.offers}
+        changelog={snapshot.changelog}
+        generatedAt={snapshot.generatedAt}
         isLive={isLive}
         onNotify={onNotify}
       />
@@ -73,6 +76,10 @@ export function ModuleView({
         onNotify={onNotify}
       />
     );
+  }
+
+  if (route === 'astuces') {
+    return <AstucesView onNotify={onNotify} />;
   }
 
   return (

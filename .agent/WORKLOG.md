@@ -86,3 +86,30 @@
 - **Documentation & licence** : `README.md`, `docs/ARCHITECTURE.md`, `docs/SOURCES_AND_LIMITS.md`, `docs/CUSTOMIZATION.md`, `LICENSE` (MIT), `MANIFEST.json`.
 - **Nettoyage** : suppression de la copie dupliquée non référencée `src/assets/images/`, `local-collector/__pycache__/` et `.playwright-cli/`.
 - **Preuves finales** : `44/44` tests unitaires pass, `pipeline:check` `7/7` OK, `tsc --noEmit` OK, `npm run build` & `VITE_STATIC_MODE=true npm run build` OK, `py_compile` OK, workflows épinglés/valides, `secrets=0`, `innerHTML=0`.
+
+## Tour 7 — 2026-12-30 (Enrichissement données FR, traduction en cascade & fiches pratiques)
+- **Schémas (`src/shared/schemas.ts`)** : ajout rétrocompatible des champs optionnels `titleOriginal`, `summaryOriginal`, `lang` (`fr|en`) et `translationStatus` (`native_fr|auto_fr|untranslated`) sur `NewsItemSchema` (`.strict()`), plus `TranslationCacheEntrySchema`, `TranslationsCacheSchema`, `TipCardSchema` et `TipsFileSchema`.
+- **Traduction frugale (`scripts/pipeline/translate.ts`)** : cache persistant `public/data/translations-cache.json` (clé SHA-256 `URL canonique + titre`), cascade gratuite (OpenRouter `:free` batch JSON → Cloudflare Workers AI `@cf/meta/m2m100-1.2b` → MyMemory API publique découpée `< 450` octets UTF-8, `de=MYMEMORY_EMAIL` optionnel, plafond `40` articles/run, coupe-circuit quota `429`), repli propre `untranslated`.
+- **Sources vérifiées HTTP 200 (`scripts/pipeline/sources.ts` & `parsers.ts`)** : ajout FR natives (`ActuIA`, `Next.ink`, `Numerama`, `Siècle Digital`, `Korben` avec filtre mots-clés IA/LLM/open-source/gratuit strict sur les flux généralistes), EN expertes (`Simon Willison`, `MIT News CSAIL`, `Machine Learning Mastery`, `Import AI`) et catalogue GitHub `surendranb/free-inference` (`83` offres extraites dont Requesty `200 RPD` et OpenCode Zen `1M`). Décodage sûr des entités numériques (`&#8217;` → `’`) dans `scripts/pipeline/security.ts`.
+- **Fiches pratiques (`public/data/tips.json`)** : 14 fiches actionnables FR validées Zod couvrant économie de tokens, prompt caching, `AGENTS.md`/`memory-bank`, HTTP `429`, endpoints gratuits, sécurité sandbox/SSRF, MCP vs `SKILL.md` (SEP-2640) et DeepSeek V4.1 Flash 1214.
+- **Preuves exécutables** :
+  - `npx --yes tsx --test src/utils/radar.test.ts src/utils/p4.test.ts src/utils/p5.test.ts scripts/pipeline/pipeline.test.ts scripts/pipeline/translate.test.ts server/server.test.ts` → **50/50 pass**.
+  - Double `npm run pipeline:sync` → **38 sources HTTP 200**, `models=250` (`noCardModels=83`), `providers=79`, `news=120` (`nativeFr=23`), `translations-cache=56` (`cacheHits=39` au 2e run, coupe-circuit MyMemory vérifié en réel), `0` entité numérique résiduelle.
+  - `npm run pipeline:check` → **9/9 Zod OK**.
+  - `tsc --noEmit` / `compile_applet` / `lint_applet` → **OK**.
+  - `.github/workflows/` non modifié.
+
+## Tour 8 — 2026-12-30 (Lisibilité `/actus` & `/`, page `/astuces`, bandeaux `/gratuits` & propreté dépôt)
+- **Vue d'ensemble `/` & `/actus`** : bloc `Briefing du jour` (5 actus éditoriales FR + temps de lecture estimé), extraction `OverviewBottomGrid.tsx` et `NewsCard.tsx` (tous `< 350` lignes), filtre de langue (`Toutes langues` / `Français natif` / `Traduites FR` / `Original EN`), bascule « Voir l’original / Voir en FR » dans les cartes et dans `NewsReaderDrawer.tsx` (`max-w-[65ch]`, `15.5px`, `leading-[1.65]`).
+- **Page `/astuces`** : ajoutée à la sidebar (`M8`) et à `Cmd+K`, chargeur subpath-safe `useTips.ts` validant `public/data/tips.json` (`14` fiches dont `7` avec `codeSnippet` copiable en 1 clic), filtrage sur 6 catégories + favoris `localStorage`.
+- **Page `/gratuits`** : bandeaux visuels cliquables (`GratuitsBucketsBar.tsx`) séparant `Permanent sans CB`, `Dépôt unique`, `Promo / Essai` et `Retiré / 402` + horodatage relatif de dernière vérification ; extraction `GratuitsCardsGrid.tsx` (`GratuitsView.tsx` à `347` lignes).
+- **Propreté & déploiement** : cron décalé `55 */6 * * *` ajouté à `.github/workflows/deploy-gh-pages.yml` (SHAs préservés), `og:url` / `og:image` / `twitter:image` / `canonical` mis sur `https://actu-ia.duckdns.org/` dans `index.html` (manifest & icônes PWA relatifs préservés), `.aistudio/` ajouté à `.gitignore`, `bun.lock` conservé car `package-lock.json` est absent.
+- **Corrections trouvées en QA navigateur réel (`playwright-cli`)** :
+  1. `buildDailyBriefing` plaçait 5 tags bruts de releases GitHub (`0.181.0-alpha.34`, etc.) en tête du Briefing du jour → corrigé dans `src/utils/actus.ts` (priorité éditoriale FR + test de non-régression dans `src/utils/ux.test.ts`).
+  2. Espacement `Rechercher… ⌘K` légèrement serré dans `TopBar.tsx` → `gap-3` et badge `<kbd>` cadré.
+- **Preuves exécutables (après dernier edit)** :
+  - `npx --yes tsx --test ...` (7 fichiers) → **54/54 pass**.
+  - `npm run pipeline:check` → **9/9 Zod OK**.
+  - `tsc --noEmit` (`lint_applet`), `compile_applet`, `VITE_STATIC_MODE=true npm run build` → **OK**.
+  - `playwright-cli` (`1440×900` dark & light + `390×844` mobile) : Briefing du jour vérifié (5 articles FR éditoriaux), `/actus` (`120` articles), `/astuces` (`14` fiches, `7` blocs code), `/gratuits` (`83` lignes, 4 bandeaux), **0 erreur console, 0 warning, 0 débordement horizontal**.
+

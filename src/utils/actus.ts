@@ -3,11 +3,13 @@ import type { NewsItem } from '../shared/schemas.ts';
 export type NewsPeriod = '24h' | '7d' | '30d' | 'all';
 export type NewsScope = 'all' | 'unread' | 'favorites' | 'hidden';
 export type NewsSort = 'recent' | 'sources' | 'title';
+export type NewsLangFilter = 'all' | 'native_fr' | 'auto_fr' | 'en';
 
 export interface ActusFilters {
   q: string;
   period: NewsPeriod;
   scope: NewsScope;
+  lang: NewsLangFilter;
   source: string;
   tag: string;
   sort: NewsSort;
@@ -17,10 +19,81 @@ export const DEFAULT_ACTUS_FILTERS: ActusFilters = {
   q: '',
   period: '30d',
   scope: 'all',
+  lang: 'all',
   source: 'all',
   tag: 'all',
   sort: 'recent',
 };
+
+export interface NewsLangBadge {
+  label: 'FR' | 'Traduit FR' | 'EN';
+  tone: 'accent' | 'cyan' | 'muted';
+  kind: 'native_fr' | 'auto_fr' | 'en';
+}
+
+export function getNewsLangBadge(item: NewsItem): NewsLangBadge {
+  if (item.translationStatus === 'native_fr' || item.lang === 'fr') {
+    return { label: 'FR', tone: 'accent', kind: 'native_fr' };
+  }
+  if (item.translationStatus === 'auto_fr') {
+    return { label: 'Traduit FR', tone: 'cyan', kind: 'auto_fr' };
+  }
+  if (item.translationStatus === 'untranslated' || item.lang === 'en') {
+    return { label: 'EN', tone: 'muted', kind: 'en' };
+  }
+  return { label: 'FR', tone: 'muted', kind: 'native_fr' };
+}
+
+export function hasDistinctTranslation(item: NewsItem): boolean {
+  const titleChanged = Boolean(
+    item.titleOriginal && item.titleOriginal.trim() !== item.title.trim(),
+  );
+  const summaryChanged = Boolean(
+    item.summaryOriginal && item.summaryOriginal.trim() !== item.summaryFr.trim(),
+  );
+  return titleChanged || summaryChanged;
+}
+
+export interface DailyBriefingResult {
+  items: NewsItem[];
+  readingMinutes: number;
+}
+
+function isReleaseNoteItem(item: NewsItem): boolean {
+  if (/\breleases\b/i.test(item.sourceName)) return true;
+  const trimmed = item.title.trim();
+  return /^(?:[a-z0-9._-]+\s+)?v?\d+\.\d+\.\d+(?:[-+._a-z0-9]*)?$/i.test(trimmed);
+}
+
+/** Selects up to `count` major FR-prioritized editorial stories for the compact daily briefing on /. */
+export function buildDailyBriefing(news: NewsItem[], count = 5): DailyBriefingResult {
+  const scoreLang = (item: NewsItem) => {
+    if (item.translationStatus === 'native_fr' || item.lang === 'fr') return 2;
+    if (item.translationStatus === 'auto_fr') return 1;
+    return 0;
+  };
+
+  const ranked = [...news].sort((a, b) => {
+    const aRelease = isReleaseNoteItem(a) ? 1 : 0;
+    const bRelease = isReleaseNoteItem(b) ? 1 : 0;
+    if (aRelease !== bRelease) return aRelease - bRelease;
+
+    const langDiff = scoreLang(b) - scoreLang(a);
+    const clusterDiff = b.clusterSize - a.clusterSize;
+    if (clusterDiff !== 0 && (b.clusterSize >= 2 || a.clusterSize >= 2)) {
+      return clusterDiff || langDiff;
+    }
+    return langDiff || Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+  });
+
+  const items = ranked.slice(0, Math.max(0, count));
+  const totalWords = items.reduce((sum, item) => {
+    const text = `${item.title} ${item.summaryFr}`.trim();
+    return sum + (text ? text.split(/\s+/).length : 0);
+  }, 0);
+  const readingMinutes = items.length === 0 ? 0 : Math.max(1, Math.ceil(totalWords / 180));
+  return { items, readingMinutes };
+}
 
 export interface NewsPreferences {
   readIds: string[];
@@ -144,6 +217,12 @@ export function filterAndSortNews(
     }
 
     if (filters.source !== 'all' && item.sourceName !== filters.source) return false;
+    if (filters.lang !== 'all') {
+      const badge = getNewsLangBadge(item);
+      if (filters.lang === 'native_fr' && badge.kind !== 'native_fr') return false;
+      if (filters.lang === 'auto_fr' && badge.kind !== 'auto_fr') return false;
+      if (filters.lang === 'en' && badge.kind !== 'en') return false;
+    }
     if (
       filters.tag !== 'all' &&
       !item.tags.some((t) => t.toLowerCase() === filters.tag.toLowerCase())
@@ -159,7 +238,7 @@ export function filterAndSortNews(
     }
 
     if (tokens.length > 0) {
-      const hay = `${item.title} ${item.summaryFr} ${item.sourceName} ${item.tags.join(' ')}`.toLowerCase();
+      const hay = `${item.title} ${item.titleOriginal ?? ''} ${item.summaryFr} ${item.summaryOriginal ?? ''} ${item.sourceName} ${item.tags.join(' ')}`.toLowerCase();
       if (!tokens.every((t) => hay.includes(t))) return false;
     }
 

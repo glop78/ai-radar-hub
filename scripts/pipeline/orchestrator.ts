@@ -14,6 +14,7 @@ import {
   type ProviderSummary,
   type RadarAlert,
   type SourceHealth,
+  type TranslationsCache,
 } from '../../src/shared/schemas';
 import {
   buildAlertsFromChangelog,
@@ -25,6 +26,7 @@ import {
 import {
   parseClawLabsModels,
   parseFeedXml,
+  parseFreeInferenceProviders,
   parseFreeLlmCatalog,
   parseFreeLlmProviders,
   parseHnAlgolia,
@@ -38,6 +40,11 @@ import {
   OPTIONAL_SEARCH_SOURCES,
   TIER_1_JSON_SOURCES,
 } from './sources';
+import {
+  DEFAULT_MAX_TRANSLATIONS_PER_RUN,
+  translateNewsItems,
+  type TranslateStats,
+} from './translate';
 
 export interface PipelineBundle {
   models: FreeModelOffer[];
@@ -47,12 +54,17 @@ export interface PipelineBundle {
   alerts: RadarAlert[];
   health: SourceHealth[];
   meta: PipelineMeta;
+  translationsCache: TranslationsCache;
+  translationStats: TranslateStats;
 }
 
 export interface RunPipelineOptions {
   env?: Record<string, string | undefined>;
   previousModels?: FreeModelOffer[];
   previousChangelog?: ChangelogEvent[];
+  translationsCache?: TranslationsCache;
+  maxTranslationsPerRun?: number;
+  disableTranslationNetwork?: boolean;
   concurrency?: number;
   nowIso?: string;
 }
@@ -145,6 +157,10 @@ export async function runRadarPipeline(
       count = items.length;
     } else if (src.parser === 'free_llm_catalog') {
       const items = parseFreeLlmCatalog(parsedJson, src.url, checkedAt);
+      collectedModels.push(...items);
+      count = items.length;
+    } else if (src.parser === 'free_inference') {
+      const items = parseFreeInferenceProviders(parsedJson, src.url, checkedAt);
       collectedModels.push(...items);
       count = items.length;
     } else if (src.parser === 'clawlabs') {
@@ -274,9 +290,30 @@ export async function runRadarPipeline(
   const finalModels = hasLiveModels
     ? deduplicateModels(collectedModels).slice(0, 250)
     : DEMO_SNAPSHOT.offers;
-  const finalNews = hasLiveNews
+  const dedupedNews = hasLiveNews
     ? deduplicateNews(collectedNews, 0.65).slice(0, 120)
     : DEMO_SNAPSHOT.news;
+
+  const translationResult = hasLiveNews
+    ? await translateNewsItems(dedupedNews, options.translationsCache ?? {}, {
+        env,
+        maxArticles: options.maxTranslationsPerRun ?? DEFAULT_MAX_TRANSLATIONS_PER_RUN,
+        nowIso: checkedAt,
+        disableNetwork: options.disableTranslationNetwork,
+      })
+    : {
+        items: dedupedNews,
+        cache: { ...(options.translationsCache ?? {}) },
+        stats: {
+          nativeFr: dedupedNews.length,
+          cacheHits: 0,
+          translated: 0,
+          untranslated: 0,
+          skippedCap: 0,
+          byProvider: { openrouter: 0, cloudflare_ai: 0, mymemory: 0 },
+        },
+      };
+  const finalNews = translationResult.items;
 
   const finalProviders = buildProviderSummaries(finalModels, checkedAt);
   const previousModels = options.previousModels ?? [];
@@ -321,5 +358,7 @@ export async function runRadarPipeline(
     alerts: AlertsFileSchema.parse(finalAlerts),
     health: HealthFileSchema.parse(health),
     meta: PipelineMetaSchema.parse(meta),
+    translationsCache: translationResult.cache,
+    translationStats: translationResult.stats,
   };
 }

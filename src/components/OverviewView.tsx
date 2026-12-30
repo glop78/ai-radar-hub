@@ -1,15 +1,16 @@
-import { ArrowRight, ArrowUpRight, Copy, Check } from 'lucide-react';
-import type { ChangelogKind, RadarSnapshot, RouteId } from '../shared/schemas';
+import { ArrowRight, Check, Copy } from 'lucide-react';
+import type { RadarSnapshot, RouteId } from '../shared/schemas';
+import { getNewsLangBadge } from '../utils/actus';
 import {
   CARD_REQUIREMENT_LABEL,
-  CHANGELOG_KIND_LABEL,
   DATA_POLICY_LABEL,
   EEA_STATUS_LABEL,
   formatContextWindow,
   formatRelativeDateFr,
   formatShortDateFr,
-  isSafeHttpUrl,
 } from '../utils/radar';
+import { DailyBriefingSection } from './DailyBriefingSection';
+import { OverviewBottomGrid } from './OverviewBottomGrid';
 import { Sparkline } from './Sparkline';
 
 interface OverviewViewProps {
@@ -19,13 +20,11 @@ interface OverviewViewProps {
   onCopyLiteLlm: () => void;
 }
 
-const KIND_TONE: Record<ChangelogKind, string> = {
-  new_free: 'text-accent',
-  promo: 'text-cyan',
-  quota_cut: 'text-amber',
-  retired: 'text-coral',
-  policy_alert: 'text-amber',
-};
+const BADGE_CLASS = {
+  accent: 'border-accent/40 bg-accent-soft text-accent',
+  cyan: 'border-cyan/40 bg-surface-raised text-cyan',
+  muted: 'border-line bg-surface-raised text-ink-muted',
+} as const;
 
 export function OverviewView({
   snapshot,
@@ -43,26 +42,13 @@ export function OverviewView({
       event.kind === 'quota_cut' ||
       event.kind === 'policy_alert',
   ).length;
-  const liveReadySources = snapshot.sources.filter(
-    (source) => source.status !== 'blacklisted',
-  ).length;
-  const blockedSources = snapshot.sources.filter(
-    (source) => source.status === 'blacklisted',
-  ).length;
-
   const offersById = new Map(snapshot.offers.map((offer) => [offer.id, offer]));
   const isLiveVerified =
     snapshot.snapshotMode === 'live_cache' && (snapshot.verifiedSourcesCount ?? 0) > 0;
   const previewNews = snapshot.news.slice(0, 4);
-  const previewChangelog = snapshot.changelog.slice(0, 5);
-  const previewSources = [
-    ...snapshot.sources.filter((s) => s.status === 'ok').slice(0, 5),
-    ...snapshot.sources.filter((s) => s.status === 'blacklisted').slice(0, 2),
-  ];
 
   return (
     <div className="mx-auto w-full max-w-[1320px] space-y-6">
-      {/* Header row with single focal CTA */}
       <section className="flex flex-col gap-4 border-b border-line pb-5 md:flex-row md:items-end md:justify-between">
         <div className="space-y-1.5 min-w-0">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
@@ -115,7 +101,12 @@ export function OverviewView({
         </div>
       </section>
 
-      {/* Full-width 4-column KPI strip */}
+      <DailyBriefingSection
+        news={snapshot.news}
+        generatedAt={snapshot.generatedAt}
+        onNavigate={onNavigate}
+      />
+
       <section
         aria-label="Indicateurs du snapshot"
         className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4"
@@ -208,14 +199,11 @@ export function OverviewView({
         </div>
       </section>
 
-      {/* Bento Row 1: Top picks by use case (7 cols) + Radar Express (5 cols) */}
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-12 items-stretch">
         <section className="xl:col-span-7 flex flex-col rounded-lg border border-line bg-surface overflow-hidden">
           <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3.5">
             <div>
-              <h2 className="text-base font-semibold text-ink">
-                Top choix par usage
-              </h2>
+              <h2 className="text-base font-semibold text-ink">Top choix par usage</h2>
               <p className="text-xs text-ink-muted mt-0.5">
                 {isLiveVerified
                   ? 'Sélection automatique depuis les catalogues vérifiés'
@@ -234,9 +222,7 @@ export function OverviewView({
           <div className="flex-1 flex flex-col divide-y divide-line">
             {snapshot.useCasePicks.map((pick) => {
               const offer = offersById.get(pick.offerId);
-              if (!offer) {
-                return null;
-              }
+              if (!offer) return null;
               return (
                 <button
                   key={pick.key}
@@ -246,15 +232,9 @@ export function OverviewView({
                 >
                   <div className="min-w-0 space-y-1">
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                      <span className="text-sm font-medium text-ink">
-                        {pick.label}
-                      </span>
-                      <span className="text-xs text-ink-muted" aria-hidden="true">
-                        ·
-                      </span>
-                      <span className="text-sm text-ink-secondary truncate">
-                        {offer.provider}
-                      </span>
+                      <span className="text-sm font-medium text-ink">{pick.label}</span>
+                      <span className="text-xs text-ink-muted" aria-hidden="true">·</span>
+                      <span className="text-sm text-ink-secondary truncate">{offer.provider}</span>
                     </div>
                     <p className="text-xs text-ink-muted truncate">
                       {pick.subtitle} · {DATA_POLICY_LABEL[offer.data_policy]} ·{' '}
@@ -279,9 +259,7 @@ export function OverviewView({
         <section className="xl:col-span-5 flex flex-col rounded-lg border border-line bg-surface overflow-hidden">
           <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3.5">
             <div>
-              <h2 className="text-base font-semibold text-ink">
-                Radar Express
-              </h2>
+              <h2 className="text-base font-semibold text-ink">Radar Express</h2>
               <p className="text-xs text-ink-muted mt-0.5">
                 Synthèse dédupliquée des décisions et flux suivis
               </p>
@@ -296,173 +274,44 @@ export function OverviewView({
           </div>
 
           <div className="divide-y divide-line">
-            {previewNews.map((item) => (
-              <article key={item.id} className="px-5 py-3.5 hover:bg-surface-hover/60 transition-colors">
-                <div className="flex items-center gap-x-2 text-xs text-ink-muted">
-                  <span className="truncate">{item.sourceName}</span>
-                  <span aria-hidden="true">·</span>
-                  <span className="tabular-nums shrink-0">
-                    {formatRelativeDateFr(item.publishedAt, snapshot.generatedAt)}
-                  </span>
-                  <span aria-hidden="true">·</span>
-                  <span className="tabular-nums shrink-0">
-                    {item.clusterSize} source{item.clusterSize > 1 ? 's' : ''}
-                  </span>
-                </div>
-                <h3 className="mt-1 text-sm font-medium leading-snug text-ink">
-                  {item.title}
-                </h3>
-                <p className="mt-1 text-xs leading-relaxed text-ink-secondary line-clamp-2">
-                  {item.summaryFr}
-                </p>
-              </article>
-            ))}
-          </div>
-        </section>
-      </div>
-
-      {/* Bento Row 2: Changelog & Alerts (7 cols) + Source health & EEE (5 cols) */}
-      <div className="grid grid-cols-1 gap-6 xl:grid-cols-12 items-start">
-        <section className="xl:col-span-7 rounded-lg border border-line bg-surface overflow-hidden">
-          <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3.5">
-            <div>
-              <h2 className="text-base font-semibold text-ink">
-                Chronologie &amp; fins de gratuité
-              </h2>
-              <p className="text-xs text-ink-muted mt-0.5">
-                {isLiveVerified
-                  ? 'Diff automatique des catalogues et événements récents'
-                  : 'Mouvements documentés fin 2026 avant audit HTTP live'}
-              </p>
-            </div>
-            <button
-              type="button"
-              onClick={() => onNavigate('alertes')}
-              className="text-xs font-medium text-accent hover:underline whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
-            >
-              Chronologie
-            </button>
-          </div>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
-              <thead className="border-b border-line bg-surface-raised text-xs text-ink-muted">
-                <tr>
-                  <th scope="col" className="px-5 py-2.5 font-medium">
-                    Type
-                  </th>
-                  <th scope="col" className="px-4 py-2.5 font-medium">
-                    Événement
-                  </th>
-                  <th scope="col" className="px-5 py-2.5 font-medium text-right">
-                    Date
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-line">
-                {previewChangelog.map((event) => (
-                  <tr
-                    key={event.id}
-                    className="hover:bg-surface-hover/60 transition-colors"
-                  >
-                    <td className="px-5 py-3 align-top whitespace-nowrap">
-                      <span className={`text-xs font-medium ${KIND_TONE[event.kind]}`}>
-                        {CHANGELOG_KIND_LABEL[event.kind]}
-                      </span>
-                    </td>
-                    <td className="px-4 py-3 align-top">
-                      <p className="font-medium text-ink leading-snug">
-                        {event.title}
-                      </p>
-                      <p className="mt-0.5 text-xs text-ink-muted">
-                        {event.provider} · {event.detail}
-                      </p>
-                    </td>
-                    <td className="px-5 py-3 align-top text-right font-mono text-xs tabular-nums text-ink-muted whitespace-nowrap">
-                      {formatShortDateFr(event.occurredAt)}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section className="xl:col-span-5 rounded-lg border border-line bg-surface overflow-hidden">
-          <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3.5">
-            <div>
-              <h2 className="text-base font-semibold text-ink">
-                Santé des sources &amp; liste noire
-              </h2>
-                <p className="text-xs text-ink-muted mt-0.5 tabular-nums">
-                  {liveReadySources} sources suivies · {blockedSources} exclues
-                </p>
-            </div>
-            <button
-              type="button"
-              onClick={() => onNavigate('statut')}
-              className="text-xs font-medium text-accent hover:underline whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
-            >
-              Détails
-            </button>
-          </div>
-
-          <div className="divide-y divide-line">
-            {previewSources.map((source) => (
-              <div
-                key={source.id}
-                className="flex items-center justify-between gap-3 px-5 py-3"
-              >
-                <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span className="truncate text-sm font-medium text-ink">
-                      {source.name}
-                    </span>
-                    {isSafeHttpUrl(source.url) && source.status !== 'blacklisted' && (
-                      <a
-                        href={source.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-ink-muted hover:text-accent shrink-0"
-                        aria-label={`Ouvrir la source ${source.name}`}
-                      >
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
-                      </a>
-                    )}
-                  </div>
-                  <p className="truncate text-xs text-ink-muted mt-0.5">
-                    {source.note}
-                  </p>
-                </div>
-
-                <span
-                  className={`font-mono text-xs tabular-nums shrink-0 ${
-                    source.status === 'ok'
-                      ? 'text-accent'
-                      : source.status === 'blacklisted'
-                        ? 'text-coral'
-                        : 'text-ink-secondary'
-                  }`}
+            {previewNews.map((item) => {
+              const badge = getNewsLangBadge(item);
+              return (
+                <article
+                  key={item.id}
+                  onClick={() => onNavigate('actus')}
+                  className="cursor-pointer px-5 py-3.5 hover:bg-surface-hover/60 transition-colors"
                 >
-                  {source.status === 'ok'
-                    ? `${source.lastHttpStatus ?? 200} · ${source.avgLatencyMs ?? 0} ms`
-                    : source.status === 'blacklisted'
-                      ? `Bloqué ${source.lastHttpStatus ?? ''}`.trim()
-                      : 'En attente'}
-                </span>
-              </div>
-            ))}
-          </div>
-
-          <div className="border-t border-line bg-surface-raised px-5 py-3 text-xs leading-relaxed text-ink-muted">
-            <span className="font-medium text-ink-secondary">
-              Transparence EEE :
-            </span>{' '}
-            l’API Gemini opère hors résidence strictement UE. En déploiement public
-            européen, privilégier le cache déterministe ou Cloudflare Workers AI.
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
+                    <span
+                      className={`inline-flex items-center rounded border px-1.5 py-0.5 font-mono text-[10px] font-medium leading-none ${BADGE_CLASS[badge.tone]}`}
+                    >
+                      {badge.label}
+                    </span>
+                    <span className="truncate">{item.sourceName}</span>
+                    <span aria-hidden="true">·</span>
+                    <span className="tabular-nums shrink-0">
+                      {formatRelativeDateFr(item.publishedAt, snapshot.generatedAt)}
+                    </span>
+                  </div>
+                  <h3 className="mt-1.5 text-[16px] font-semibold leading-[1.35] text-ink">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1 text-xs leading-relaxed text-ink-secondary line-clamp-2">
+                    {item.summaryFr}
+                  </p>
+                </article>
+              );
+            })}
           </div>
         </section>
       </div>
+
+      <OverviewBottomGrid
+        snapshot={snapshot}
+        isLiveVerified={isLiveVerified}
+        onNavigate={onNavigate}
+      />
     </div>
   );
 }

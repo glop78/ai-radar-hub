@@ -1,12 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import {
-  Bookmark,
-  CheckCircle2,
-  Download,
-  EyeOff,
-  Rss,
-  Search,
-} from 'lucide-react';
+import { Download, Rss, Search } from 'lucide-react';
 import type { NewsItem } from '../../shared/schemas';
 import {
   buildOpmlXml,
@@ -19,7 +12,7 @@ import {
   type ActusFilters,
   type NewsPreferences,
 } from '../../utils/actus';
-import { formatRelativeDateFr } from '../../utils/radar';
+import { NewsCard } from './NewsCard';
 import { NewsReaderDrawer } from './NewsReaderDrawer';
 
 interface ActusViewProps {
@@ -40,7 +33,6 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
     saveNewsPreferences(prefs);
   }, [prefs]);
 
-  // Probe /api/health once to know cleanly whether server-side Gemini summary is enabled.
   useEffect(() => {
     const controller = new AbortController();
     fetch('/api/health', { signal: controller.signal })
@@ -54,9 +46,7 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
         }
       })
       .catch(() => {
-        if (!controller.signal.aborted) {
-          setGeminiAvailable(false);
-        }
+        if (!controller.signal.aborted) setGeminiAvailable(false);
       });
     return () => controller.abort();
   }, []);
@@ -75,9 +65,10 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
     [news],
   );
 
+  const referenceIso = `${referenceDate}T23:59:59.000Z`;
   const filtered = useMemo(
-    () => filterAndSortNews(news, filters, prefs, `${referenceDate}T23:59:59.000Z`),
-    [news, filters, prefs, referenceDate],
+    () => filterAndSortNews(news, filters, prefs, referenceIso),
+    [news, filters, prefs, referenceIso],
   );
 
   const activeItem = useMemo(
@@ -90,7 +81,6 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
     setPrefs((prev) => setNewsRead(prev, item.id, true));
   };
 
-  // Keyboard shortcuts: j/k navigate, Enter open reader, f favorite, m mark read.
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
@@ -126,7 +116,7 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
   });
 
   const handleDownloadOpml = () => {
-    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://ai-radar-hub.local';
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://actu-ia.duckdns.org';
     const xml = buildOpmlXml(news, { origin });
     const blob = new Blob([xml], { type: 'text/x-opml;charset=utf-8' });
     const url = URL.createObjectURL(blob);
@@ -149,7 +139,7 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
     'h-9 rounded-md border border-line bg-surface px-2.5 text-xs text-ink focus:border-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent';
 
   return (
-    <div className="mx-auto w-full max-w-[1120px] space-y-4">
+    <div className="mx-auto w-full max-w-[1160px] space-y-4">
       <div className="flex flex-col gap-3 border-b border-line pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className={`text-xs ${isLive ? 'text-accent' : 'text-amber'}`}>
@@ -184,7 +174,7 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
       </div>
 
       <div className="rounded-lg border border-line bg-surface p-3.5 sm:p-4 space-y-3">
-        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center">
           <div className="relative flex-1 min-w-0">
             <Search
               className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted"
@@ -200,7 +190,21 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
             />
           </div>
 
-          <div className="grid grid-cols-2 gap-2 sm:flex sm:items-center">
+          <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
+            <select
+              value={filters.lang}
+              onChange={(e) =>
+                setFilters((prev) => ({ ...prev, lang: e.target.value as ActusFilters['lang'] }))
+              }
+              aria-label="Filtrer par langue"
+              className={selectClass}
+            >
+              <option value="all">Toutes langues</option>
+              <option value="native_fr">Français natif</option>
+              <option value="auto_fr">Traduites FR</option>
+              <option value="en">Original EN</option>
+            </select>
+
             <select
               value={filters.period}
               onChange={(e) =>
@@ -288,83 +292,22 @@ export function ActusView({ news, isLive, referenceDate, onNotify }: ActusViewPr
           Aucun article ne correspond aux filtres sélectionnés.
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-          {filtered.map((item, idx) => {
-            const isRead = prefs.readIds.includes(item.id);
-            const isFav = prefs.favoriteIds.includes(item.id);
-            const isHidden = prefs.hiddenIds.includes(item.id);
-            const focused = idx === focusedIndex;
-
-            return (
-              <article
-                key={item.id}
-                onClick={() => openArticle(item)}
-                className={`flex cursor-pointer flex-col justify-between rounded-lg border p-4 transition-colors ${
-                  focused
-                    ? 'border-accent bg-accent-soft'
-                    : 'border-line bg-surface hover:border-line-strong'
-                } ${isRead ? 'opacity-80' : ''}`}
-              >
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between gap-2 text-xs text-ink-muted">
-                    <span className="truncate">
-                      {item.sourceName} ·{' '}
-                      <span className="tabular-nums">
-                        {formatRelativeDateFr(item.publishedAt, `${referenceDate}T12:00:00.000Z`)}
-                      </span>
-                    </span>
-                    {item.clusterSize > 1 && (
-                      <span className="font-mono text-[11px] tabular-nums text-accent shrink-0">
-                        +{item.clusterSize - 1} doublon{item.clusterSize > 2 ? 's' : ''}
-                      </span>
-                    )}
-                  </div>
-
-                  <h2 className="text-sm font-semibold leading-snug text-ink">
-                    {item.title}
-                  </h2>
-                  <p className="text-xs leading-relaxed text-ink-secondary line-clamp-3">
-                    {item.summaryFr}
-                  </p>
-                </div>
-
-                <div className="mt-3 flex items-center justify-between gap-2 border-t border-line pt-2.5 text-xs">
-                  <span className="truncate font-mono text-[11px] text-ink-muted">
-                    {item.tags.slice(0, 3).map((t) => `#${t}`).join(' ')}
-                  </span>
-                  <div
-                    className="flex items-center gap-1.5 shrink-0"
-                    onClick={(e) => e.stopPropagation()}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setPrefs((prev) => toggleNewsFlag(prev, 'readIds', item.id))}
-                      aria-label={isRead ? 'Marquer non lu' : 'Marquer lu'}
-                      className={`p-1 rounded hover:bg-surface-hover ${isRead ? 'text-accent' : 'text-ink-muted'}`}
-                    >
-                      <CheckCircle2 className="h-3.5 w-3.5" aria-hidden />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setPrefs((prev) => toggleNewsFlag(prev, 'favoriteIds', item.id))}
-                      aria-label={isFav ? 'Retirer des favoris' : 'Ajouter aux favoris'}
-                      className={`p-1 rounded hover:bg-surface-hover ${isFav ? 'text-amber' : 'text-ink-muted'}`}
-                    >
-                      <Bookmark className="h-3.5 w-3.5" aria-hidden />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setPrefs((prev) => toggleNewsFlag(prev, 'hiddenIds', item.id))}
-                      aria-label={isHidden ? 'Réafficher' : 'Masquer'}
-                      className={`p-1 rounded hover:bg-surface-hover ${isHidden ? 'text-coral' : 'text-ink-muted'}`}
-                    >
-                      <EyeOff className="h-3.5 w-3.5" aria-hidden />
-                    </button>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+          {filtered.map((item, idx) => (
+            <NewsCard
+              key={item.id}
+              item={item}
+              referenceIso={`${referenceDate}T12:00:00.000Z`}
+              isRead={prefs.readIds.includes(item.id)}
+              isFavorite={prefs.favoriteIds.includes(item.id)}
+              isHidden={prefs.hiddenIds.includes(item.id)}
+              focused={idx === focusedIndex}
+              onOpen={openArticle}
+              onToggleRead={(id) => setPrefs((prev) => toggleNewsFlag(prev, 'readIds', id))}
+              onToggleFavorite={(id) => setPrefs((prev) => toggleNewsFlag(prev, 'favoriteIds', id))}
+              onToggleHidden={(id) => setPrefs((prev) => toggleNewsFlag(prev, 'hiddenIds', id))}
+            />
+          ))}
         </div>
       )}
 

@@ -2,7 +2,7 @@
   "project": "AI Radar Hub",
   "version": "2026.12",
   "current_state": "S11_DONE",
-  "turn_number": 6,
+  "turn_number": 8,
   "completed_states": [
     "S0_INIT",
     "S1_RESEARCH",
@@ -17,11 +17,11 @@
     "S11_DONE"
   ],
   "pending_tasks": [],
-  "verified_sources_count": 28,
-  "cataloged_sources_count": 36,
+  "verified_sources_count": 38,
+  "cataloged_sources_count": 46,
   "project_size_mb": 6,
   "preview_build_ok": true,
-  "last_test_result": "44/44 pass, pipeline:check 7/7 ok, tsc --noEmit ok, npm run build ok, VITE_STATIC_MODE=true build ok, workflows SHA-pinned & structurally valid, local-collector py_compile ok, secrets=0, innerHTML=0",
+  "last_test_result": "54/54 pass, pipeline:check 9/9 ok, tsc --noEmit ok, compile_applet ok, lint_applet ok, VITE_STATIC_MODE=true build ok, playwright-cli 0 error / 0 warning / 0 overflow across /, #/actus, #/astuces, #/gratuits",
   "blockers": [],
-  "next_action": "Projet terminé. Actions manuelles utilisateur uniquement : Sync to GitHub, création D1/R2 Cloudflare, ajout des secrets CI/Worker et premier déploiement."
+  "next_action": "Projet terminé et poli (Briefing du jour éditorial FR, /actus bilingue, /astuces avec blocs copiables & favoris, bandeaux /gratuits, cron GH Pages, OG actu-ia.duckdns.org, .aistudio/ ignoré)."
 }

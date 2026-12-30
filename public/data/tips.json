@@ -1,0 +1,267 @@
+[
+  {
+    "id": "tip-token-savings",
+    "title": "Réduire la facture de tokens sans perdre en précision",
+    "category": "couts_tokens",
+    "summary": "La majorité du coût et des quotas RPM/TPM part dans des fichiers injectés en entier et des réponses verbeuses. Filtrez avant d'envoyer au modèle.",
+    "checklist": [
+      "Envoyez des extraits ciblés (grep/diff) plutôt que des fichiers complets de plusieurs milliers de lignes.",
+      "Activez un schéma JSON strict ou une sortie structurée pour supprimer les préambules inutiles.",
+      "Résumez les historiques de conversation anciens avant de dépasser 40 % de la fenêtre utile.",
+      "Déléguez la classification, le tri et l'extraction simple à un petit modèle rapide avant d'escalader."
+    ],
+    "caveat": "Trop compresser les contraintes métier augmente les retours en arrière ; gardez toujours les critères de réussite explicites.",
+    "tags": ["Tokens", "Quotas", "Frugalité"],
+    "codeSnippet": {
+      "label": "Sortie JSON stricte (Zod)",
+      "language": "ts",
+      "code": "const SummarySchema = z.object({\n  summaryFr: z.string().max(400),\n  tags: z.array(z.string()).max(4),\n}).strict();"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed",
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
+  {
+    "id": "tip-prompt-caching",
+    "title": "Maximiser le prompt caching par préfixe stable",
+    "category": "prompt_caching",
+    "summary": "Les fournisseurs modernes mettent en cache le préfixe identique d'un prompt. Un seul caractère volatil au début casse tout le bénéfice du cache.",
+    "checklist": [
+      "Placez dans l'ordre : instructions système fixes, schémas/outils, documentation de référence, puis date/requête utilisateur tout à la fin.",
+      "Évitez d'injecter des horodatages à la seconde ou des IDs aléatoires dans le prompt système.",
+      "Conservez exactement le même ordre de clés JSON pour vos définitions d'outils d'un appel à l'autre.",
+      "Vérifiez les métriques cached_tokens ou prompt_tokens_details retournées par l'API."
+    ],
+    "caveat": "La durée de rétention du cache varie selon l'hébergeur et n'est pas toujours garantie sur les paliers gratuits.",
+    "tags": ["Caching", "Latence", "Coût"],
+    "codeSnippet": {
+      "label": "Ordre stable des messages",
+      "language": "json",
+      "code": "{\n  \"messages\": [\n    { \"role\": \"system\", \"content\": \"<regles_fixes_stables>\" },\n    { \"role\": \"user\", \"content\": \"<requete_variable_en_fin>\" }\n  ]\n}"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss"
+  },
+  {
+    "id": "tip-memory-bank",
+    "title": "Structurer la mémoire d'agent avec AGENTS.md et memory-bank/",
+    "category": "memoire_agent",
+    "summary": "Les agents de code perdent le fil dès que le contexte est compacté. Des fichiers courts, structurés et versionnés garantissent une reprise instantanée.",
+    "checklist": [
+      "Gardez AGENTS.md concis (< 60 lignes) : architecture, commandes de vérification, interdits de sécurité.",
+      "Séparez les faits durables (decisionLog, architecture) de l'état transitoire (state.json, HANDOFF.md).",
+      "Mettez à jour l'état uniquement en fin de jalon vérifié pour éviter d'enregistrer des hypothèses non testées.",
+      "Versionnez ces fichiers dans Git afin de suivre chaque changement de contrat ou d'API."
+    ],
+    "caveat": "N'enregistrez jamais de secrets, de jetons ou de données personnelles dans memory-bank/.",
+    "tags": ["AGENTS.md", "memory-bank", "Agents"],
+    "codeSnippet": {
+      "label": "Arborescence memory-bank/",
+      "language": "bash",
+      "code": "mkdir -p memory-bank\ntouch AGENTS.md memory-bank/architecture.md memory-bank/decisions.md memory-bank/progress.md"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed"
+  },
+  {
+    "id": "tip-http-429-backoff",
+    "title": "Absorber les erreurs HTTP 429 avec backoff exponentiel et jitter",
+    "category": "fiabilite_api",
+    "summary": "Les APIs gratuites renvoient fréquemment des 429 en heure de pointe. Une boucle de retry naïve aggrave la saturation et grille votre quota.",
+    "checklist": [
+      "Respectez en priorité l'en-tête Retry-After lorsqu'il est fourni par le serveur.",
+      "Appliquez un backoff exponentiel plafonné (ex. 1s, 2s, 4s, 8s) additionné d'un jitter aléatoire.",
+      "Basculez vers un fournisseur secondaire (fallback) après 2 tentatives 429 consécutives.",
+      "Ajoutez un coupe-circuit (circuit breaker) local pour mettre en pause une source en quota épuisé."
+    ],
+    "caveat": "Ne relancez jamais automatiquement une erreur 400/401/403 : elle indique une requête ou une clé invalide.",
+    "tags": ["HTTP 429", "Résilience", "Retry"],
+    "codeSnippet": {
+      "label": "Backoff exponentiel + jitter (TS)",
+      "language": "ts",
+      "code": "async function fetchWithRetry(url: string, attempt = 0): Promise<Response> {\n  const res = await fetch(url);\n  if (res.status !== 429 || attempt >= 2) return res;\n  const waitMs = Math.min(8000, 1000 * 2 ** attempt) + Math.random() * 250;\n  await new Promise((r) => setTimeout(r, waitMs));\n  return fetchWithRetry(url, attempt + 1);\n}"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss"
+  },
+  {
+    "id": "tip-free-endpoints-routing",
+    "title": "Combiner plusieurs endpoints gratuits en cascade (fin 2026)",
+    "category": "endpoints_gratuits",
+    "summary": "Aucun palier gratuit unique n'est suffisant pour un usage quotidien soutenu. La résilience vient d'un routage multi-fournisseurs compatible OpenAI.",
+    "checklist": [
+      "Combinez un agrégateur gratuit (ex. OpenRouter :free, Requesty 200 RPD) avec un fournisseur direct (OVHcloud AI Endpoints en bac à sable).",
+      "Surveillez les paliers promotionnels temporaires (ex. OpenCode Zen) sans en faire une dépendance critique unique.",
+      "Séparez les profils de routage : tâche rapide/résumé, génération de code avec tools, et analyse d'images.",
+      "Gardez un modèle local de secours (Ollama/llama.cpp) pour rester opérationnel hors-ligne."
+    ],
+    "caveat": "Les limites RPM/RPD et modèles disponibles sur les paliers gratuits changent fréquemment sans préavis.",
+    "tags": ["Gratuit", "OpenRouter", "Requesty", "OVHcloud"],
+    "codeSnippet": {
+      "label": "Fallback LiteLLM sans CB",
+      "language": "yaml",
+      "code": "model_list:\n  - model_name: free-router\n    litellm_params:\n      model: openrouter/nvidia/nemotron-3.5-lightning-30b-a3b:free\n      api_key: os.environ/OPENROUTER_API_KEY\nrouter_settings:\n  num_retries: 2\n  routing_strategy: simple-shuffle"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed",
+    "source_url": "https://raw.githubusercontent.com/surendranb/free-inference/main/data/providers.json"
+  },
+  {
+    "id": "tip-no-card-verification",
+    "title": "Auditer les vraies offres sans carte bancaire (et pièges d'essai)",
+    "category": "endpoints_gratuits",
+    "summary": "Un crédit d'essai gratuit à durée limitée ou conditionné à une CB ne remplace pas un palier permanent sans carte.",
+    "checklist": [
+      "Distinguez systématiquement : none (sans CB), one_time_deposit (dépôt unique) et card_trial (essai avec CB).",
+      "Vérifiez si l'offre impose une validation téléphonique, un compte e-mail professionnel ou une restriction géographique EEE.",
+      "Enregistrez une date de vérification (checked_at) et une date d'expiration potentielle (expires_at).",
+      "Conservez une preuve d'extrait de la page officielle pour pouvoir auditer chaque changement de tarif."
+    ],
+    "caveat": "Surveillez régulièrement les avis de fin de gratuité ou de passage au facturé à l'usage.",
+    "tags": ["Sans CB", "EEE", "Audit"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed",
+    "source_url": "https://www.requesty.ai/pricing"
+  },
+  {
+    "id": "tip-sandbox-security",
+    "title": "Isoler les agents face aux prompt injections et aux SSRF",
+    "category": "securite",
+    "summary": "Tout contenu externe (RSS, pages web, README GitHub, logs) doit être traité comme une donnée non fiable, jamais comme une instruction exécutable.",
+    "checklist": [
+      "N'injectez jamais de HTML externe via innerHTML ou dangerouslySetInnerHTML ; rendez du texte échappé.",
+      "Bloquez localhost, RFC1918 (10.x, 172.16.x, 192.168.x), IPv6 privés et 169.254.169.254 dans les fetchers serveur.",
+      "Exécutez les commandes générées par agent dans un sandbox sans accès aux variables d'environnement secrètes.",
+      "Validez les sorties structurées et appels d'outils avec Zod avant toute écriture disque ou requête HTTP."
+    ],
+    "caveat": "Un simple filtre de mots-clés ne bloque pas les injections indirectes ; l'isolation par permissions reste indispensable.",
+    "tags": ["Sandbox", "SSRF", "Prompt Injection"],
+    "codeSnippet": {
+      "label": "Garde URL http/https anti-SSRF",
+      "language": "ts",
+      "code": "export function isSafeHttpUrl(raw: string): boolean {\n  try {\n    const u = new URL(raw);\n    return (u.protocol === 'https:' || u.protocol === 'http:') && u.hostname !== 'localhost';\n  } catch { return false; }\n}"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss"
+  },
+  {
+    "id": "tip-mcp-vs-skillmd",
+    "title": "MCP vs SKILL.md : combiner accès aux outils et savoir-faire",
+    "category": "ecosysteme_agents",
+    "summary": "Fin 2026, MCP et SKILL.md ne se concurrencent plus : MCP fournit l'accès dynamique aux systèmes, SKILL.md encode les procédures à la demande.",
+    "checklist": [
+      "Utilisez SKILL.md pour documenter des workflows répétables, règles de style et checklists avec chargement progressif (peu de tokens au repos).",
+      "Utilisez un serveur MCP lorsque l'agent a besoin d'accéder à des APIs vivantes, bases de données ou ressources protégées.",
+      "Limitez le nombre de serveurs MCP actifs simultanément pour éviter la saturation des schémas d'outils dans le contexte.",
+      "Exploitez l'extension SEP-2640 (Skills over MCP) si une équipe doit distribuer outils et instructions ensemble."
+    ],
+    "caveat": "Relisez toujours le contenu d'un SKILL.md tiers avant de l'activer : il oriente directement le comportement de l'agent.",
+    "tags": ["MCP", "SKILL.md", "SEP-2640"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss",
+    "source_url": "https://modelcontextprotocol.io"
+  },
+  {
+    "id": "tip-deepseek-v41-flash-1214",
+    "title": "Tirer parti de DeepSeek V4.1 Flash 1214 pour les tâches agentiques",
+    "category": "modeles_2026",
+    "summary": "Publié le 14 décembre 2026 sous licence MIT, DeepSeek-V4.1-Flash-1214 cible l'automatisation longue durée grâce à son architecture éparse et au tool calling parallèle.",
+    "checklist": [
+      "Exploitez son support natif du tool calling parallèle pour regrouper lectures de fichiers et recherches indépendantes.",
+      "Appuyez-vous sur ses capacités multimodales texte + image et sa fenêtre allant jusqu'à 1M tokens pour les tâches computer-use.",
+      "Tirez parti des poids ouverts (licence MIT) pour vérifier les coûts et les alternatives d'hébergement indépendantes.",
+      "Validez toujours les appels d'outils destructeurs par confirmation humaine ou exécution en bac à sable."
+    ],
+    "caveat": "Les limites gratuites et latences varient fortement selon l'opérateur qui héberge les poids ouverts.",
+    "tags": ["DeepSeek", "V4.1 Flash", "MIT", "Agents"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss",
+    "source_url": "https://huggingface.co"
+  },
+  {
+    "id": "tip-context-hygiene",
+    "title": "Éviter le piège du « tout mettre dans 1 million de tokens »",
+    "category": "couts_tokens",
+    "summary": "Disposer d'une fenêtre 1M ne signifie pas qu'elle doit être remplie à chaque requête. Un bruit excessif dégrade le rappel et explose la latence.",
+    "checklist": [
+      "Réservez les fenêtres longues à la synthèse d'archives ou aux audits ponctuels de code.",
+      "Pour le développement quotidien, préférez une recherche lexicale précise (grep) + lecture de 2 à 4 fichiers utiles.",
+      "Découpez les sessions longues par tâche atomique afin de repartir sur un contexte propre.",
+      "Placez les contraintes critiques en début ET en fin de prompt lors des très longs appels."
+    ],
+    "caveat": "Sur les paliers gratuits, une seule requête très longue peut consommer l'intégralité du quota TPM de la minute.",
+    "tags": ["Contexte", "RAG", "Performance"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed"
+  },
+  {
+    "id": "tip-data-policy-eea",
+    "title": "Vérifier la politique données (ZDR / no_training) et le périmètre EEE",
+    "category": "securite",
+    "summary": "De nombreux endpoints gratuits réservent le droit d'entraîner leurs modèles sur les prompts ou excluent les utilisateurs finaux de l'Espace économique européen.",
+    "checklist": [
+      "Ne transmettez jamais de code propriétaire, données clients ou secrets à un fournisseur marqué may_train ou unknown.",
+      "Priorisez les options zdr (Zero Data Retention) ou no_training pour les projets sensibles.",
+      "Vérifiez le statut eea_status (ex. usage personnel uniquement vs exposition à des utilisateurs finaux).",
+      "Documentez la politique de chaque fournisseur dans votre routeur afin de filtrer automatiquement les flux sensibles."
+    ],
+    "caveat": "Une même API peut appliquer des règles différentes entre son palier gratuit et son palier payant.",
+    "tags": ["RGPD", "EEE", "ZDR"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed"
+  },
+  {
+    "id": "tip-deterministic-validation",
+    "title": "Fiabiliser les sorties LLM par schémas Zod et tests exécutables",
+    "category": "fiabilite_api",
+    "summary": "Un texte plausible n'est pas une donnée fiable. Faites valider systématiquement les sorties JSON par un contrat typé et des assertions déterministes.",
+    "checklist": [
+      "Définissez un schéma Zod strict (.strict() sur les objets critiques) avant d'intégrer une réponse IA.",
+      "Rejetez toute URL hors http:// ou https:// et normalisez les dates au format ISO 8601.",
+      "Écrivez des tests unitaires sur les parsers, chunkers et filtres indépendamment du modèle.",
+      "Prévoyez une voie de repli (fallback lisible) lorsque le JSON renvoyé échoue à la validation."
+    ],
+    "caveat": "Ne désactivez jamais le mode strict simplement pour faire passer une sortie mal formée.",
+    "tags": ["Zod", "TypeScript", "Tests"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss"
+  },
+  {
+    "id": "tip-frugal-translation-pipeline",
+    "title": "Traduire une veille anglaise à 0 € avec cache persistant",
+    "category": "couts_tokens",
+    "summary": "Retraduire les mêmes titres RSS à chaque synchronisation gaspille les quotas. Un cache SHA-256 + une cascade gratuite suffisent dans la majorité des cas.",
+    "checklist": [
+      "Calculez une clé déterministe hash(URL canonique + titre original) stockée dans translations-cache.json.",
+      "Conservez toujours titleOriginal, summaryOriginal, lang et translationStatus pour l'audit.",
+      "Découpez les textes envoyés à MyMemory sous la limite de 450 octets UTF-8 (attention aux accents et emojis).",
+      "Fixez un plafond par exécution (ex. 40 articles) et marquez proprement les reliquats en untranslated."
+    ],
+    "caveat": "Sur des textes techniques très denses, la traduction automatique peut altérer un identifiant de modèle : vérifiez la version originale.",
+    "tags": ["Traduction", "Cache", "MyMemory"],
+    "updatedAt": "2026-12-30",
+    "verification_tier": "community_feed",
+    "source_url": "https://api.mymemory.translated.net"
+  },
+  {
+    "id": "tip-secrets-zero-euro",
+    "title": "Protéger vos clés API et jetons en hébergement gratuit",
+    "category": "securite",
+    "summary": "En architecture 0 € (Vite, Workers, GitHub Actions), la frontière client/serveur doit rester étanche : aucune clé privée ne doit finir dans le bundle navigateur.",
+    "checklist": [
+      "Ne placez jamais de clé API secrète dans une variable préfixée VITE_*.",
+      "Réservez les clés optionnelles (OpenRouter, Cloudflare AI, MyMemory email) au pipeline Node/Actions côté serveur.",
+      "Utilisez des jetons dédiés à portée minimale (ex. RADAR_INGEST_TOKEN comparé en temps constant).",
+      "Maintenez un .env.example documenté et vérifiez l'absence de secrets avant chaque publication."
+    ],
+    "caveat": "Un dépôt public GitHub expose immédiatement tout fichier .env commité par erreur ; révoquez aussitôt toute clé divulguée.",
+    "tags": ["Secrets", "GitHub Actions", "Sécurité"],
+    "codeSnippet": {
+      "label": "Scan rapide des variables exposées",
+      "language": "bash",
+      "code": "grep -rnE 'VITE_.*(KEY|TOKEN|SECRET)' src/ .env.example || echo 'OK: aucun secret client'"
+    },
+    "updatedAt": "2026-12-30",
+    "verification_tier": "official_rss"
+  }
+]

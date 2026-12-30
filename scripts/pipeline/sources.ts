@@ -7,6 +7,7 @@ export interface JsonSourceDef {
     | 'openrouter'
     | 'free_llm_providers'
     | 'free_llm_catalog'
+    | 'free_inference'
     | 'clawlabs'
     | 'models_dev'
     | 'hn_algolia';
@@ -21,6 +22,8 @@ export interface FeedSourceDef {
   url: string;
   tags: string[];
   kind: 'lab_rss' | 'github_atom' | 'youtube_rss' | 'google_news_rss';
+  lang?: 'fr' | 'en';
+  keywordFilter?: boolean;
   envGate?: string;
 }
 
@@ -75,6 +78,15 @@ export const TIER_1_JSON_SOURCES: JsonSourceDef[] = [
     tier: 'tier_1_json',
     url: 'https://raw.githubusercontent.com/ClawLabsAI/free-ai-models/main/data/models.json',
     parser: 'clawlabs',
+    maxBytes: 2 * 1024 * 1024,
+    timeoutMs: 9000,
+  },
+  {
+    id: 'src-free-inference',
+    name: 'surendranb/free-inference',
+    tier: 'tier_1_json',
+    url: 'https://raw.githubusercontent.com/surendranb/free-inference/main/data/providers.json',
+    parser: 'free_inference',
     maxBytes: 2 * 1024 * 1024,
     timeoutMs: 9000,
   },
@@ -154,6 +166,99 @@ export const FEED_SOURCES: FeedSourceDef[] = [
     url: 'https://rss.arxiv.org/rss/cs.AI',
     tags: ['Recherche', 'arXiv'],
     kind: 'lab_rss',
+    lang: 'en',
+  },
+  // Verified French native feeds (strict AI/LLM keyword filter on generalist feeds)
+  {
+    id: 'rss-actuia-fr',
+    name: 'ActuIA',
+    tier: 'tier_2_rss',
+    url: 'https://www.actuia.com/feed/',
+    tags: ['FR', 'IA'],
+    kind: 'lab_rss',
+    lang: 'fr',
+    keywordFilter: false,
+  },
+  {
+    id: 'rss-nextink-fr',
+    name: 'Next.ink (gratuit)',
+    tier: 'tier_2_rss',
+    url: 'https://next.ink/feed/free',
+    tags: ['FR', 'Tech'],
+    kind: 'lab_rss',
+    lang: 'fr',
+    keywordFilter: true,
+  },
+  {
+    id: 'rss-numerama-fr',
+    name: 'Numerama',
+    tier: 'tier_2_rss',
+    url: 'https://www.numerama.com/feed/',
+    tags: ['FR', 'Tech'],
+    kind: 'lab_rss',
+    lang: 'fr',
+    keywordFilter: true,
+  },
+  {
+    id: 'rss-siecledigital-fr',
+    name: 'Siècle Digital',
+    tier: 'tier_2_rss',
+    url: 'https://siecledigital.fr/feed/',
+    tags: ['FR', 'IA'],
+    kind: 'lab_rss',
+    lang: 'fr',
+    keywordFilter: true,
+  },
+  {
+    id: 'rss-korben-fr',
+    name: 'Korben',
+    tier: 'tier_2_rss',
+    url: 'https://korben.info/feed',
+    tags: ['FR', 'Open Source'],
+    kind: 'lab_rss',
+    lang: 'fr',
+    keywordFilter: true,
+  },
+  // Verified English expert/research feeds (translated via free cascade)
+  {
+    id: 'atom-simon-willison',
+    name: "Simon Willison's Weblog",
+    tier: 'tier_2_rss',
+    url: 'https://simonwillison.net/atom/everything/',
+    tags: ['Blog', 'LLM'],
+    kind: 'lab_rss',
+    lang: 'en',
+    keywordFilter: true,
+  },
+  {
+    id: 'rss-mit-csail',
+    name: 'MIT News CSAIL',
+    tier: 'tier_2_rss',
+    url: 'https://news.mit.edu/topic/mitcomputer-science-and-artificial-intelligence-laboratory-csail-rss.xml',
+    tags: ['Recherche', 'MIT'],
+    kind: 'lab_rss',
+    lang: 'en',
+    keywordFilter: false,
+  },
+  {
+    id: 'rss-mlmastery',
+    name: 'Machine Learning Mastery',
+    tier: 'tier_2_rss',
+    url: 'https://machinelearningmastery.com/feed/',
+    tags: ['Guide', 'ML'],
+    kind: 'lab_rss',
+    lang: 'en',
+    keywordFilter: false,
+  },
+  {
+    id: 'rss-importai',
+    name: 'Import AI',
+    tier: 'tier_2_rss',
+    url: 'https://importai.substack.com/feed',
+    tags: ['Newsletter', 'Veille'],
+    kind: 'lab_rss',
+    lang: 'en',
+    keywordFilter: false,
   },
   // GitHub Releases Atom feeds for coding harnesses & free-model proxies
   {

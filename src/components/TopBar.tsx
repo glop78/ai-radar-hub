@@ -66,12 +66,12 @@ export function TopBar({
         <button
           type="button"
           onClick={onOpenCommand}
-          className="flex h-9 items-center gap-2.5 rounded-md border border-line bg-surface px-3 text-sm text-ink-muted hover:border-line-strong hover:text-ink transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          className="flex h-9 items-center gap-3 rounded-md border border-line bg-surface px-3 text-sm text-ink-muted hover:border-line-strong hover:text-ink transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           aria-label="Ouvrir la recherche globale (Cmd+K)"
         >
           <Search className="h-3.5 w-3.5 shrink-0" aria-hidden />
           <span className="hidden sm:inline">Rechercher…</span>
-          <kbd className="hidden md:inline-flex items-center font-mono text-[11px] tabular-nums text-ink-muted">
+          <kbd className="hidden md:inline-flex items-center rounded border border-line/70 bg-canvas/60 px-1.5 py-0.5 font-mono text-[10px] tabular-nums text-ink-muted">
             ⌘K
           </kbd>
         </button>

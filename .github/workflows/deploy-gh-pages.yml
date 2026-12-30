@@ -2,6 +2,8 @@ name: Deploy GitHub Pages (Mode 3 Statique)
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '55 */6 * * *'
   push:
     branches:
       - main
