@@ -11,6 +11,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "06823762db657694a707febe8ebee3fd": {
+    "titleFr": "Dropbox transforme le processus de lancement de produits grâce à AWS Quick",
+    "summaryFr": "Découvrez comment Dropbox a utilisé AWS Quick pour automatiser la préparation au lancement de produits. La plateforme d'orchestration du contenu pour la préparation au lancement (LRCOP) remplace un processus manuel de 40 heures consistant à compiler les notes de version, les FAQ et les guides d'assistance de plus de 20 systèmes par un pipeline d'IA…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
   "072442151d6ff2d7fd18ac2c23084c2d": {
     "titleFr": "Apprendre aux agents d’IA à dire « Je ne sais pas » : abstention et remontée en Python",
     "summaryFr": "Dans cet article, vous allez apprendre à créer un routeur d’abstention et de remontée léger qui permet à un agent d’IA de décider quand répondre, quand poser des questions…",
@@ -161,6 +167,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "4339289d1437c5074d5fa5be0c826162": {
+    "titleFr": "v4.1.29",
+    "summaryFr": "La section Paramètres ajoutés comporte un onglet Modèles locaux permettant d'exécuter des modèles sur cet ordinateur avec Ollama ou LM Studio. Il affiche votre matériel, les environnements d'exécution installés et en cours d'exécution, vos modèles téléchargés et les modèles recommandés, ainsi que le degré d'adéquation de chacun d'entre eux. Fr…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
   "49ec8551c90de3566d7cbc34ecd632fd": {
     "titleFr": "v1.59.0",
     "summaryFr": "1.59.0 (23/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(chat) : mettre un message en file d'attente dans le navigateur jusqu'à ce que l'agent termine par @enyst dans #20755 feat(factories) : placer la même carte plusieurs fois sur une page par @jpshackelford dans #20944 feat(factories) :…",
@@ -244,6 +256,12 @@
     "summaryFr": "Article issu du blog de Hugging Face.",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "637773c8b2990fc345209347d2f47d91": {
+    "titleFr": "opencode-native 0.1.0-preview.11",
+    "summaryFr": "opencode-native est un nouveau client terminal pour OpenCode, écrit en Rust. Il ressemble à l’interface en mode texte d’OpenCode et fonctionne de la même manière. Il utilise également le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté le t… complet.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
   },
   "6da25bce2148a257698d5d220ac7f7cc": {
     "titleFr": "Codewhale v0.10.6",
@@ -461,11 +479,23 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "bcddb4c4c4410148804d6d0cfe07f7c3": {
+    "titleFr": "Version v0.35.0-nightly.20261230.f36ce0fa",
+    "summaryFr": "Qu'est-ce qui a changé ? refactor(acp-bridge) : typer les messages de compétence, d'extension, de hook et de mémoire du protocole ACP par @qqqys dans #23189 ci(managed-agent) : arrêter de déclencher la suite complète SDK Java lors des approbations de PR par @yiliang114 dans #23176 fix(deps) : mettre à jour…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
   "bde8dc18c32ae0e18e7081a07d577814": {
     "titleFr": "Quoi de neuf dans Transformers.js 4.4 ?",
     "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Nous venons de publier Transformers.js 4.4. Voici trois choses que vous pouvez essayer avec : 1. Lire un appel d'outil directement à partir du message de chat lorsque votre tokeniseur dispose d'un modèle de réponse. 2. Laisser un modèle de raisonnement réfléchir avant qu'il n'ait à suivre votre JS…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "c107f0ab580ffa078746b31abee81656": {
+    "titleFr": "Repousser les limites des conversations naturelles avec Gemini Live 1 et Gemini Live Duplex 1",
+    "summaryFr": "Article issu du blog de Google DeepMind.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
   },
   "c43ded1106f36a4f910215574a6e13dd": {
     "titleFr": "Dans l’Omniverse : comment les développeurs transforment les idées en simulations grâce aux agents d’IA de pointe",
@@ -491,11 +521,23 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "c9aa6dc0e41b48e26b256f5da1d2c678": {
+    "titleFr": "Comment Senpex a créé un serveur MCP logistique sur Amazon Bedrock AgentCore",
+    "summaryFr": "Senpex, une plateforme de livraison du dernier kilomètre aux États-Unis et au Canada, a créé un agent logistique en libre-service sur Amazon Bedrock AgentCore. Les répartiteurs peuvent désormais interroger les données opérationnelles en temps réel en langage courant, souvent en moins de 60 secondes, et les rapports sur les performances des chauffeurs génèrent un…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
   "ccebd6b6d8e519ee54c5dbf3354936dd": {
     "titleFr": "Créez un agent d’IA local pendant les vacances : un projet de week-end avec des petits modèles de langage",
     "summaryFr": "Dans cet article, vous allez apprendre à créer un agent d'IA capable d'appeler des outils et qui fonctionne entièrement sur votre propre ordinateur, à l'aide d'un petit modèle de langage,...",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "cd1214a98a2db70491c607438fb08702": {
+    "titleFr": "Les recommandations d'inférence de l'IA générative optimisée par Amazon SageMaker sont désormais disponibles sur vos clusters Amazon SageMaker HyperPod",
+    "summaryFr": "Les recommandations d'inférence d'IA Amazon SageMaker s'exécutent désormais sur vos clusters Amazon SageMaker HyperPod. Une tâche de recommandation évalue les configurations de service candidates sur un nœud qu'elle ajoute à votre cluster, par rapport à votre propre trafic, et renvoie une liste classée, prête pour le déploiement…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
   },
   "dbf04b912261048f98d12c5f4b538eca": {
     "titleFr": "opencode-native 0.1.0-preview.10",
@@ -538,6 +580,12 @@
     "summaryFr": "Test des modifications apportées (serve) : deflake readonly-diagnosis forbidden-tool process timeouts par @qwen-code-dev-bot dans #22981 feat(managed-agent) : intégration de la détection autorisée de l'espace de travail et de la session Git dans main par @wenshao dans #22910 feat(managed) : i…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "f170250c96d3599d9f7979ad280d3427": {
+    "titleFr": "De la première connexion à l'application fonctionnelle : AWS Quick User Group – Bengaluru",
+    "summaryFr": "Récapitulatif du premier meetup de l'AWS Quick User Group en Inde et dans la région APAC, qui s'est tenu à Bangalore le 13 octobre 2026. Quatre-vingt-dix-neuf participants, dont la plupart découvraient l’IA agentique pour la première fois, ont chacun créé une application fonctionnelle en un après-midi. Découvrez comment un consultant utilise AWS Quic…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-30T23:50:35.405Z"
   },
   "f8b5f8a45a48c1efda736e34f43077a4": {
     "titleFr": "rc.1-v1.1.2",

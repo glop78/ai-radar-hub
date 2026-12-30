@@ -1,8 +1,233 @@
 [
   {
     "verification_tier": "official_rss",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-re…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-aws-ml-d6c93b5d7641034f",
+    "title": "Les recommandations d'inférence de l'IA générative optimisée par Amazon SageMaker sont désormais disponibles sur vos clusters Amazon SageMaker HyperPod",
+    "summaryFr": "Les recommandations d'inférence d'IA Amazon SageMaker s'exécutent désormais sur vos clusters Amazon SageMaker HyperPod. Une tâche de recommandation évalue les configurations de service candidates sur un nœud qu'elle ajoute à votre cluster, par rapport à votre propre trafic, et renvoie une liste classée, prête pour le déploiement…",
+    "sourceName": "AWS Machine Learning Blog",
+    "tags": [
+      "Cloud",
+      "AWS"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T23:30:18.000Z",
+    "canonicalHash": "9b145b243e060c22",
+    "titleOriginal": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+    "summaryOriginal": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-re…",
+    "lang": "en",
+    "translationStatus": "auto_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0-nightly.20261230.f36ce0fa",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "What's Changed refactor(acp-bridge): Type the skill, extension, hook and memory messages of the ACP protocol by @qqqys in #23189 ci(managed-agent): stop triggering full SDK Java suite on PR approvals by @yiliang114 in #23176 fix(deps): upd…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "atom-qwen-code-1e339c03177bdd52",
+    "title": "Version v0.35.0-nightly.20261230.f36ce0fa",
+    "summaryFr": "Qu'est-ce qui a changé ? refactor(acp-bridge) : typer les messages de compétence, d'extension, de hook et de mémoire du protocole ACP par @qqqys dans #23189 ci(managed-agent) : arrêter de déclencher la suite complète SDK Java lors des approbations de PR par @yiliang114 dans #23176 fix(deps) : mettre à jour…",
+    "sourceName": "Qwen Code Releases",
+    "tags": [
+      "Harnais",
+      "Release"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T22:04:49.000Z",
+    "canonicalHash": "bee6432e66ceb221",
+    "titleOriginal": "Release v0.35.0-nightly.20261230.f36ce0fa",
+    "summaryOriginal": "What's Changed refactor(acp-bridge): Type the skill, extension, hook and memory messages of the ACP protocol by @qqqys in #23189 ci(managed-agent): stop triggering full SDK Java suite on PR approvals by @yiliang114 in #23176 fix(deps): upd…",
+    "lang": "en",
+    "translationStatus": "auto_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full t…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "atom-opencode-d322cd97fd7ced8e",
+    "title": "opencode-native 0.1.0-preview.11",
+    "summaryFr": "opencode-native est un nouveau client terminal pour OpenCode, écrit en Rust. Il ressemble à l’interface en mode texte d’OpenCode et fonctionne de la même manière. Il utilise également le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté le t… complet.",
+    "sourceName": "OpenCode Releases",
+    "tags": [
+      "Harnais",
+      "Release"
+    ],
+    "clusterSize": 4,
+    "publishedAt": "2026-12-30T21:05:08.000Z",
+    "canonicalHash": "deb0787cdce004e9",
+    "titleOriginal": "opencode-native 0.1.0-preview.11",
+    "summaryOriginal": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full t…",
+    "lang": "en",
+    "translationStatus": "auto_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate a…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-aws-ml-4bc16a3414e6d7b2",
+    "title": "Comment Senpex a créé un serveur MCP logistique sur Amazon Bedrock AgentCore",
+    "summaryFr": "Senpex, une plateforme de livraison du dernier kilomètre aux États-Unis et au Canada, a créé un agent logistique en libre-service sur Amazon Bedrock AgentCore. Les répartiteurs peuvent désormais interroger les données opérationnelles en temps réel en langage courant, souvent en moins de 60 secondes, et les rapports sur les performances des chauffeurs génèrent un…",
+    "sourceName": "AWS Machine Learning Blog",
+    "tags": [
+      "Cloud",
+      "AWS"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T19:26:23.000Z",
+    "canonicalHash": "ce953a7d96fe9821",
+    "titleOriginal": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "summaryOriginal": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate a…",
+    "lang": "en",
+    "translationStatus": "auto_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipe…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-aws-ml-1dc3af55181c352c",
+    "title": "Dropbox transforme le processus de lancement de produits grâce à AWS Quick",
+    "summaryFr": "Découvrez comment Dropbox a utilisé AWS Quick pour automatiser la préparation au lancement de produits. La plateforme d'orchestration du contenu pour la préparation au lancement (LRCOP) remplace un processus manuel de 40 heures consistant à compiler les notes de version, les FAQ et les guides d'assistance de plus de 20 systèmes par un pipeline d'IA…",
+    "sourceName": "AWS Machine Learning Blog",
+    "tags": [
+      "Cloud",
+      "AWS"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T16:32:47.000Z",
+    "canonicalHash": "c20be911d6a28030",
+    "titleOriginal": "Dropbox transforms product launch process with AWS Quick",
+    "summaryOriginal": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipe…",
+    "lang": "en",
+    "translationStatus": "auto_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quic…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-aws-ml-7fceaae170352d79",
+    "title": "De la première connexion à l'application fonctionnelle : AWS Quick User Group – Bengaluru",
+    "summaryFr": "Récapitulatif du premier meetup de l'AWS Quick User Group en Inde et dans la région APAC, qui s'est tenu à Bangalore le 13 octobre 2026. Quatre-vingt-dix-neuf participants, dont la plupart découvraient l’IA agentique pour la première fois, ont chacun créé une application fonctionnelle en un après-midi. Découvrez comment un consultant utilise AWS Quic…",
+    "sourceName": "AWS Machine Learning Blog",
+    "tags": [
+      "Cloud",
+      "AWS"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T16:30:52.000Z",
+    "canonicalHash": "3f55eacbb6df4be4",
+    "titleOriginal": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+    "summaryOriginal": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quic…",
+    "lang": "en",
+    "translationStatus": "auto_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-nextink-fr-4efcb91d12152914",
+    "title": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+    "summaryFr": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les…",
+    "sourceName": "Next.ink (gratuit)",
+    "tags": [
+      "FR",
+      "Tech"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T16:22:00.000Z",
+    "canonicalHash": "ea7df31303a1c1e7",
+    "titleOriginal": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+    "summaryOriginal": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les…",
+    "lang": "fr",
+    "translationStatus": "native_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauc…",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-nextink-fr-a333accc17de8f3d",
+    "title": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+    "summaryFr": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauc…",
+    "sourceName": "Next.ink (gratuit)",
+    "tags": [
+      "FR",
+      "Tech"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T14:56:45.000Z",
+    "canonicalHash": "10fffe984c32bbfa",
+    "titleOriginal": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+    "summaryOriginal": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauc…",
+    "lang": "fr",
+    "translationStatus": "native_fr"
+  },
+  {
+    "verification_tier": "official_rss",
+    "source_url": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
+    "checked_at": "2026-12-30T23:50:35.405Z",
+    "evidence_excerpt": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+    "data_policy": "unknown",
+    "card_requirement": "unknown",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "rss-korben-fr-7b0d426aa4f580f5",
+    "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+    "summaryFr": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+    "sourceName": "Korben",
+    "tags": [
+      "FR",
+      "Open Source"
+    ],
+    "clusterSize": 1,
+    "publishedAt": "2026-12-30T14:09:05.000Z",
+    "canonicalHash": "471fb811af821705",
+    "titleOriginal": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+    "summaryOriginal": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+    "lang": "fr",
+    "translationStatus": "native_fr"
+  },
+  {
+    "verification_tier": "official_rss",
     "source_url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a l…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -27,7 +252,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.35.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Opt-in Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signed and notarized) Bun AOT preview archive(s) built from 40370ac804f404ee8e6bcc88ba2a418ba39ffc80 (CLI version 0.35.0 ). This prerelease uses an isolated bun-aot-preview-v* tag…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -52,7 +277,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Alors que la recherche s’appuie sur les travaux préexistants, l’utilisation de l’IA générative crée parfois des citations de travaux qui n’ont jamais existé. Une étude portant sur 5,5 millions d’articles scientifiques publiés en 2025 a dénombré plus de 100 00…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -77,7 +302,7 @@
   {
     "verification_tier": "community_feed",
     "source_url": "https://www.youtube.com/shorts/xEwKzkeVC-I",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "We just released Transformers.js 4.4. Here are three things you can try with it: 1. Read a tool call straight from the chat message when your tokenizer has a response template. 2. Let a thinking model reason before it has to follow your JS…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -102,7 +327,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.92",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Gradium now supports speech synthesis and transcription using your own free-plan API key. Both share one monthly allowance. FreeLLMAPI checks the balance before requests and rejects incomplete transcripts. The new voice routes are delivere…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -127,7 +352,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux systèmes Linux, sans mot de passe administrateur. Un correctif est disponible depuis le 8 décembre.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -152,7 +377,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "En juillet 2025, le Polonais Przemysław Dębiak était le seul humain à finir devant l'IA d'OpenAI lors de la finale mondiale d'AtCoder. Fin décembre 2026, il a raconté sur X son année face à l'IA générative : la défaite des humains qu'il a commentée en direct,…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -177,7 +402,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://korben.info/freenet-1-0.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "J'ai fait tourner un nœud Freenet 1.0.2 : les sites s'ouvrent sans hébergeur, mais les machines voisines voient votre IP. L'ancien réseau s'appelle Hyphanet.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -202,7 +427,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2) Release Date: December 30, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual insta…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -227,7 +452,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Les agents IA ont écrit l’essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft, qui ont toutefois dû consacrer une bonne partie de l’année à mettre au point des outils pour vérif…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -252,7 +477,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "What's Changed test(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in #22801 feat(serve): let create_sub_session specify reasoning effort by @callmeYe in #22558 feat(managed): Cache verified workspace…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -277,7 +502,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK)…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -302,7 +527,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Highlights Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ( #22923 ) Managed Agent sessions now offer Send now and Send all now fo…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -327,7 +552,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://arxiv.org/abs/2612.45468",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -352,7 +577,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://arxiv.org/abs/2612.45484",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -377,7 +602,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://arxiv.org/abs/2612.45506",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with sta…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -402,7 +627,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://arxiv.org/abs/2612.45519",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geo…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -427,7 +652,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://arxiv.org/abs/2612.45553",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked togeth…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -452,7 +677,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://arxiv.org/abs/2612.45556",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for interme…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -477,7 +702,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0-nightly.20261230.e1193db4",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "What's Changed test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in #22981 feat(managed-agent): bring authorized Workspace and Session Git discovery to main by @wenshao in #22910 feat(managed): i…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -502,7 +727,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/codewhale-hq/Codewhale/releases/tag/v0.10.6",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "What's in v0.10.6 Upgrade notes Computer Use and ChatGPT. On macOS and Windows x64, open /plugin and choose Computer Use . It starts off for new users. Turning it on offers to install the verified plugin and lets you review access. Run /co…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -527,7 +752,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -552,7 +777,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, s…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -577,7 +802,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway infer…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -602,7 +827,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -627,7 +852,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "中文 | English 新增功能 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui 体验优化 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -652,7 +877,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -677,7 +902,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Here are Google’s latest AI updates from December 2026",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -702,7 +927,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://korben.info/stem-fission.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans carte graphique, il est très lent.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -727,7 +952,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -752,7 +977,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Lorsqu’un LLM est utilisé dans une conversation sur la santé face à un utilisateur récalcitrant aux conseils de santé, les réponses qu’il génère tendent à approuver, petit à petit, les positions de l’utilisateur et ainsi le conforter dans une situation danger…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -777,7 +1002,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://machinelearningmastery.com/teaching-ai-agents-to-say-i-dont-know-abstention-and-escalation-in-python/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "In this article, you will learn how to build a lightweight abstention and escalation router that lets an AI agent decide when to answer, ask...",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -802,7 +1027,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "中文 | English 问题修复 write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205 Bug Fixes New files created via write, apply_patch, and similar tools now use 0644 instead of the previous…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -827,7 +1052,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.91",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Image and decision routing Added Stackbilt img-forge as an opt-in, anonymous image provider. Enable it individually in Keys and select a Stackbilt model; automatic routing and bulk enable skip it. The allowance is shared across models per…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -850,34 +1075,9 @@
     "translationStatus": "auto_fr"
   },
   {
-    "verification_tier": "official_rss",
-    "source_url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "Les clients OpenAI qui disposent d’un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d’application iPhone ou iPad, et d’en tester ou d’en modifier directement l’aperçu. L’environnement de développement d’Apple rest…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-nextink-fr-ce8f438c7585414e",
-    "title": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
-    "summaryFr": "Les clients OpenAI qui disposent d’un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d’application iPhone ou iPad, et d’en tester ou d’en modifier directement l’aperçu. L’environnement de développement d’Apple rest…",
-    "sourceName": "Next.ink (gratuit)",
-    "tags": [
-      "FR",
-      "Tech"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-29T09:13:56.000Z",
-    "canonicalHash": "6094fd35e15261ee",
-    "titleOriginal": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
-    "summaryOriginal": "Les clients OpenAI qui disposent d’un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d’application iPhone ou iPad, et d’en tester ou d’en modifier directement l’aperçu. L’environnement de développement d’Apple rest…",
-    "lang": "fr",
-    "translationStatus": "native_fr"
-  },
-  {
     "verification_tier": "community_feed",
     "source_url": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city out of all three? In Transformers.js 4.4, the chat pipeline can use a response template from the token…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -902,7 +1102,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Highlights Call OpenCode from Code Mode : Scripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\") , controlled by the new opencode_api permission. ( #76688 , #76081 , #77067 , #77072 ) Web fetching moves into…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -927,7 +1127,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors navigateur.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -951,58 +1151,8 @@
   },
   {
     "verification_tier": "official_rss",
-    "source_url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu‘Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-nextink-fr-2971a2f81ed21816",
-    "title": "[Màj] Anthropic reconnait la collecte des données de configuration d’appareils via Claude",
-    "summaryFr": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu‘Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests…",
-    "sourceName": "Next.ink (gratuit)",
-    "tags": [
-      "FR",
-      "Tech"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-29T07:57:01.000Z",
-    "canonicalHash": "38e2deaf4e5cb329",
-    "titleOriginal": "[Màj] Anthropic reconnait la collecte des données de configuration d’appareils via Claude",
-    "summaryOriginal": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu‘Anthropic avait introduit un module capable de récupérer de nombreuses données sur le système sur lequel il est installé. Après confirmation de son utilisation pour des tests…",
-    "lang": "fr",
-    "translationStatus": "native_fr"
-  },
-  {
-    "verification_tier": "official_rss",
-    "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.1-preview.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "What's Changed test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in #22981 feat(managed-agent): bring authorized Workspace and Session Git discovery to main by @wenshao in #22910 feat(managed): i…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "atom-qwen-code-d0c5744980ee9fd2",
-    "title": "Version v0.34.1-preview.0",
-    "summaryFr": "Test des modifications apportées (serve) : deflake readonly-diagnosis forbidden-tool process timeouts par @qwen-code-dev-bot dans #22981 feat(managed-agent) : intégration de la détection des espaces de travail et des sessions Git autorisés dans main par @wenshao dans #22910 feat(managed) : i…",
-    "sourceName": "Qwen Code Releases",
-    "tags": [
-      "Harnais",
-      "Release"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-29T07:47:43.000Z",
-    "canonicalHash": "033aa0779ca0a144",
-    "titleOriginal": "Release v0.34.1-preview.0",
-    "summaryOriginal": "What's Changed test(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in #22981 feat(managed-agent): bring authorized Workspace and Session Git discovery to main by @wenshao in #22910 feat(managed): i…",
-    "lang": "en",
-    "translationStatus": "auto_fr"
-  },
-  {
-    "verification_tier": "official_rss",
     "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Release Date: December 29, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual insta…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1027,7 +1177,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Project Tournament refait UT99 gratuitement, jouable sur ordinateur dans Chrome ou Edge avec WebGPU. Dans les fichiers de la version navigateur, 31 cartes d'époque, mais ni Phobos ni Coret.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1051,33 +1201,8 @@
   },
   {
     "verification_tier": "official_rss",
-    "source_url": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=flux-principal",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-korben-fr-b4aeb7d227f4e141",
-    "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
-    "summaryFr": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
-    "sourceName": "Korben",
-    "tags": [
-      "FR",
-      "Open Source"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-29T07:26:22.000Z",
-    "canonicalHash": "1e031b85d850a35e",
-    "titleOriginal": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
-    "summaryOriginal": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
-    "lang": "fr",
-    "translationStatus": "native_fr"
-  },
-  {
-    "verification_tier": "official_rss",
     "source_url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.90",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Windows The dashboard no longer stays black on computers that use the BBR2 network setting. ( #2717 ) At start, the app tests the connection inside the computer and writes the result to its log. If your coding tools hang on such a computer…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1101,33 +1226,8 @@
   },
   {
     "verification_tier": "official_rss",
-    "source_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems lik…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-aws-ml-244d46ef285fcf6d",
-    "title": "Comment WEX a créé une passerelle MCP partagée et sensible à l'identité pour les personnes et les agents avec Amazon Bedrock AgentCore",
-    "summaryFr": "Comment WEX et AWS Professional Services ont créé une passerelle MCP (Model Context Protocol) partagée et sensible à l'identité sur Amazon Bedrock AgentCore. Elle offre à près de 6 500 personnes et à un nombre croissant d’agents d’IA un accès régi et authentifié par Okta aux systèmes d’entreprise tels que…",
-    "sourceName": "AWS Machine Learning Blog",
-    "tags": [
-      "Cloud",
-      "AWS"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-28T18:05:17.000Z",
-    "canonicalHash": "e03812bd6dce5c52",
-    "titleOriginal": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-    "summaryOriginal": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems lik…",
-    "lang": "en",
-    "translationStatus": "auto_fr"
-  },
-  {
-    "verification_tier": "official_rss",
     "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Release 0.181.0-alpha.34",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1151,58 +1251,8 @@
   },
   {
     "verification_tier": "official_rss",
-    "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on c…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-aws-ml-6a6d251e1488dbfe",
-    "title": "Présentation des agents gérés Amazon Bedrock pour OpenAI (version préliminaire)",
-    "summaryFr": "Amazon Bedrock Managed Agents for OpenAI (BMA) exécute la boucle d'agent Codex d'OpenAI en tant que fonctionnalité gérée sur Amazon Bedrock, ce qui vous permet de créer et d'exécuter des agents à long terme et à état conservé tout en maintenant l'inférence et l'état de la session sur Amazon Bedrock et l'exécution des outils sur…",
-    "sourceName": "AWS Machine Learning Blog",
-    "tags": [
-      "Cloud",
-      "AWS"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-28T17:08:11.000Z",
-    "canonicalHash": "222e18614f67e67e",
-    "titleOriginal": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-    "summaryOriginal": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on c…",
-    "lang": "en",
-    "translationStatus": "auto_fr"
-  },
-  {
-    "verification_tier": "official_rss",
-    "source_url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-aws-ml-d58e8634ab8a6008",
-    "title": "Conception pour des modèles en évolution rapide : gestion de la fin de vie des modèles de fondation sur Amazon Bedrock",
-    "summaryFr": "Les modèles de fondation sur Amazon Bedrock suivent un cycle de vie publié, composé des étapes Active, Legacy et End-of-Life. Pourtant, de nombreuses équipes les considèrent comme permanents et s’affolent lorsque l’avis Legacy est publié. Cet article explique comment préparer le cycle de vie des modèles dès la phase de conception : un modèle par…",
-    "sourceName": "AWS Machine Learning Blog",
-    "tags": [
-      "Cloud",
-      "AWS"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-28T16:30:45.000Z",
-    "canonicalHash": "48cd8e7c8994ea88",
-    "titleOriginal": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-    "summaryOriginal": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by…",
-    "lang": "en",
-    "translationStatus": "auto_fr"
-  },
-  {
-    "verification_tier": "official_rss",
     "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1227,7 +1277,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Added Hosted Kilo Cloud sessions in Agent Manager, sharing the worktree editor chrome with local sessions, including session rows, date groups, badges, busy spinners, and refresh from the row menu. Cloud workspace management: create, switc…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1252,7 +1302,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "In this article, you will learn how to build a tool-calling AI agent that runs entirely on your own computer, using a small language model,...",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1277,7 +1327,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.89",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Provider updates Toshiv Starter images are opt-in. Use your own key and explicitly select Toshiv on the local owner connection. No paid fallback. Kilo Beam Contributor and LFM 3 1.7B require an explicit provider-qualified model selection.…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1302,7 +1352,7 @@
   {
     "verification_tier": "community_feed",
     "source_url": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s viral debut to open-weight coding models that run offline on a laptop. We also revi…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1327,7 +1377,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual insta…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1352,7 +1402,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual insta…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1377,7 +1427,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Hermes Agent v1.1.2 Release Date: December 27, 2026 Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Micr…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1402,7 +1452,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798421770,\"commit\":\"d8…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1427,7 +1477,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recom…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1452,7 +1502,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Dedicated cryptanalysis safeguards for Gemini",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1477,7 +1527,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of thi…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1502,7 +1552,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.88",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "ElectronHub image and speech support Added adapter support for FLUX.2 Klein 9B and FLUX Schnell using validated inline image responses. Selected compatible default voices for FishAudio Drama 3 and Resemble Pro, Turbo and Urdu. Explicit voi…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1527,7 +1577,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1552,7 +1602,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "中文 | English 作为 0.4.0 系列的首个候选版本，本版本汇总了自 v0.3.0-rc.5 以来的主要用户和开发者相关变更。 新增功能 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui 工作区支持配置多个本地目录。 @LegGasai 体验优化 改善长会话界面在加载、滚动、输入、输出、切换时的…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1576,33 +1626,8 @@
   },
   {
     "verification_tier": "official_rss",
-    "source_url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full t…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "atom-opencode-8eecfd63b6c4195a",
-    "title": "opencode-native 0.1.0-preview.10",
-    "summaryFr": "opencode-native est un nouveau client de terminal pour OpenCode, écrit en Rust. Il ressemble et fonctionne comme l’interface en mode texte d’OpenCode et utilise le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté le t… complet.",
-    "sourceName": "OpenCode Releases",
-    "tags": [
-      "Harnais",
-      "Release"
-    ],
-    "clusterSize": 4,
-    "publishedAt": "2026-12-26T12:11:03.000Z",
-    "canonicalHash": "dfb07a0f56f43a7e",
-    "titleOriginal": "opencode-native 0.1.0-preview.10",
-    "summaryOriginal": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full t…",
-    "lang": "en",
-    "translationStatus": "auto_fr"
-  },
-  {
-    "verification_tier": "official_rss",
     "source_url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.87",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Adds support for HiDream I1 Fast on ElectronHub. ElectronHub speech requests now use a compatible default voice for Gemini 2.5 Flash Lite Preview TTS, Inworld TTS 2, Fish Audio S3 Pro and Soniox TTS RT v2. An explicitly selected voice stil…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1627,7 +1652,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1652,7 +1677,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Changed Changed the Radius MCP install description Changed the Google AI Ultra plan's expired sign-in and sign-in errors to say \"Please sign in again\" instead of \"Run /login to sign in again\" Fixed Fixed a moderate ReDoS in version range p…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1677,7 +1702,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back o…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1702,7 +1727,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier. Pourtant, les tâches administratives restent souvent laborieuses car les équipes financières et…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1727,7 +1752,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d’intervention liées à des incidents de sécurité depuis le début de décembre, dans un contexte de multiplication des cyberattaques reposant sur l’IA. Une explosi…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1752,7 +1777,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Meta n’aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d’IA, mais aurait aussi participé à ce que les plaignants présentent comme la plus grande opération de partage non autorisé d’œuvres protégées par le droit d’auteur de l’…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1777,7 +1802,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à partir d’un simple texte. Une nouvelle fonctionnalité disponible sur ChatGPT Si OpenAI pour…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1802,7 +1827,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs arguments qui pourraient expliquer pourquoi les éditeurs de logiciels ont encore de beaux jours…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1827,7 +1852,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "In this article, you will learn how to go from your first tool call to a secure, production-ready AI agent by following 26 of our...",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1852,7 +1877,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "OmniRoute v3.8.56 Full per-change ledger: CHANGELOG.md → [3.8.56] , also attached to this release as CHANGELOG-v3.8.56.md . ⚠️ Before you upgrade API keys in groups with model rules: the rules now also apply to combos, web search ( /v1/sea…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1877,7 +1902,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "1.60.0 (2026-12-24) What's Changed Features feat(factories): read an installed ratio metric card by @jpshackelford in #21008 feat(factories): save sample cards and group the card picker by @jpshackelford in #21041 feat(factories): sample s…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1901,33 +1926,8 @@
   },
   {
     "verification_tier": "official_rss",
-    "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
-    "evidence_excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's…",
-    "data_policy": "unknown",
-    "card_requirement": "unknown",
-    "eea_status": "unknown",
-    "expires_at": null,
-    "id": "rss-aws-ml-5e92c198613347dd",
-    "title": "Intégrez des garde-fous tiers à vos agents d'IA dans Amazon Bedrock AgentCore",
-    "summaryFr": "Amazon Bedrock AgentCore prend désormais en charge les garde-fous tiers, ce qui vous permet d'appliquer des contrôles de sécurité provenant de fournisseurs que vous utilisez déjà aux requêtes des agents, aux réponses des modèles et aux interactions avec les outils. La politique AgentCore prend la décision finale d'autoriser ou de refuser en dehors de l'agent…",
-    "sourceName": "AWS Machine Learning Blog",
-    "tags": [
-      "Cloud",
-      "AWS"
-    ],
-    "clusterSize": 1,
-    "publishedAt": "2026-12-24T01:38:04.000Z",
-    "canonicalHash": "1b7f46dbe6a8be2f",
-    "titleOriginal": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-    "summaryOriginal": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's…",
-    "lang": "en",
-    "translationStatus": "auto_fr"
-  },
-  {
-    "verification_tier": "official_rss",
     "source_url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.26",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "release(jetbrains): v7.2.1-rc.25 docs(jetbrains): edit changelog for v7.2.1-rc.25 Co-authored-by: kilo-maintainer[bot] Co-authored-by: Kirill Kalishev kkalishev@anaconda.com",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1952,7 +1952,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.25",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "chore(jetbrains): bump CLI pin to v7.11.3 chore(jetbrains): bump CLI pin to v7.11.3 Co-authored-by: kilo-maintainer[bot]",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -1977,7 +1977,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://machinelearningmastery.com/vllm-quick-start/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Overview This post is divided into seven parts; they are: • Install vLLM • Run Offline Inference with Python • Serve a Model from the Command Line • Call the Server with Python • Control Decoding and Structured Output • Connect vLLM to the Book’s Optimization…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2002,7 +2002,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "1.59.0 (2026-12-23) What's Changed Features feat(chat): queue a message in the browser until the agent finishes by @enyst in #20755 feat(factories): place the same card more than once on a page by @jpshackelford in #20944 feat(factories):…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2027,7 +2027,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Alors que de plus en plus d’internautes utilisent des outils comme ChatGPT pour des questions de santé, l’Assurance maladie prépare son propre assistant IA gratuit, dont le lancement est envisagé au printemps 2027. Un assistant IA dédié aux questions de santé…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2052,7 +2052,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2077,7 +2077,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Because the control flow stays in your code, you can inspect the behavior of these patterns at every stage.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2102,7 +2102,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Imagine a startup with three employees, Alice (A), Bob (B) and Charles (C), who just closed a \\$100 deal.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2127,7 +2127,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://openai.com/index/animating-worlds",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2152,7 +2152,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2177,7 +2177,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2202,7 +2202,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2227,7 +2227,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2252,7 +2252,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://openai.com/index/openai-safety-cases-update",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2277,7 +2277,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Highlights Persistent mode on more models : The Persistent variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ( #74258 ) Export sessions as Markdown : Export ful…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2302,7 +2302,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2327,7 +2327,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "1.58.0 (2026-12-21) What's Changed Features feat(conversation): follow up on service account conversations with All Hands Mode (OHE-3843) by @hieptl in #20196 feat: render factory table metric cards by @malhotra5 in #20920 feat(factories):…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2352,7 +2352,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/Zoo-Code-Org/Zoo-Code/releases/tag/v3.104.1",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "[3.104.1] The v3.104.0 release notes announced Zoo Pass, but the v3.104.0 build went out without its code. This patch release ships the Zoo Pass provider and its follow-up provider-order and pill fix. No other code changed in this patch. Z…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2377,7 +2377,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/earendil-works/pi/releases/tag/v1.11.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "New Features Decision and image models in models.json : declare them with \"type\": \"classifier\" or \"type\": \"image\" on any provider, and adjust built-in ones with classifierModelOverrides and imageModelOverrides . See Declare decision and im…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2402,7 +2402,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2427,7 +2427,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2452,7 +2452,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2477,7 +2477,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://openai.com/index/voyager",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2502,7 +2502,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/earendil-works/pi/releases/tag/pi-roam-pre-reset",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "fix(pi-roam): the base's old-prefix comments name no relay (radius-bo…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2527,7 +2527,7 @@
   {
     "verification_tier": "community_feed",
     "source_url": "https://www.youtube.com/shorts/eLFdS1IlZws",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my own GPU. No server, no API key. Try the demo: https://huggingface.co/spaces/webgpu…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2552,7 +2552,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "1.57.0 (2026-12-18) What's Changed Features feat(factories): add an Overview page with run totals by @VascoSch92 in #20798 feat(factories): add merged PRs metric card by @malhotra5 in #20850 feat(factories): save the Overview layout in the…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2577,7 +2577,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "1.56.0 (2026-12-18) What's Changed Features feat(conversation-panel): enable tag editing for Cloud conversations by @rajshah4 in #20622 feat: add per-run budgets to prompt automations in Canvas by @rajshah4 in #20437 Bug Fixes fix(reaction…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2602,7 +2602,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2627,7 +2627,7 @@
   {
     "verification_tier": "community_feed",
     "source_url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code,…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2652,7 +2652,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2677,7 +2677,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "1.55.0 (2026-12-18) What's Changed Features feat(digitalocean): let agents with the session key drive DigitalOcean sessions by @enyst in #18707 feat(canvas): pair another device with a one-time link or QR code by @enyst in #18711 feat(conv…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2702,7 +2702,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2727,7 +2727,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2752,7 +2752,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2777,7 +2777,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "✨ Features Pass the tool result and the error to PostToolUse hooks #13624 One provider list backed by the models.dev catalog #14122 🐛 Bug Fixes Deepseek: send thinking disabled when thinking is off #14258 OpenAI: keep encrypted reasoning…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2802,7 +2802,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2827,7 +2827,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2852,7 +2852,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2877,7 +2877,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2902,7 +2902,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2927,7 +2927,7 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/cline/cline/releases/tag/v4.1.30",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Fixed Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement. F…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2952,15 +2952,15 @@
   {
     "verification_tier": "official_rss",
     "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "data_policy": "unknown",
     "card_requirement": "unknown",
     "eea_status": "unknown",
     "expires_at": null,
     "id": "rss-deepmind-3d4c08917704f5f5",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summaryFr": "Entrée issue de Google DeepMind Blog.",
+    "title": "Repousser les limites des conversations naturelles avec Gemini Live 1 et Gemini Live Duplex 1",
+    "summaryFr": "Article issu du blog de Google DeepMind.",
     "sourceName": "Google DeepMind Blog",
     "tags": [
       "Labo",
@@ -2972,12 +2972,12 @@
     "titleOriginal": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "summaryOriginal": "Entrée issue de Google DeepMind Blog.",
     "lang": "en",
-    "translationStatus": "untranslated"
+    "translationStatus": "auto_fr"
   },
   {
     "verification_tier": "official_rss",
     "source_url": "https://github.com/cline/cline/releases/tag/v4.1.29",
-    "checked_at": "2026-12-30T14:09:41.613Z",
+    "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "Added Settings has a Local Models tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. Fr…",
     "data_policy": "unknown",
     "card_requirement": "unknown",
@@ -2985,7 +2985,7 @@
     "expires_at": null,
     "id": "atom-cline-e836092b01a3933c",
     "title": "v4.1.29",
-    "summaryFr": "Added Settings has a Local Models tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. Fr…",
+    "summaryFr": "La section Paramètres ajoutés comporte un onglet Modèles locaux permettant d'exécuter des modèles sur cet ordinateur avec Ollama ou LM Studio. Il affiche votre matériel, les environnements d'exécution installés et en cours d'exécution, vos modèles téléchargés et les modèles recommandés, ainsi que le degré d'adéquation de chacun d'entre eux. Fr…",
     "sourceName": "Cline Releases",
     "tags": [
       "Harnais",
@@ -2997,6 +2997,6 @@
     "titleOriginal": "v4.1.29",
     "summaryOriginal": "Added Settings has a Local Models tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. Fr…",
     "lang": "en",
-    "translationStatus": "untranslated"
+    "translationStatus": "auto_fr"
   }
 ]
