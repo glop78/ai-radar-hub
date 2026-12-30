@@ -1,0 +1,178 @@
+name: Radar Sync (Pipeline + Ingest + Alerts)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radar-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Collecte, validation Zod et ingestion
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      has_alerts: ${{ steps.diff.outputs.has_alerts }}
+      alerts_count: ${{ steps.diff.outputs.alerts_count }}
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@1d0ff469b7ec7b3cb9d8673fde0c71c1a5b7ba8b # v4.2.0
+        with:
+          node-version: '22'
+          cache: ${{ hashFiles('package-lock.json') != '' && 'npm' || '' }}
+
+      - name: Install dependencies (ignore-scripts)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --ignore-scripts
+          else
+            npm install --no-audit --no-fund --ignore-scripts
+          fi
+
+      - name: Run data pipeline sync
+        env:
+          GOOGLE_NEWS_RSS_ENABLED: ${{ vars.GOOGLE_NEWS_RSS_ENABLED || '' }}
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+        run: npm run pipeline:sync
+
+      - name: Validate snapshots with Zod
+        run: npm run pipeline:check
+
+      - name: Detect changes and alerts
+        id: diff
+        run: |
+          CHANGED="false"
+          if ! git diff --quiet -- public/data/; then
+            CHANGED="true"
+          fi
+          ALERTS_COUNT="$(node -e "const fs=require('fs');const a=JSON.parse(fs.readFileSync('public/data/alerts.json','utf8'));console.log(Array.isArray(a)?a.length:0);")"
+          HAS_ALERTS="false"
+          if [ "$CHANGED" = "true" ] && [ "$ALERTS_COUNT" -gt 0 ]; then
+            HAS_ALERTS="true"
+          fi
+          echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
+          echo "alerts_count=$ALERTS_COUNT" >> "$GITHUB_OUTPUT"
+          echo "has_alerts=$HAS_ALERTS" >> "$GITHUB_OUTPUT"
+
+      - name: Build ingest payload artifact
+        run: |
+          node -e "
+            const fs = require('fs');
+            const load = (f) => JSON.parse(fs.readFileSync('public/data/' + f, 'utf8'));
+            const payload = {
+              meta: load('meta.json'),
+              models: load('models.json'),
+              providers: load('providers.json'),
+              news: load('news.json'),
+              changelog: load('changelog.json'),
+              alerts: load('alerts.json'),
+              health: load('health.json'),
+            };
+            fs.writeFileSync('/tmp/ingest-payload.json', JSON.stringify(payload));
+          "
+
+      - name: Push snapshots to /api/ingest (if configured)
+        env:
+          RADAR_INGEST_URL: ${{ secrets.RADAR_INGEST_URL }}
+          RADAR_INGEST_TOKEN: ${{ secrets.RADAR_INGEST_TOKEN }}
+        run: |
+          if [ -n "$RADAR_INGEST_URL" ] && [ -n "$RADAR_INGEST_TOKEN" ]; then
+            HTTP_CODE="$(curl -sS -o /tmp/ingest-resp.txt -w "%{http_code}" \
+              -X POST "$RADAR_INGEST_URL" \
+              -H "Authorization: Bearer $RADAR_INGEST_TOKEN" \
+              -H "Content-Type: application/json" \
+              --max-time 30 \
+              --data-binary @/tmp/ingest-payload.json)"
+            echo "Ingest HTTP status: $HTTP_CODE"
+            if [ "$HTTP_CODE" -lt 200 ] || [ "$HTTP_CODE" -ge 300 ]; then
+              cat /tmp/ingest-resp.txt
+              exit 1
+            fi
+          else
+            echo "RADAR_INGEST_URL or RADAR_INGEST_TOKEN not set; skipping HTTP ingest."
+          fi
+
+      - name: Send optional alert notifications (ntfy / Telegram / Discord)
+        if: steps.diff.outputs.has_alerts == 'true'
+        env:
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          ALERTS_COUNT: ${{ steps.diff.outputs.alerts_count }}
+        run: |
+          MESSAGE="AI Radar Hub : mise à jour vérifiée (${ALERTS_COUNT} alerte(s) active(s) dans public/data/alerts.json)."
+          if [ -n "$NTFY_TOPIC_URL" ]; then
+            curl -fsS -X POST "$NTFY_TOPIC_URL" \
+              -H "Title: AI Radar Hub" \
+              -H "Tags: robot,information_source" \
+              --max-time 15 \
+              -d "$MESSAGE" || echo "ntfy notification skipped on transient error."
+          fi
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            PAYLOAD="$(node -e "console.log(JSON.stringify({chat_id:process.env.TELEGRAM_CHAT_ID,text:process.env.MSG,disable_web_page_preview:true}))" MSG="$MESSAGE")"
+            curl -fsS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              -H "Content-Type: application/json" \
+              --max-time 15 \
+              -d "$PAYLOAD" || echo "Telegram notification skipped on transient error."
+          fi
+          if [ -n "$DISCORD_WEBHOOK_URL" ]; then
+            PAYLOAD="$(node -e "console.log(JSON.stringify({username:'AI Radar Hub',content:process.env.MSG}))" MSG="$MESSAGE")"
+            curl -fsS -X POST "$DISCORD_WEBHOOK_URL" \
+              -H "Content-Type: application/json" \
+              --max-time 15 \
+              -d "$PAYLOAD" || echo "Discord notification skipped on transient error."
+          fi
+
+  commit_snapshots:
+    name: Commit public/data snapshots (fallback sans serveur ingest)
+    needs: sync
+    if: needs.sync.outputs.changed == 'true' && vars.ENABLE_SNAPSHOT_AUTO_COMMIT == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@1d0ff469b7ec7b3cb9d8673fde0c71c1a5b7ba8b # v4.2.0
+        with:
+          node-version: '22'
+          cache: ${{ hashFiles('package-lock.json') != '' && 'npm' || '' }}
+
+      - name: Install dependencies (ignore-scripts)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --ignore-scripts
+          else
+            npm install --no-audit --no-fund --ignore-scripts
+          fi
+
+      - name: Re-run sync & check before committing
+        run: |
+          npm run pipeline:sync
+          npm run pipeline:check
+
+      - name: Commit updated JSON snapshots
+        run: |
+          if ! git diff --quiet -- public/data/; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/
+            git commit -m "chore(data): update verified AI Radar Hub snapshots"
+            git push
+          fi

@@ -1,0 +1,385 @@
+{
+  "checked_at": "2026-12-30T11:28:05.172Z",
+  "snapshot_mode": "live_cache",
+  "verified_sources_count": 28,
+  "total_sources_count": 33,
+  "sources": [
+    {
+      "id": "src-clawlabs",
+      "name": "ClawLabsAI free-ai-models",
+      "tier": "tier_1_json",
+      "url": "https://raw.githubusercontent.com/ClawLabsAI/free-ai-models/main/data/models.json",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 65,
+      "items_count": 18,
+      "note": "18 entrée(s) extraite(s)"
+    },
+    {
+      "id": "src-freellm-providers",
+      "name": "Free-LLM Providers (jsDelivr)",
+      "tier": "tier_1_json",
+      "url": "https://cdn.jsdelivr.net/gh/nejib1/Free-LLM@main/data/providers.json",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 80,
+      "items_count": 101,
+      "note": "101 entrée(s) extraite(s)"
+    },
+    {
+      "id": "src-openrouter",
+      "name": "OpenRouter Models API",
+      "tier": "tier_1_json",
+      "url": "https://openrouter.ai/api/v1/models",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 180,
+      "items_count": 18,
+      "note": "18 entrée(s) extraite(s)"
+    },
+    {
+      "id": "src-freellm-catalog",
+      "name": "Free-LLM Catalog JSON",
+      "tier": "tier_1_json",
+      "url": "https://free-llm.com/catalog.json",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 181,
+      "items_count": 120,
+      "note": "120 entrée(s) extraite(s)"
+    },
+    {
+      "id": "src-models-dev",
+      "name": "models.dev API",
+      "tier": "tier_1_json",
+      "url": "https://models.dev/api.json",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 256,
+      "items_count": 120,
+      "note": "120 entrée(s) extraite(s)"
+    },
+    {
+      "id": "src-hn-algolia",
+      "name": "Hacker News Algolia",
+      "tier": "tier_1_json",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=free+LLM+API+OR+quota&tags=story&hitsPerPage=20",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 492,
+      "items_count": 12,
+      "note": "12 entrée(s) extraite(s)"
+    },
+    {
+      "id": "rss-nvidia",
+      "name": "NVIDIA Blog",
+      "tier": "tier_2_rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 34,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "rss-deepmind",
+      "name": "Google DeepMind Blog",
+      "tier": "tier_2_rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 76,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "rss-arxiv-ai",
+      "name": "arXiv cs.AI",
+      "tier": "tier_2_rss",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 47,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "rss-aws-ml",
+      "name": "AWS Machine Learning Blog",
+      "tier": "tier_2_rss",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 158,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "rss-hf-blog",
+      "name": "Hugging Face Blog",
+      "tier": "tier_2_rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 229,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "rss-openai",
+      "name": "OpenAI News RSS",
+      "tier": "tier_2_rss",
+      "url": "https://openai.com/news/rss.xml",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 274,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-opencode",
+      "name": "OpenCode Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/anomalyco/opencode/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 262,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-hermes",
+      "name": "Hermes Agent Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/NousResearch/hermes-agent/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 153,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-deepseek-harness",
+      "name": "DeepSeek Harness Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 221,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-pi",
+      "name": "Pi Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/earendil-works/pi/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 306,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "rss-google-ai",
+      "name": "Google AI Blog",
+      "tier": "tier_2_rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 473,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-zoocode",
+      "name": "Zoo Code Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/Zoo-Code-Org/Zoo-Code/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 15,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-cline",
+      "name": "Cline Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/cline/cline/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 68,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-qwen-code",
+      "name": "Qwen Code Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 46,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-codewhale",
+      "name": "Codewhale Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/codewhale-hq/Codewhale/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 259,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-openhands",
+      "name": "OpenHands Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/OpenHands/OpenHands/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 198,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-goose",
+      "name": "Goose Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/aaif-goose/goose/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 285,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "opt-google-news",
+      "name": "Google News RSS (Anthropic/Mistral)",
+      "tier": "tier_3_opt",
+      "url": "https://news.google.com/rss/search?q=site:anthropic.com+OR+site:mistral.ai+API+free&hl=fr&gl=FR&ceid=FR:fr",
+      "status": "skipped_no_key",
+      "http_status": null,
+      "latency_ms": null,
+      "items_count": 0,
+      "note": "Optionnel — définir ENABLE_GOOGLE_NEWS_RSS=1 pour activer"
+    },
+    {
+      "id": "atom-kilocode",
+      "name": "Kilo Code Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/Kilo-Org/kilocode/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 189,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-codex",
+      "name": "OpenAI Codex CLI Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 137,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-freellmapi",
+      "name": "FreeLLMAPI Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/tashfeenahmed/freellmapi/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 80,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "atom-omniroute",
+      "name": "OmniRoute Releases",
+      "tier": "tier_2_rss",
+      "url": "https://github.com/cheaper-inference/OmniRoute/releases.atom",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 162,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "yt-huggingface",
+      "name": "YouTube Hugging Face (métadonnées)",
+      "tier": "tier_2_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 431,
+      "items_count": 6,
+      "note": "6 entrée(s) XML extraite(s)"
+    },
+    {
+      "id": "opt-keenable",
+      "name": "Keenable Search API",
+      "tier": "tier_3_opt",
+      "url": "https://keenable.dev",
+      "status": "skipped_no_key",
+      "http_status": null,
+      "latency_ms": null,
+      "items_count": 0,
+      "note": "Désactivé — clé KEENABLE_API_KEY absente"
+    },
+    {
+      "id": "opt-tavily",
+      "name": "Tavily Search API",
+      "tier": "tier_3_opt",
+      "url": "https://tavily.com",
+      "status": "skipped_no_key",
+      "http_status": null,
+      "latency_ms": null,
+      "items_count": 0,
+      "note": "Désactivé — clé TAVILY_API_KEY absente"
+    },
+    {
+      "id": "opt-exa",
+      "name": "Exa Search API",
+      "tier": "tier_3_opt",
+      "url": "https://exa.ai",
+      "status": "skipped_no_key",
+      "http_status": null,
+      "latency_ms": null,
+      "items_count": 0,
+      "note": "Désactivé — clé EXA_API_KEY absente"
+    },
+    {
+      "id": "opt-firecrawl",
+      "name": "Firecrawl API",
+      "tier": "tier_3_opt",
+      "url": "https://firecrawl.dev",
+      "status": "skipped_no_key",
+      "http_status": null,
+      "latency_ms": null,
+      "items_count": 0,
+      "note": "Désactivé — clé FIRECRAWL_API_KEY absente"
+    }
+  ],
+  "blacklisted_late_2026": [
+    {
+      "target": "Reddit direct (.json / RSS)",
+      "reason": "Indisponible — .json coupé mai 2026, RSS coupé nov. 2026, IPs cloud 403"
+    },
+    {
+      "target": "X / Twitter (Nitter / XCancel)",
+      "reason": "Indisponible — instances Nitter 410 Gone fin 2026"
+    },
+    {
+      "target": "Transcriptions YouTube cloud",
+      "reason": "Exclu du cloud — réservé au module local-collector/ IP résidentielle"
+    }
+  ]
+}

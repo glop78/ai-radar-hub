@@ -1,0 +1,38 @@
+name: Keepalive & Health Check
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11 4 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  healthcheck:
+    name: Vérifier /api/health et maintenir le cron actif
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe deployed /api/health endpoint
+        env:
+          RADAR_HEALTH_URL: ${{ vars.RADAR_HEALTH_URL }}
+        run: |
+          if [ -z "$RADAR_HEALTH_URL" ]; then
+            echo "RADAR_HEALTH_URL non défini : keepalive exécuté sans sonde externe."
+            exit 0
+          fi
+          case "$RADAR_HEALTH_URL" in
+            https://*|http://*) ;;
+            *)
+              echo "URL invalide (http/https requis)."
+              exit 1
+              ;;
+          esac
+          HTTP_CODE="$(curl -sS -o /tmp/health.json -w "%{http_code}" --max-time 15 "$RADAR_HEALTH_URL")"
+          echo "Health HTTP status: $HTTP_CODE"
+          if [ "$HTTP_CODE" -lt 200 ] || [ "$HTTP_CODE" -ge 300 ]; then
+            cat /tmp/health.json
+            exit 1
+          fi
+          cat /tmp/health.json

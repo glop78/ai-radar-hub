@@ -1,0 +1,70 @@
+{
+  "project": "AI Radar Hub",
+  "version": "2026.12",
+  "status": "S11_DONE",
+  "predeploy_audit": "GO_WITH_DOCUMENTED_CAVEATS",
+  "generated_at": "2026-12-30T12:02:00Z",
+  "modes": {
+    "mode_1": "AI Studio Build / Local Express server.ts (TTL cache + ETag + fallback public/data/*.json)",
+    "mode_2": "Cloudflare Workers Static Assets + Hono + D1 SQLite (FTS5) + R2 + Access JWT + Cron",
+    "mode_3": "GitHub Pages static build (VITE_STATIC_MODE=true + base './' + local JSON + localStorage)"
+  },
+  "modules": [
+    "M1 / (Vue d'ensemble Bento)",
+    "M2 /gratuits (Tableau/Cartes, filtres URL, drawer + 6 snippets, comparateur max 4)",
+    "M3 /actus (Flux dédupliqué, lecture rapide, localStorage, OPML, RSS filtré, résumé Gemini serveur)",
+    "M4 /alertes (Timeline diff, comptes à rebours, aperçus copy-only ntfy/Telegram/Discord/Webhook)",
+    "M5 /comparateur (Graphiques Recharts dual-mode + matrice 14 actifs / 4 archivés-stagnants)",
+    "M6 /generateur (litellm_config.yaml, routeur JSON, AGENTS.md, memory-bank/)",
+    "M7 /statut (Santé HTTP, sources exclues, budget Cloudflare 0 €, EEE, import/export Zod, Admin verrouillé)"
+  ],
+  "automations": [
+    ".github/workflows/radar-sync.yml",
+    ".github/workflows/deploy-cloudflare.yml",
+    ".github/workflows/deploy-gh-pages.yml",
+    ".github/workflows/keepalive.yml",
+    "local-collector/collector.py"
+  ],
+  "docs": [
+    "README.md",
+    "docs/ARCHITECTURE.md",
+    "docs/SOURCES_AND_LIMITS.md",
+    "docs/CUSTOMIZATION.md",
+    "docs/AUDIT_PROD.md",
+    "local-collector/README.md",
+    "LICENSE"
+  ],
+  "security": [
+    "public/_headers",
+    ".env.example"
+  ],
+  "snapshots": {
+    "directory": "public/data/",
+    "verified_sources_http_200": 28,
+    "disabled_no_key_sources": 5,
+    "blacklisted_sources": 3,
+    "models_count": 250,
+    "no_card_models_count": 35,
+    "providers_count": 72,
+    "news_clusters_count": 120,
+    "changelog_events_count": 21,
+    "alerts_count": 21,
+    "size_kb": 397
+  },
+  "verification": {
+    "unit_tests": "44/44 pass",
+    "pipeline_check": "7/7 Zod OK",
+    "typescript": "tsc --noEmit exit 0",
+    "build_mode_1": "pass",
+    "build_mode_3_subpath": "pass (relative ./ paths verified)",
+    "express_ingest_smoke": "200 OK (models=250, providers=72, news=120, changelog=21, alerts=21)",
+    "sqlite_d1_fts5_smoke": "pass (models_fts=250, news_fts AI*=30)",
+    "worker_esbuild_bundle": "pass (25.1 KB)",
+    "worker_dto_roundtrip": "pass (RadarSnapshotSchema)",
+    "local_collector_dry_run": "4/4 HTTP 200",
+    "workflows_pinned_sha": true,
+    "project_size_mb": 6,
+    "secret_leaks": 0,
+    "inner_html_occurrences": 0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "snapshotMode": "live_cache",
+  "generatedAt": "2026-12-30T11:28:05.172Z",
+  "referenceDate": "2026-12-30",
+  "runtimeModeLabel": "Collecte vérifiée (28 sources HTTP 200)",
+  "verifiedSourcesCount": 28,
+  "totalSourcesCount": 33,
+  "modelsCount": 250,
+  "noCardModelsCount": 35,
+  "providersCount": 72,
+  "newsCount": 120,
+  "changelogCount": 21,
+  "alertsCount": 21,
+  "pipelineVersion": "2026.12"
+}

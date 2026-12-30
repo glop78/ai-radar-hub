@@ -1,0 +1,6 @@
+{
+  "name": "AI Radar Hub",
+  "description": "Tableau de bord français des APIs LLM gratuites, quotas, actualités IA dédupliquées, alertes de fin de gratuité et générateur de configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+name: Deploy Cloudflare Workers (Mode 2)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'cloudflare/**'
+      - 'index.html'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'vite.config.ts'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Build SPA & deploy Worker
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@1d0ff469b7ec7b3cb9d8673fde0c71c1a5b7ba8b # v4.2.0
+        with:
+          node-version: '22'
+          cache: ${{ hashFiles('package-lock.json') != '' && 'npm' || '' }}
+
+      - name: Install root dependencies (ignore-scripts)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --ignore-scripts
+          else
+            npm install --no-audit --no-fund --ignore-scripts
+          fi
+
+      - name: Typecheck & build frontend dist/
+        run: |
+          npm run lint
+          npm run build
+
+      - name: Check CLOUDFLARE_API_TOKEN and deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN absent : déploiement Cloudflare ignoré proprement."
+            exit 0
+          fi
+          if [ -f cloudflare/package-lock.json ]; then
+            npm --prefix cloudflare ci --ignore-scripts
+          else
+            npm --prefix cloudflare install --no-audit --no-fund --ignore-scripts
+          fi
+          npm --prefix cloudflare exec -- wrangler deploy

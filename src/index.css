@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-raised: var(--bg-surface-raised);
+  --color-surface-hover: var(--bg-surface-hover);
+  --color-line: var(--border-line);
+  --color-line-strong: var(--border-line-strong);
+  --color-ink: var(--text-ink);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-accent: var(--accent-emerald);
+  --color-accent-soft: var(--accent-emerald-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-amber: var(--signal-amber);
+  --color-coral: var(--signal-coral);
+  --color-cyan: var(--signal-cyan);
+}
+
+/* Light theme: Paper Engineering (neutral cool architectural paper, WCAG AA >= 4.5:1) */
+:root {
+  color-scheme: light;
+  --bg-canvas: oklch(0.978 0.003 250);
+  --bg-surface: oklch(1 0 0);
+  --bg-surface-raised: oklch(0.958 0.004 250);
+  --bg-surface-hover: oklch(0.942 0.006 250);
+  --border-line: oklch(0.895 0.006 250);
+  --border-line-strong: oklch(0.81 0.009 250);
+  --text-ink: oklch(0.19 0.012 255);
+  --text-secondary: oklch(0.36 0.012 255);
+  --text-muted: oklch(0.47 0.012 255);
+
+  --accent-emerald: oklch(0.46 0.125 162);
+  --accent-emerald-soft: oklch(0.46 0.125 162 / 0.1);
+  --accent-ink: oklch(0.99 0.003 250);
+  --signal-amber: oklch(0.51 0.145 70);
+  --signal-coral: oklch(0.51 0.175 26);
+  --signal-cyan: oklch(0.46 0.115 225);
+}
+
+/* Dark theme (default): Obsidian Technical (deep graphite OKLCH, crisp hairlines) */
+.dark {
+  color-scheme: dark;
+  --bg-canvas: oklch(0.145 0.008 260);
+  --bg-surface: oklch(0.185 0.008 260);
+  --bg-surface-raised: oklch(0.218 0.009 260);
+  --bg-surface-hover: oklch(0.245 0.01 260);
+  --border-line: oklch(0.275 0.008 260);
+  --border-line-strong: oklch(0.36 0.01 260);
+  --text-ink: oklch(0.945 0.005 260);
+  --text-secondary: oklch(0.79 0.007 260);
+  --text-muted: oklch(0.65 0.009 260);
+
+  --accent-emerald: oklch(0.69 0.135 162);
+  --accent-emerald-soft: oklch(0.69 0.135 162 / 0.14);
+  --accent-ink: oklch(0.14 0.01 162);
+  --signal-amber: oklch(0.77 0.14 78);
+  --signal-coral: oklch(0.69 0.16 26);
+  --signal-cyan: oklch(0.74 0.11 225);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.dark body {
+  letter-spacing: 0.006em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
