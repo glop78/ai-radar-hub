@@ -1,6 +1,38 @@
 [
   {
     "verification_tier": "community_feed",
+    "source_url": "https://raw.githubusercontent.com/ClawLabsAI/free-ai-models/main/data/models.json",
+    "checked_at": "2026-12-31T20:02:02.525Z",
+    "evidence_excerpt": "Absent du diff généré le 2026-12-31.",
+    "data_policy": "unknown",
+    "card_requirement": "none",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "diff-ret-621b782a6f6c465b",
+    "kind": "retired",
+    "title": "Retiré du snapshot gratuit : ~z ai · Z.ai: GLM Latest (free)",
+    "provider": "~z ai",
+    "detail": "~z-ai/glm-latest:free n’apparaît plus dans la collecte du jour.",
+    "occurredAt": "2026-12-31T20:02:02.525Z"
+  },
+  {
+    "verification_tier": "community_feed",
+    "source_url": "https://raw.githubusercontent.com/ClawLabsAI/free-ai-models/main/data/models.json",
+    "checked_at": "2026-12-31T20:02:02.525Z",
+    "evidence_excerpt": "Absent du diff généré le 2026-12-31.",
+    "data_policy": "unknown",
+    "card_requirement": "none",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "diff-ret-3de122ec9089383d",
+    "kind": "retired",
+    "title": "Retiré du snapshot gratuit : ~recursive · Recursive: Flint Latest (free)",
+    "provider": "~recursive",
+    "detail": "~recursive/flint-latest:free n’apparaît plus dans la collecte du jour.",
+    "occurredAt": "2026-12-31T20:02:02.525Z"
+  },
+  {
+    "verification_tier": "community_feed",
     "source_url": "https://opencode.ai/v2/docs/console/models/",
     "checked_at": "2026-12-31T06:57:21.185Z",
     "evidence_excerpt": "Absent du diff généré le 2026-12-31.",
@@ -606,21 +638,5 @@
     "provider": "GitHub",
     "detail": "Service retiré le 30 juillet 2026 — ne plus référencer dans litellm_config.yaml.",
     "occurredAt": "2026-07-30T00:00:00Z"
-  },
-  {
-    "verification_tier": "official_rss",
-    "source_url": "https://github.com/Zoo-Code-Org/Zoo-Code",
-    "checked_at": "2026-12-30T03:15:00Z",
-    "evidence_excerpt": "Suivi Atom configuré pour Zoo Code.",
-    "data_policy": "unknown",
-    "card_requirement": "none",
-    "eea_status": "ok",
-    "expires_at": null,
-    "id": "evt-roo-zoo",
-    "kind": "retired",
-    "title": "Roo Code archivé → migration vers Zoo Code",
-    "provider": "Harnais IA",
-    "detail": "Dépôt archivé le 15 mai 2026 ; suivi basculé sur Zoo-Code-Org/Zoo-Code.",
-    "occurredAt": "2026-05-15T00:00:00Z"
   }
 ]

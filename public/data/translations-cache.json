@@ -71,6 +71,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-31T06:57:21.185Z"
   },
+  "199910e1d1fb2310e15bd43266e1fea6": {
+    "titleFr": "v0.16.93",
+    "summaryFr": "FreeLLMAPI prend désormais en charge MiniMax H3 Image Highspeed via ElectronHub. Les images sont validées dans l'application, et l'adaptateur continue de rejeter les identifiants de modèles inconnus et les liens vers des images distantes. L'itinéraire est fourni séparément via le certificat signé…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T20:02:02.525Z"
+  },
   "1aa201d7f325f63cc6d4807958fde13c": {
     "titleFr": "Version 0.35.0",
     "summaryFr": "Points forts Ajoute les ressources d'environnement d'exécution à l'état du service local, ce qui permet aux utilisateurs de rechercher, de trier et de libérer les environnements d'exécution inactifs individuellement, par espace de travail ou sur l'ensemble des pages correspondantes. ( #22923 ) Les sessions de l'agent géré proposent désormais les options Envoyer maintenant et Envoyer tout maintenant pour…",
@@ -335,11 +341,23 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "75c89a7c0f3cd7519a14c5ab6267e00d": {
+    "titleFr": "Les modèles de conception agentique qui ont survécu à 2026 en production",
+    "summaryFr": "Le menu des outils contient toutes les informations dont le modèle dispose sur chaque fonction. Par conséquent, chaque définition mérite le même soin qu’une référence d’API.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T20:02:02.525Z"
+  },
   "78fd9a7b9c91cb143687416730918215": {
     "titleFr": "jetbrains/v7.2.1-rc.25 : tâche (jetbrains) : mise à jour de la version de l'interface de ligne de commande à v7.11.3 (#17581)",
     "summaryFr": "Tâche (Jetbrains) : mise à jour de la version de l'interface de ligne de commande à la v7.11.3 Tâche (Jetbrains) : mise à jour de la version de l'interface de ligne de commande à la v7.11.3 Co-auteur : kilo-maintainer[bot]",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "7a1d90f746326c98713a79314249fb36": {
+    "titleFr": "Réduisez les coûts de stockage par blocs avec les volumes adaptatifs Amazon EBS et AWS Transform",
+    "summaryFr": "Les volumes adaptatifs Amazon EBS (gp3a et io2a) facturent le stockage en fonction des données que vous stockez, et non de la capacité que vous provisionnez. Ainsi, les volumes migrés peuvent conserver leur taille sur site sans que vous ayez à payer pour l'espace inutilisé. AWS Transform recommande le type de volume EBS approprié pour chaque…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T20:02:02.525Z"
   },
   "7ac1037aefeaa8407c37a870bf1369a1": {
     "titleFr": "Ouverture d’un bureau OpenAI au Canada",
@@ -436,6 +454,12 @@
     "summaryFr": "✨ Fonctionnalités Transmettre le résultat de l’outil et l’erreur aux hooks PostToolUse #13624 Une liste de fournisseurs soutenue par le catalogue models.dev #14122 🐛 Corrections de bugs Deepseek : envoyer « thinking disabled » lorsque la réflexion est désactivée #14258 OpenAI : conserver le raisonnement chiffré…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "a3ee5de1f8c670dae45aa5a47d753bf6": {
+    "titleFr": "Agent Hermes canary canary.20261231T064742Z-v1.1.2",
+    "summaryFr": "Agent Hermes v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2) Date de sortie : 31 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T20:02:02.525Z"
   },
   "a4f748fa4d7f1b95ff682f1a53f6669c": {
     "titleFr": "Apporter une supervision de la sécurité en temps réel aux agents d’IA",
@@ -640,6 +664,12 @@
     "summaryFr": "Dans cet article, vous allez apprendre à créer un routeur d’abstention et de remontée léger qui permet à un agent d’IA de décider quand répondre, poser des questions...",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "e41dcc1dec94b4879501872f9d600424": {
+    "titleFr": "Agentic Resource Discovery 1.0 et Banyan : connecter les agents aux données ouvertes du monde",
+    "summaryFr": "Article issu du blog de Hugging Face.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T20:02:02.525Z"
   },
   "ec598672d7f6d5d75c88ea5b9be4bb82": {
     "titleFr": "Quelles sont les nouveautés de Transformers.js 4.4 ? Analyse des réponses, sortie structurée et plus encore",
