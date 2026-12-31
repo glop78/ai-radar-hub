@@ -1,6 +1,23 @@
 [
   {
     "verification_tier": "community_feed",
+    "source_url": "https://opencode.ai/v2/docs/console/models/",
+    "checked_at": "2026-12-31T06:57:21.185Z",
+    "evidence_excerpt": "Absent du diff généré le 2026-12-31.",
+    "data_policy": "unknown",
+    "card_requirement": "none",
+    "eea_status": "unknown",
+    "expires_at": null,
+    "id": "alert-diff-ret-72aefe02fa3b17f3",
+    "severity": "high",
+    "kind": "retired",
+    "title": "Retiré du snapshot gratuit : OpenCode Zen · Tidepool Alpha Free",
+    "provider": "OpenCode Zen",
+    "message": "Tidepool Alpha Free n’apparaît plus dans la collecte du jour.",
+    "detectedAt": "2026-12-31T06:57:21.185Z"
+  },
+  {
+    "verification_tier": "community_feed",
     "source_url": "https://support.bolt.new/account-and-subscription/tokens",
     "checked_at": "2026-12-30T23:50:35.405Z",
     "evidence_excerpt": "free-inference Bolt.new · Bolt Agent (Standard/Max) ($0) : Free tier includes up to 1,000,000 tokens per month with a 300,000 daily token cap, plus free hosting up to 10 GB bandwidth and 333,333 requests. No credit card required.",

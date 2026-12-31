@@ -11,6 +11,18 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "02e7de52e887f781abb9266d801fb0d3": {
+    "titleFr": "SDK TypeScript Version v0.1.66",
+    "summaryFr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.35.1 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.35.0 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK)…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
+  "047c8e30e70d4d53082537698fcf4819": {
+    "titleFr": "Apprentissage automatique",
+    "summaryFr": "arXiv : 2612.47254v1 Type d’annonce : nouveau Résumé : Nous présentons l’apprentissage automatique, un problème dans lequel un agent d’IA se prépare à travailler dans un domaine nouveau en n’utilisant qu’un corpus brut, puis est testé en mode « livre ouvert ». Les agents peuvent toujours utiliser la mise à l'échelle de l'inférence pour transformer davantage…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "06823762db657694a707febe8ebee3fd": {
     "titleFr": "Dropbox transforme le processus de lancement de produits grâce à AWS Quick",
     "summaryFr": "Découvrez comment Dropbox a utilisé AWS Quick pour automatiser la préparation au lancement de produits. La plateforme d'orchestration du contenu pour la préparation au lancement (LRCOP) remplace un processus manuel de 40 heures consistant à compiler les notes de version, les FAQ et les guides d'assistance de plus de 20 systèmes par un pipeline d'IA…",
@@ -53,6 +65,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "1406e3cd815f5ef3f25fc4bdc5b5c9ee": {
+    "titleFr": "Benchmarks, compétences et workflows : l’IA agentique pour les simulations de matériaux",
+    "summaryFr": "arXiv : 2612.47202v1 Type d’annonce : nouveau Résumé : Les agents d’intelligence artificielle (IA) peuvent désormais effectuer de manière autonome des tâches de complexité variable, allant des tâches d’ingénierie logicielle avancées aux problèmes mathématiques de pointe. Nous évaluons les capacités nécessaires en matière de…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "1aa201d7f325f63cc6d4807958fde13c": {
     "titleFr": "Version 0.35.0",
     "summaryFr": "Points forts Ajoute les ressources d'environnement d'exécution à l'état du service local, ce qui permet aux utilisateurs de rechercher, de trier et de libérer les environnements d'exécution inactifs individuellement, par espace de travail ou sur l'ensemble des pages correspondantes. ( #22923 ) Les sessions de l'agent géré proposent désormais les options Envoyer maintenant et Envoyer tout maintenant pour…",
@@ -64,6 +82,12 @@
     "summaryFr": "Correction (pi-roam) : les commentaires de l’ancien préfixe de la base n’indiquent aucun relais (radius-bo…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "1d0e12025a758dfe294d94c6f9df78ce": {
+    "titleFr": "SDK v0.2.3",
+    "summaryFr": "La gestion des modèles locaux a été intégrée au SDK. @cline/core exporte getLocalModelsStatus , LOCAL_RUNTIME_BACKENDS , startLocalModelPull et cancelLocalModelPull pour Ollama et LM Studio. @cline/shared exporte LOCAL_MODEL_CATALOG , evaluateLocal…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
   },
   "1d5997caa369cb2c2f4821550c0adbe3": {
     "titleFr": "Pas d'humain, pas de navigateur, pas de problème : accès au modèle régi par Amazon Bedrock AgentCore",
@@ -203,6 +227,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "4e98457591f154961a32a0e69c2d5ff7": {
+    "titleFr": "sdk/shared/v0.2.3",
+    "summaryFr": "@cline/shared@0.2.3",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "516e205d1f2a6b693e4ca52e7c5ce426": {
     "titleFr": "Citation de Sholto Douglas, Anthropic",
     "summaryFr": "Le modèle 5.6 est inconstant : c'est le modèle le plus intelligent disponible, mais il est également trop paranoïaque en ce qui concerne les règles, les lois et les garde-fous. Cette obsession est le principal frein à notre productivité interne (voir photo 2) : nous progressons, mais…",
@@ -214,6 +244,12 @@
     "summaryFr": "Article issu du blog de Hugging Face.",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "547bc88c98a183cc30a30a25c4a18b44": {
+    "titleFr": "RSI en boucle : lorsque l’ensemble consolidé est supérieur à la somme de ses parties",
+    "summaryFr": "arXiv :2612.47265v1 Type d’annonce : nouveau Résumé : L’auto-amélioration récursive (AAR) repose de plus en plus sur la recherche par embranchement au sein de populations d’agents auto-modifiés. Nous identifions deux limites structurelles de ce paradigme. Premièrement, les progrès utiles peuvent devenir fragm…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
   },
   "5524164d141c9c0980b091a76a2555f2": {
     "titleFr": "Présentation d’OpenAI Voyager",
@@ -268,6 +304,12 @@
     "summaryFr": "Nouveautés de la v0.10.6 Notes de mise à jour Utilisation de l’ordinateur et ChatGPT. Sur macOS et Windows x64, ouvrez /plugin et choisissez Utilisation de l’ordinateur. C'est le point de départ pour les nouveaux utilisateurs. L'activer propose d'installer le plugin vérifié et vous permet de vérifier les autorisations d'accès. Exécutez /co…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "704cbdc1ea0b4fcdcc50b5c120fcaeca": {
+    "titleFr": "Semantic-Agent : un cadre pour l’ingénierie des ontologies avec des agents basés sur les LLM",
+    "summaryFr": "arXiv :2612.47277v1 Type d’annonce : nouveau Résumé : Les modèles de langage ont démontré leurs capacités en matière d’ingénierie ontologique et de tâches connexes, notamment l’exploration, l’édition et l’alignement des ontologies. Dans ce travail, nous présentons Semantic-Agent, un framework open source…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
   },
   "721a0d9abce852180e4ba31fb30d9061": {
     "titleFr": "v0.16.91",
@@ -365,6 +407,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "9d41770fe7c2f98d2fde79f3a918f905": {
+    "titleFr": "canary.20261231T064742Z-v1.1.2",
+    "summaryFr": "{\"commit\":\"f1efaf662a04057be289a4b758fdc1725620669a\",\"kind\":\"canary\",…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "9df4ca96ac1edad7e8f4483277add024": {
     "titleFr": "v0.4.0-rc.2",
     "summaryFr": "中文 | Français 问题修复 write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205 Corrections de bugs Les nouveaux fichiers créés via write, apply_patch et des outils similaires utilisent désormais l’autorisation 0644 au lieu de l’autorisation précédente…",
@@ -395,6 +443,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "a782f99fee1c69c8a61e01f921ac88fc": {
+    "titleFr": "sdk/llms/v0.2.3",
+    "summaryFr": "@cline/llms@0.2.3",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "a7b50e43365941bd73f782c4b0479146": {
     "titleFr": "Membres de la communauté du MIT élus à l'Académie nationale des inventeurs pour 2026",
     "summaryFr": "Les professeurs Juejun Hu et Dina Katabi, ainsi que 13 autres anciens élèves du MIT, sont récompensés pour leurs inventions très marquantes.",
@@ -407,6 +461,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "ab2f9787493d157843f1cc3ca84a6f34": {
+    "titleFr": "Probabilité contextuelle à partir de la minimalité sémantique : coûts d'information exacts dans la prise de décision",
+    "summaryFr": "arXiv :2612.47203v1 Type d’annonce : nouveau Résumé : Comment l’exigence de minimalité sémantique contraint-elle la représentation probabiliste des systèmes de décision ? Nous étudions cette question à l’aide d’un modèle de décision à ressources partagées dans lequel différentes préparations…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "ac0a15da9825f58475d83e23f454de89": {
     "titleFr": "Ne pas entraîner le modèle, mais faire évoluer le harnais",
     "summaryFr": "Métadonnées vidéo YouTube (sans transcription cloud) : Et si vous pouviez rendre un petit modèle open source compétitif par rapport aux modèles de pointe sans toucher à ses poids ? Cette vidéo présente les recherches de Joel Niklaus chez Hugging Face : une boucle Meta-Harness automatisée qui ne réécrit que le harness (code,…",
@@ -418,6 +478,12 @@
     "summaryFr": "Modification Modification de la description de l’installation de Radius MCP Modification des erreurs de connexion et de connexion expirée du forfait Google AI Ultra pour indiquer « Veuillez vous reconnecter » au lieu de « Exécuter /login pour vous reconnecter » Correction Correction d’un ReDoS modéré dans la plage de versions p…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
+  },
+  "b101dc4de0651a5e6739e95418a93b92": {
+    "titleFr": "Version 0.35.1",
+    "summaryFr": "Points marquants Les SDK TypeScript et Python définissent désormais par défaut les sessions stream-JSON sur Demander des autorisations sur les CLI compatibles, les modes et les paramètres explicites continuant de primer. ( #23178 ) Le démon local peut désormais planifier des sauvegardes chiffrées vers Aliba…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
   },
   "b7d75c02f3a6af1f588f6ba1361d25de": {
     "titleFr": "Hermes Agent v1.1.2",
@@ -551,11 +617,23 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "de3630aae5728243c9673fc53675ab8a": {
+    "titleFr": "Les graphiques de recommandations exécutables améliorent la prise de décision des grands modèles de langage dans la leucémie aiguë myéloïde",
+    "summaryFr": "arXiv :2612.47207v1 Type d’annonce : nouveau Résumé : Objectif : Évaluer comment les grands modèles de langage traduisent les connaissances cliniques en évaluations spécifiques aux cas et en recommandations de prise en charge, et si le soutien aux lignes directrices exécutables améliore cette traduction des connaissances en…",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
   "e0be5fed38c72b164e10b105f170c74a": {
     "titleFr": "v1.58.0",
     "summaryFr": "1.58.0 (21/12/2026) Qu'est-ce qui a changé ? Fonctionnalités feat(conversation) : suivi des conversations des comptes de service avec le mode All Hands (OHE-3843) par @hieptl dans #20196 feat : affichage des cartes de métriques des tableaux des usines par @malhotra5 dans #20920 feat(usines) :…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
+  },
+  "e1f0a2509edbc9ad667a8686434cf933": {
+    "titleFr": "Faire progresser la cyberdéfense de pointe avec Gemini Titanium",
+    "summaryFr": "Article issu du blog de Google DeepMind.",
+    "provider": "mymemory",
+    "translatedAt": "2026-12-31T06:57:21.185Z"
   },
   "e271ef85202dc079e0e10619de53d623": {
     "titleFr": "Apprendre aux agents d’IA à dire « Je ne sais pas » : abstention et remontée en Python",
