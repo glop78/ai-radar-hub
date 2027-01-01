@@ -65,6 +65,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "10e61c3149596645e9bc5dec1c013feb": {
+    "titleFr": "JetBrains 7.2.2-rc.1",
+    "summaryFr": "Ajout de la fonctionnalité Exposer le serveur MCP Agent Manager dans les paramètres des intégrations JetBrains : les agents peuvent créer des arborescences de travail et des espaces de travail Cloud avec des invites de démarrage, lire l'état des pull requests tel qu'il apparaît dans l'interface utilisateur, et lister ou exécuter des workflows dans des sessions. Kilo…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
+  },
   "121088656f68c2f8fc90c61a6f2fe914": {
     "titleFr": "SDK TypeScript Version v0.1.65",
     "summaryFr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version de l'interface CLI : 0.35.0 Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version de l'interface CLI : 0.34.0 Source : interface CLI compilée à partir du code source (même branche/référence que le SDK)…",
@@ -130,6 +136,12 @@
     "summaryFr": "arXiv :2612.45519v1 Type d’annonce : nouveau Résumé : Les modèles de diffusion conditionnés par les poches, tels que DiffSBDD, génèrent des coordonnées atomiques et des types d’atomes avant que les liaisons covalentes ne soient attribuées. Nous présentons ScattSBDD, qui utilise la diffusion géométrique pour superviser la géométrie des ligands…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "24a122e9f0b6de37b42fc58a8470dda5": {
+    "titleFr": "opencode-native 0.1.0-preview.12",
+    "summaryFr": "opencode-native est un nouveau client de terminal pour OpenCode, écrit en Rust. Il ressemble et fonctionne comme l’interface en mode texte d’OpenCode et utilise le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté le t… complet.",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
   },
   "24aa5e996666232455fe68e087576982": {
     "titleFr": "v0.16.89",
@@ -220,6 +232,12 @@
     "summaryFr": "La section Paramètres ajoutés comporte un onglet Modèles locaux permettant d'exécuter des modèles sur cet ordinateur avec Ollama ou LM Studio. Il affiche votre matériel, les environnements d'exécution installés et en cours d'exécution, vos modèles téléchargés et les modèles recommandés, ainsi que le degré d'adéquation de chacun d'entre eux. Fr…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
+  "4771fadffa6cf45d2c4cf2b71c5548e9": {
+    "titleFr": "Agent Hermes canary canary.20270101T064715Z-v1.1.2",
+    "summaryFr": "Agent Hermes v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Date de sortie : 1er janvier 2027 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
   },
   "49ec8551c90de3566d7cbc34ecd632fd": {
     "titleFr": "v1.59.0",
@@ -322,6 +340,12 @@
     "summaryFr": "opencode-native est un nouveau client terminal pour OpenCode, écrit en Rust. Il ressemble à l’interface en mode texte d’OpenCode et fonctionne de la même manière. Il utilise également le même serveur, qui est inclus dans le téléchargement. Il s’agit d’une version préliminaire. Nous l’avons exécuté sur Linux x64 et avons exécuté le t… complet.",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
+  "6c155e465ff9340d576ca1fd8e1f5826": {
+    "titleFr": "rc.1-v1.1.3",
+    "summaryFr": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798826246,\"commit\":\"29…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
   },
   "6da25bce2148a257698d5d220ac7f7cc": {
     "titleFr": "Codewhale v0.10.6",
@@ -545,11 +569,29 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "af4380f2085bef51284fa0ce347d3656": {
+    "titleFr": "v3.8.57",
+    "summaryFr": "OmniRoute v3.8.57 Journal complet des modifications : CHANGELOG.md → [3.8.57] , également joint à cette version sous le nom CHANGELOG-v3.8.57.md . ⚠️ Avant de mettre à niveau Kubernetes avec les superpositions Kustomize : les superpositions ne publient plus d’Ingress, et un nouvel…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
+  },
+  "b0e88d762c184d5b08df92147a8514cd": {
+    "titleFr": "Agent Hermes canary canary.20270101T192859Z-v1.1.3",
+    "summaryFr": "Agent Hermes v1.1.3+canary.20270101T192859Z (canary.20270101T192859Z-v1.1.3) Date de sortie : 1er janvier 2027 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
+  },
   "b101dc4de0651a5e6739e95418a93b92": {
     "titleFr": "Version 0.35.1",
     "summaryFr": "Points marquants Les SDK TypeScript et Python définissent désormais par défaut les sessions stream-JSON sur Demander des autorisations sur les CLI compatibles, les modes et les paramètres explicites continuant de primer. ( #23178 ) Le démon local peut désormais planifier des sauvegardes chiffrées vers Aliba…",
     "provider": "mymemory",
     "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
+  "b280e79196a1eed6a1194a4066b71eef": {
+    "titleFr": "SDK TypeScript Version v0.1.67",
+    "summaryFr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.36.0 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.35.1 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK)…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
   },
   "b65287069d99beaa09b63c21c9fd4a70": {
     "titleFr": "Une base de données de conformité des agents natifs : enregistrements vérifiables, effacement et supervision des agents d’IA en vertu du règlement européen sur l’IA, de la DORA et du RGPD",
@@ -635,6 +677,18 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "be314d7010e9a6fe5bf577139f62d477": {
+    "titleFr": "v7.11.5 (version)",
+    "summaryFr": "Modifications du patch VS Code 7.11.5 #17801 509ebea - Maintenir l'envoi du chat VS Code désactivé pendant le chargement de l'état du fournisseur afin qu'un envoi prématuré n'affiche plus une carte Sélectionner un modèle trompeuse au lieu de la politique d'autorisation de mise à jour requise de l'organisation…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
+  },
+  "be642d67b9a801e4d06036f1a43d6fe5": {
+    "titleFr": "Agent Hermes v1.1.3",
+    "summaryFr": "Hermes Agent v1.1.3 Date de sortie : 1er janvier 2027 Version de correctif. Cette version regroupe les 1 691 PR fusionnées depuis la v1.1.2 dans une version stable pour chaque canal : les applications de bureau (macOS .dmg/.zip, installateurs Windows, AppImages Linux), le Micr…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
+  },
   "c107f0ab580ffa078746b31abee81656": {
     "titleFr": "Repousser les limites des conversations naturelles avec Gemini Live 1 et Gemini Live Duplex 1",
     "summaryFr": "Article issu du blog de Google DeepMind.",
@@ -688,6 +742,12 @@
     "summaryFr": "Les recommandations d'inférence d'IA Amazon SageMaker s'exécutent désormais sur vos clusters Amazon SageMaker HyperPod. Une tâche de recommandation évalue les configurations de service candidates sur un nœud qu'elle ajoute à votre cluster, par rapport à votre propre trafic, et renvoie une liste classée, prête pour le déploiement…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
+  "d117327da6ebd2d3edccc350d2464303": {
+    "titleFr": "v0.16.94",
+    "summaryFr": "FreeLLMAPI prend désormais en charge CLōD pour une seule image 1024 × 1024 ou une vidéo paysage de trois secondes. Ces options utilisent des allocations quotidiennes partagées sur votre compte CLōD. Utilisez un compte dédié sans fonds ni rechargement automatique. L'application vérifie la facturation…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
   },
   "dbf04b912261048f98d12c5f4b538eca": {
     "titleFr": "opencode-native 0.1.0-preview.10",
@@ -760,6 +820,12 @@
     "summaryFr": "Récapitulatif du premier meetup de l'AWS Quick User Group en Inde et dans la région APAC, qui s'est tenu à Bangalore le 13 octobre 2026. Quatre-vingt-dix-neuf participants, dont la plupart découvraient l’IA agentique pour la première fois, ont chacun créé une application fonctionnelle en un après-midi. Découvrez comment un consultant utilise AWS Quic…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T23:50:35.405Z"
+  },
+  "f2cacb9543207728758927221601cbe6": {
+    "titleFr": "v0.4.1-alpha.2",
+    "summaryFr": "中文 | Français 新增功能 La recherche sur le Web prend en charge la recherche d’images par texte et la recherche d’images par image, et affiche des vignettes dans les résultats de recherche. @LegGasai 新增会话删除功能，同时清理关联子代理、侧边对话及定时任务。 @sjw1231 新增侧栏文件编辑及保存功能（仅 UTF-8 编码）。 @yudshj 体验优化 输入框针对长草稿场景支持展开与收起带高度过渡，并适配移动端键盘。 @xlubai 问题修复 修复 MCP 服务器使用说明超过长度上限时导致连接失败的问题。 @grllll Correction de la méthode de saisie chinoise sous Windows…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T20:10:56.512Z"
   },
   "f8b5f8a45a48c1efda736e34f43077a4": {
     "titleFr": "rc.1-v1.1.2",
