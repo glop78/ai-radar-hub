@@ -53,6 +53,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "0befdc1e1445bca7811bf71397248872": {
+    "titleFr": "v1.60.1",
+    "summaryFr": "1.60.1 (01/01/2027) Qu'est-ce qui a changé ? Corrections de bugs fix(settings) : conservation du classificateur personnalisé saisi dans l'éditeur du routeur de modèles par @sandiyochristan dans #19775 fix(factories) : étiquetage des entrées Ajouter des cartes avec la taille à laquelle elles sont ajoutées par @enyst dans #21063 f…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
+  },
   "0d2050f7d913947293cb89b9069282cf": {
     "titleFr": "Conception pour des modèles en évolution rapide : gestion de la fin de vie des modèles de fondation sur Amazon Bedrock",
     "summaryFr": "Les modèles de fondation sur Amazon Bedrock suivent un cycle de vie publié, composé des étapes Active, Legacy et End-of-Life. Pourtant, de nombreuses équipes les considèrent comme permanents et s’affolent lorsque l’avis Legacy est publié. Cet article explique comment préparer le cycle de vie des modèles dès la phase de conception : un modèle par…",
@@ -70,6 +76,12 @@
     "summaryFr": "arXiv : 2612.47202v1 Type d’annonce : nouveau Résumé : Les agents d’intelligence artificielle (IA) peuvent désormais effectuer de manière autonome des tâches de complexité variable, allant des tâches d’ingénierie logicielle avancées aux problèmes mathématiques de pointe. Nous évaluons les capacités nécessaires en matière de…",
     "provider": "mymemory",
     "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
+  "193bb99b0fcb0485f2e0fefdb721b8b9": {
+    "titleFr": "Effets, selon le modèle, des protocoles d’investigation scientifique sur les agents de grands modèles de langage évaluant les schémas électriques fongiques",
+    "summaryFr": "arXiv :2612.49295v1 Type d’annonce : nouveau Résumé : Les formes d’onde électriques récurrentes dans les mycéliums fongiques peuvent ressembler à des signaux de contrôle ou à des artefacts d’enregistrement. Nous avons utilisé cette ambiguïté pour tester la manière dont les agents de modèles de langage rassemblent des preuves avant de parvenir à une conclusion. Nous avons…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
   },
   "199910e1d1fb2310e15bd43266e1fea6": {
     "titleFr": "v0.16.93",
@@ -106,6 +118,12 @@
     "summaryFr": "arXiv : 2612.45468v1 Type d’annonce : nouveau Résumé : Les procédures d’élicitation dans l’aide à la décision multicritère permettent de déduire les paramètres d’une méthode à partir des réponses d’un décideur à quelques questions. La méthode est généralement définie avant le début de l’élicitation, et…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "21a642a4f9de3382ca6515541f5f02f2": {
+    "titleFr": "Version 0.36.0",
+    "summaryFr": "Points forts Les sessions gérées affichent « En attente de l'accès à l'espace de travail » avec le temps écoulé lorsqu'un outil tente à nouveau de monter un espace de travail occupé, sans créer de ligne d'outil en cours d'exécution. ( #23352 , #23518 ) L'action d'exécution Recharger de Web Shell applique désormais l'espace de travail…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
   },
   "23ec8c863392543e8958ea7bb822b868": {
     "titleFr": "ScattSBDD : Diffusion améliorée par diffusion graphique multi-échelles pour la conception de médicaments basée sur la structure",
@@ -365,6 +383,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "7b231350b4c766dcce6486291edceb4b": {
+    "titleFr": "canary.20270101T064715Z-v1.1.2",
+    "summaryFr": "{\"commit\":\"bbc16afe85ce6ac5b3725c4da260f4a329d8154a\",\"kind\":\"canary\",…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
+  },
   "7f3d5730e6ed37f84a0b9aa3d2c01b60": {
     "titleFr": "Pour adapter un modèle d'IA à un petit appareil, veillez à ce que ses notes d'entraînement soient concises",
     "summaryFr": "Les modèles d’IA ont tendance à consigner tous leurs calculs pendant l’entraînement, mais une nouvelle méthode les aide à résumer ces calculs, ce qui permet d’économiser de la mémoire sur le matériel doté d’une puissance de calcul limitée.",
@@ -406,6 +430,12 @@
     "summaryFr": "Test des modifications apportées (serve) : deflake readonly-diagnosis forbidden-tool process timeouts par @qwen-code-dev-bot dans #22981 feat(managed-agent) : intégration de la détection des espaces de travail et des sessions Git autorisés dans main par @wenshao dans #22910 feat(managed) : i…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "8f81f0d350c93acb1aca99f0b3cec166": {
+    "titleFr": "Élaboration d'un schéma de métadonnées basé sur les artefacts : une méthodologie « Human-in-the-Loop » avec des LLM multimodaux",
+    "summaryFr": "arXiv : 2612.49306v1 Type d'annonce : nouveau Résumé : Les documents institutionnels présentent des données sous forme de tableaux, de graphiques, de cartes et de tableaux de bord. En l'absence d'un schéma de métadonnées approprié pour ces artefacts de données, l'extraction systématique des métadonnées se heurte à un problème d'amorçage :…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
   },
   "8faa8598addf0fe231c68b4d566b2552": {
     "titleFr": "Agent Hermes canary canary.20261228T065539Z-v1.1.2",
@@ -455,6 +485,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "a312c20dcef7feb92ade87dfa72dff95": {
+    "titleFr": "SLMCoach : mise en cache de LM-Head adaptative au contexte avec réutilisation entre les tours pour une inférence efficace des petits modèles de langage",
+    "summaryFr": "arXiv : 2612.49216v1 Type d’annonce : nouveau Résumé : Les petits modèles de langage (PML) se sont imposés comme une solution prometteuse pour une intelligence artificielle préservant la confidentialité et à faible latence sur les appareils périphériques. Cependant, l’inférence des SLM reste limitée par l’encombrement mémoire et…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
+  },
   "a3ee5de1f8c670dae45aa5a47d753bf6": {
     "titleFr": "Agent Hermes canary canary.20261231T064742Z-v1.1.2",
     "summaryFr": "Agent Hermes v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2) Date de sortie : 31 décembre 2026 Téléchargements Hermes Desktop Système d’exploitation Architecture Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
@@ -472,6 +508,12 @@
     "summaryFr": "@cline/llms@0.2.3",
     "provider": "mymemory",
     "translatedAt": "2026-12-31T06:57:21.185Z"
+  },
+  "a7afdeb172d93b5c051410d7c2d90320": {
+    "titleFr": "dénoyauter",
+    "summaryFr": "unkernel unkernel se décrit comme « un véritable noyau Linux, compilé en WebAssembly ». Il s'agit d'un nouveau projet de Pooya Parsa, qui possède de solides références dans le domaine de l'open source en tant que responsable/créateur de Nitro, H3 et UnJS. J'ai déjà expérimenté…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
   },
   "a7b50e43365941bd73f782c4b0479146": {
     "titleFr": "Membres de la communauté du MIT élus à l'Académie nationale des inventeurs pour 2026",
@@ -509,6 +551,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-31T06:57:21.185Z"
   },
+  "b65287069d99beaa09b63c21c9fd4a70": {
+    "titleFr": "Une base de données de conformité des agents natifs : enregistrements vérifiables, effacement et supervision des agents d’IA en vertu du règlement européen sur l’IA, de la DORA et du RGPD",
+    "summaryFr": "arXiv :2612.49247v1 Type d’annonce : nouveau Résumé : Les organisations qui utilisent des agents d’IA dans des activités réglementées doivent conserver des enregistrements automatiques des actions de ces agents (article 12 du règlement européen sur l’IA), les protéger contre toute altération et suppression (DORA), et effacer les données à caractère personnel sur demande (RGPD…).",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
+  },
   "b7d75c02f3a6af1f588f6ba1361d25de": {
     "titleFr": "Hermes Agent v1.1.2",
     "summaryFr": "Hermes Agent v1.1.2 Date de sortie : 27 décembre 2026 Version correctif. Cette version regroupe les 343 PR fusionnées depuis la v1.1.1 dans une version stable pour chaque canal : les applications de bureau (macOS .dmg/.zip, installateurs Windows, AppImages Linux), le Micr…",
@@ -526,6 +574,12 @@
     "summaryFr": "Comment WEX et AWS Professional Services ont créé une passerelle MCP (Model Context Protocol) partagée et sensible à l'identité sur Amazon Bedrock AgentCore. Elle offre à près de 6 500 personnes et à un nombre croissant d’agents d’IA un accès régi et authentifié par Okta aux systèmes d’entreprise tels que…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "b90b253d28fc75284542a13d475003ea": {
+    "titleFr": "Akili : Reconnaissance de l'exposition antérieure dans le cadre d'une mémoire de modèle linguistique limitée",
+    "summaryFr": "arXiv : 2612.49257v1 Type d’annonce : nouveau Résumé : Lorsqu’un modèle de langage ne peut pas reproduire un fait, doit-il rechercher dans son historique ou signaler que l’utilisateur ne l’a jamais fourni ? Nous formalisons l'exposition préalable comme l'appartenance d'une adresse à un contexte et la séparons de l'ex…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
   },
   "b911fa9c58fad9eeedb6bb5b0a1fcbca": {
     "titleFr": "Jusqu’à 4,5 fois plus rapide LFM3 sur les ordinateurs portables et les téléphones avec les drafters DFlash2",
@@ -605,6 +659,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "c8e2dcebe27bb638b34c43e087fbc383": {
+    "titleFr": "Sur la fiabilité des auto-évaluations introspectives dans les modèles de langage",
+    "summaryFr": "arXiv : 2612.49305v1 Type d’annonce : nouveau Résumé : Les modèles de langage peuvent rendre compte de leurs états internes, mais il n’est pas certain que ces rapports reflètent des représentations internes ou des attentes communiquées par le biais de l’invite. Cette étude évalue la validité de…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
+  },
   "c9569ee6c5c3cd6d6bcd175354658cf9": {
     "titleFr": "La feuille de route pour maîtriser les agents d’IA : nos 26 articles les plus lus de 2026",
     "summaryFr": "Dans cet article, vous apprendrez comment passer de votre premier appel d’outil à un agent d’IA sécurisé et prêt pour la production en suivant 26 de nos...",
@@ -665,6 +725,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "e2f367518b8f9735220b7cce2312a78b": {
+    "titleFr": "Version v0.35.1-nightly.20270101.c0e750e1",
+    "summaryFr": "Qu'est-ce qui a changé ? Fonctionnalité (gérée) : Indiquer quand un outil attend l'accès à l'espace de travail par @wenshao dans #23352 Documentation (gérée) : Clarifier l'état de préparation du rapport JVM et l'interprétation du GC par @wenshao dans #23396 Documentation (gérée) : Comparer le chargement du lanceur différé et…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
+  },
   "e41dcc1dec94b4879501872f9d600424": {
     "titleFr": "Agentic Resource Discovery 1.0 et Banyan : connecter les agents aux données ouvertes du monde",
     "summaryFr": "Article issu du blog de Hugging Face.",
@@ -706,6 +772,12 @@
     "summaryFr": "Activation des archives d’aperçu Bun AOT pour Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signées et notariées) compilées à partir de 40370ac804f404ee8e6bcc88ba2a418ba39ffc80 (version 0.35.0 de l’interface de ligne de commande). Cette version préliminaire utilise une balise bun-aot-preview-v* isolée…",
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
+  },
+  "fa1aaccaa8ee64a529ecff5ba8ce2be4": {
+    "titleFr": "Grok 5 et River-1-Base",
+    "summaryFr": "C'est le dernier jour de l'année 2026 et deux laboratoires distincts s'affairent à la mise au point d'un dernier modèle. SpaceX Super Intelligence (ils ont assumé le caractère gênant de l’acronyme « SI » en changeant de nom et en abandonnant SpaceXSI plus tôt cette année – le nom a été modifié dans leurs conditions d’utilisation en oct…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-01T07:21:26.260Z"
   },
   "fa919b4f005217fa2c13f878d58855d1": {
     "titleFr": "v1.11.0",
