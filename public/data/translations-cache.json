@@ -191,6 +191,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T14:09:41.613Z"
   },
+  "372ee51ae9b82858b80b7e743474d754": {
+    "titleFr": "v3.106.0",
+    "summaryFr": "Fusionner la branche « release/v3.106.0 » de https://github.com/Zoo-Code-Org/Zo…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-02T06:51:38.224Z"
+  },
   "38a3c2d97ee0795317e2c9af0c1cdd21": {
     "titleFr": "Agent Hermes canary canary.20261228T024322Z-v1.1.2",
     "summaryFr": "Agent Hermes v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Date de sortie : 28 décembre 2026 Téléchargements Hermes Desktop Architecture du système d’exploitation Téléchargement macOS Apple Silicon (série M) DMG Windows x86 (64 bits) MSIXBUNDLE (installation manuelle…",
@@ -353,6 +359,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:54:01.419Z"
   },
+  "700a678e346e2ec1273728875b46a314": {
+    "titleFr": "Version v0.36.0-nightly.20270101.bcaf7986",
+    "summaryFr": "Qu'est-ce qui a changé ? Correction (web-shell) : délimiter explicitement les outils de l'espace de travail dans les sessions gérées par @yiliang114 dans #23616 Correction (ci) : inclure le répertoire de transit masqué dans le téléchargement de l'artefact d'exécution de bureau par @yiliang114 dans #23661 Fonctionnalité (scripts) : ajouter…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-02T06:51:38.224Z"
+  },
   "704cbdc1ea0b4fcdcc50b5c120fcaeca": {
     "titleFr": "Semantic-Agent : un cadre pour l’ingénierie des ontologies avec des agents basés sur les LLM",
     "summaryFr": "arXiv :2612.47277v1 Type d’annonce : nouveau Résumé : Les modèles de langage ont démontré leurs capacités en matière d’ingénierie ontologique et de tâches connexes, notamment l’exploration, l’édition et l’alignement des ontologies. Dans ce travail, nous présentons Semantic-Agent, un framework open source…",
@@ -388,6 +400,18 @@
     "summaryFr": "Le menu des outils contient toutes les informations dont le modèle dispose sur chaque fonction. Par conséquent, chaque définition mérite le même soin qu’une référence d’API.",
     "provider": "mymemory",
     "translatedAt": "2026-12-31T20:02:02.525Z"
+  },
+  "774da55e2202db78c5cb6d50f5dc9395": {
+    "titleFr": "Version 0.36.1",
+    "summaryFr": "La fonctionnalité « Mettre en évidence les artefacts » interroge désormais l'espace de travail géré sélectionné et indique clairement la portée du démon local et les raisons du basculement lorsque les artefacts gérés ne sont pas disponibles. ( #23616 ) Les brouillons gérés préservent l'isolement de l'arborescence de travail et l'approbation au premier tour…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-02T06:51:38.224Z"
+  },
+  "77639876e52f4346c3842c71c65d26aa": {
+    "titleFr": "SDK TypeScript Version v0.1.68",
+    "summaryFr": "Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.36.1 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK) Version de l'interface CLI intégrée Cette version du SDK intègre la version 0.36.0 de l'interface CLI Source : interface CLI compilée à partir du code source (même branche/référence que le SDK)…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-02T06:51:38.224Z"
   },
   "78fd9a7b9c91cb143687416730918215": {
     "titleFr": "jetbrains/v7.2.1-rc.25 : tâche (jetbrains) : mise à jour de la version de l'interface de ligne de commande à v7.11.3 (#17581)",
@@ -569,6 +593,12 @@
     "provider": "mymemory",
     "translatedAt": "2026-12-30T12:55:45.233Z"
   },
+  "aebc255105268dc4407eb639fc872d16": {
+    "titleFr": "canary.20270102T064450Z-v1.1.3",
+    "summaryFr": "{\"commit\":\"24a63fc31eb841de307e15fbc9b0820701b4424c\",\"kind\":\"canary\",…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-02T06:51:38.224Z"
+  },
   "af4380f2085bef51284fa0ce347d3656": {
     "titleFr": "v3.8.57",
     "summaryFr": "OmniRoute v3.8.57 Journal complet des modifications : CHANGELOG.md → [3.8.57] , également joint à cette version sous le nom CHANGELOG-v3.8.57.md . ⚠️ Avant de mettre à niveau Kubernetes avec les superpositions Kustomize : les superpositions ne publient plus d’Ingress, et un nouvel…",
@@ -748,6 +778,12 @@
     "summaryFr": "FreeLLMAPI prend désormais en charge CLōD pour une seule image 1024 × 1024 ou une vidéo paysage de trois secondes. Ces options utilisent des allocations quotidiennes partagées sur votre compte CLōD. Utilisez un compte dédié sans fonds ni rechargement automatique. L'application vérifie la facturation…",
     "provider": "mymemory",
     "translatedAt": "2027-01-01T20:10:56.512Z"
+  },
+  "dbce6632d5f4918fb4df217e0a136c78": {
+    "titleFr": "2026 dans les LLM : l’année des outils en boucle",
+    "summaryFr": "2026 a été une année extraordinaire pour les LLM. Les laboratoires d'IA ont trouvé un modèle économique qui a permis à Anthropic de réaliser une introduction en bourse d'un billion de dollars. Les agents constituent désormais une catégorie de logiciels utile. La pratique du développement logiciel a été transformée presque au-delà…",
+    "provider": "mymemory",
+    "translatedAt": "2027-01-02T06:51:38.224Z"
   },
   "dbf04b912261048f98d12c5f4b538eca": {
     "titleFr": "opencode-native 0.1.0-preview.10",
